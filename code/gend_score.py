@@ -1,7 +1,7 @@
 """
 Run the GenD detector (Yermakov et al., 2025; Hugging Face checkpoint, CLIP ViT-L/14) on a folder of face
 images and save its fake probability per image. No training. Same output format as effort_score.py, so
-gate_score_updated.py --pdet-json works unchanged.
+gate_score.py --pdet-json works unchanged.
 
 Which output index means "fake" is read from the model config (id2label) if it is there; otherwise index 1.
 Use --fake-index to override. The summary prints the AUC: an AUC far below 0.5 means the index is flipped.
@@ -9,7 +9,7 @@ Use --fake-index to override. The summary prints the AUC: an AUC far below 0.5 m
 Labels follow the project rule: image names starting with 5 are real.
 
 Usage:
-  python gend_score.py --gend-root /shared/g00111314/projects/GenD --images <folder> --out ../results/gend/gend_X.json
+  python gend_score.py --gend-root $GEND --images <folder> --out ../results/gend/gend_X.json
 """
 import os
 import sys

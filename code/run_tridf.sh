@@ -10,7 +10,7 @@
 #SBATCH -o %x_%j.log
 # TriDF run (no training): 400 prepared images from tridf_prepare.py.
 # Submit from the M2F2_Det repository folder:  sbatch run_tridf.sh
-# Needs in that folder: config.sh, detector_map_extract.py, grounded_prompt.py (the version with --conditions).
+# Needs in that folder: config.sh, detector_map_extract.py, grounded_prompt.py .
 # Resumable: each step skips itself if its output already exists, and step 3 continues where it stopped.
 
 cd "$SLURM_SUBMIT_DIR"
@@ -21,9 +21,9 @@ export HF_HOME="$HF_CACHE"
 export PYTHONPATH="$(pwd):$PYTHONPATH"
 export PYTHONUNBUFFERED=1
 
-TRI=/shared/g00111314/data/TriDF_m2f2
-CODE=/shared/g00111314/projects/M2F2Det_faithfulness_project/code
-VENV_PY=/shared/g00111314/envs/mlr512/bin/python
+TRI=$DATA/TriDF_m2f2
+CODE=$CODE
+VENV_PY=$VENV/bin/python
 OUT=outputs/tridf
 mkdir -p $OUT
 
@@ -39,8 +39,8 @@ if [ ! -f $OUT/grounding/per_image_region_evidence.json ]; then
       --images $TRI/images --landmark-model $CODE/face_landmark.tflite --out $OUT/grounding || exit 1
 fi
 
-# Step 3: original vs grounded vs other_regions, each with and without the wrong hint.
+# Step 3: original vs generic look-first (prompt_only) vs grounded, each with and without the wrong hint.
 # 400 images x 3 conditions x 2 hint settings = 2,400 queries (~3 h).
 python -u grounded_prompt.py --image-dir $TRI/images \
     --evidence $OUT/grounding/per_image_region_evidence.json --mb $OUT/mb/mb_c40_test.npz \
-    --out $OUT/TriDF_grounded.jsonl --conditions original,other_regions,grounded
+    --out $OUT/TriDF_grounded.jsonl --conditions original,prompt_only,grounded

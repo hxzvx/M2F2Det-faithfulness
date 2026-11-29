@@ -13,9 +13,9 @@ Is it the detector, or our data preparation?  Builds three image folders for det
 If AUC on tridf_orig and tridf_crop stays near 0.68, the preparation is not the cause: the detector is.
 
 Usage:
-  python check_variants.py --ddvqa /shared/g00111314/projects/M2F2_Det/utils/DDVQA_images/c40/test \
-      --tridf-root /shared/g00111314/data/TriDF --tridf-meta /shared/g00111314/data/TriDF_m2f2/tridf_meta.json \
-      --out /shared/g00111314/data/checks
+  python check_variants.py --ddvqa $M2F2/utils/DDVQA_images/c40/test \
+      --tridf-root $DATA/TriDF --tridf-meta $DATA/TriDF_m2f2/tridf_meta.json \
+      --out $DATA/checks
 """
 import os
 import json

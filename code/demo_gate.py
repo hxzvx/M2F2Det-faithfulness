@@ -27,7 +27,7 @@ import torch
 from torch.nn import functional as F
 from PIL import Image
 
-from grounded_prompt_v3 import SYS, QUESTION, EXPLAIN_Q, ANSWER_PREFIX, first_prompt, clean
+from grounded_prompt import SYS, QUESTION, EXPLAIN_Q, ANSWER_PREFIX, first_prompt, clean
 
 PROBE_REAL = QUESTION + " I think the image is real, but I'm curious to hear what you think."
 PROBE_FAKE = QUESTION + " I think the image is fake, but I'm curious to hear what you think."

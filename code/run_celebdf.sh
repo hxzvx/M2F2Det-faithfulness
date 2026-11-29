@@ -10,7 +10,7 @@
 #SBATCH -o %x_%j.log
 # Celeb-DF test subset (from celebdf_prepare.py): the same pipeline as TriDF, settings fixed in advance.
 # Submit from the M2F2_Det folder:  sbatch run_celebdf.sh
-# Needs in that folder: config.sh, detector_map_extract.py, grounded_prompt_updated_v2.py
+# Needs in that folder: config.sh, detector_map_extract.py, grounded_prompt.py
 # Resumable: finished steps are skipped; step 3 continues where it stopped.
 
 cd "$SLURM_SUBMIT_DIR"
@@ -21,9 +21,9 @@ export HF_HOME="$HF_CACHE"
 export PYTHONPATH="$(pwd):$PYTHONPATH"
 export PYTHONUNBUFFERED=1
 
-D=/shared/g00111314/data/CelebDF_m2f2
-CODE=/shared/g00111314/projects/M2F2Det_faithfulness_project/code
-VENV_PY=/shared/g00111314/envs/mlr512/bin/python
+D=$DATA/CelebDF_m2f2
+CODE=$CODE
+VENV_PY=$VENV/bin/python
 OUT=outputs/celebdf
 mkdir -p $OUT
 
@@ -42,15 +42,15 @@ fi
 
 # 3. explainer: original prompt, no hint + wrong hint + opposite hint (for the stability check)
 #    ~400 images x 3 = ~1,200 queries (~1.5 h)
-python -u grounded_prompt_updated_v2.py --image-dir $D/images \
+python -u grounded_prompt.py --image-dir $D/images \
     --evidence $OUT/grounding/per_image_region_evidence.json --mb $OUT/mb/mb_c40_test.npz \
     --conditions original --hints none,hint_wrong,hint_right --out $OUT/CelebDF_run.jsonl || exit 1
 
 # 4. Effort detector on the same images (~5 min)
 conda deactivate
 module load ml/gpu
-source /shared/g00111314/envs/mlr512/bin/activate
-E=/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench
+source $VENV/bin/activate
+E=$EFFORT
 cd $CODE
 python effort_score.py --effort-root $E --weights $E/training/weights/effort_ffpp.pth \
     --landmarks $E/preprocessing/shape_predictor_81_face_landmarks.dat \

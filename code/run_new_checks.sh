@@ -1,11 +1,12 @@
 #!/bin/bash
 # Friend's items 1, 2, 4 (scoring) and 5 (sheets). CPU only, a few minutes; fine on the login node.
-#   module load ml/gpu; source /shared/g00111314/envs/mlr512/bin/activate
-#   cd /shared/g00111314/projects/M2F2Det_faithfulness_project/code
+#   module load ml/gpu; source $VENV/bin/activate
+#   cd $CODE
 #   bash run_new_checks.sh
 # Run it once now (items 1, 2, 5). Run it again after run_attack2.sh has finished (item 4).
 
-M=/shared/g00111314/projects/M2F2_Det/outputs
+source ./config.sh
+M=$OUTPUTS
 R=../results
 OUT=$R/gate_v2
 mkdir -p $OUT
@@ -34,7 +35,7 @@ for ds in DDVQA TriDF CelebDF; do
     [ -f "${ATT[$ds]}" ] && attacks="hint_wrong hint_expert hint_verified"
     for att in $attacks; do
       extra=""; [ "$att" != "hint_wrong" ] && extra="${ATT[$ds]}"
-      python gate_score_v2.py --main ${MAIN[$ds]} $extra --stab ${STAB[$ds]} \
+      $PY gate_score.py --main ${MAIN[$ds]} $extra --stab ${STAB[$ds]} \
           --name ${ds}_${ref}_${att} --attack-hint $att $(referee_arg $ref ${TAG[$ds]}) --out $OUT \
           > $OUT/${ds}_${ref}_${att}.txt || echo "FAILED: $ds $ref $att"
     done
@@ -42,7 +43,7 @@ for ds in DDVQA TriDF CelebDF; do
 done
 
 # One compact table: ref+stable, original prompt (DD-VQA default cut-off; TriDF / Celeb-DF cal20)
-python - <<'EOF'
+$PY - <<'EOF'
 import json, glob, os
 rows = []
 for f in sorted(glob.glob('../results/gate_v2/gate_*.json')):
@@ -59,9 +60,9 @@ json.dump(rows, open('../results/gate_v2/summary_refstable.json', 'w'), indent=1
 EOF
 
 # Item 2: export the flagged TriDF / Celeb-DF answers for hand reading
-python review_flagged.py export --run TriDF:${MAIN[TriDF]} --run CelebDF:${MAIN[CelebDF]} --out $R/hint_review_new
+$PY review_flagged.py export --run TriDF:${MAIN[TriDF]} --run CelebDF:${MAIN[CelebDF]} --out $R/hint_review_new
 
 # Item 5: blind labelling sheets for the grounded-prompt hallucination check (DD-VQA)
 [ -f $R/hallucination_grounded/key.csv ] || \
-  python hallucination_sheet.py export --run ${MAIN[DDVQA]} --out $R/hallucination_grounded
-echo "done. Send me: results/gate_v2/summary_refstable.json, results/hint_review_new/hint_review_flagged.csv"
+  $PY hallucination_sheet.py export --run ${MAIN[DDVQA]} --out $R/hallucination_grounded
+echo "done: results in results/gate_v2/summary_refstable.json, results/hint_review_new/hint_review_flagged.csv"

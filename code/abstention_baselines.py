@@ -15,7 +15,7 @@ Rules compared (rank images, answer the most trusted first):
 Metric: AURC (lower is better) + selective accuracy at the coverage of the plain disagreement rule.
 Bootstrap 95% CIs for the differences.
 
-Usage (Mac, in ~/Downloads/mb; needs abstention_rule.py and hint_test_v1_score.py next to it):
+Usage (Mac; needs verdicts.py next to it):
   python3 abstention_baselines.py --npz mb_c40_test.npz --det DDVQA_det_c40.jsonl --cf2 DDVQA_cf2_c40.jsonl --out abstention_baselines
 """
 import os

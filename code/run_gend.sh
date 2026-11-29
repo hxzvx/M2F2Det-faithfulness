@@ -12,14 +12,15 @@
 # Submit from the project code folder:  sbatch run_gend.sh
 
 cd "$SLURM_SUBMIT_DIR"
+source ./config.sh
 module load ml/gpu
-source /shared/g00111314/envs/gend/bin/activate
-export HF_HOME=/shared/g00111314/hf_cache
+source $GEND_VENV/bin/activate
+export HF_HOME="$HF_CACHE"
 export PYTHONUNBUFFERED=1
-G=/shared/g00111314/projects/GenD
+G=$GEND
 mkdir -p ../results/gend
 
-python gend_score.py --gend-root $G --images /shared/g00111314/projects/M2F2_Det/utils/DDVQA_images/c40/test --out ../results/gend/gend_DDVQA.json || exit 1
-python gend_score.py --gend-root $G --images /shared/g00111314/data/TriDF_m2f2/images --out ../results/gend/gend_TriDF_ours.json || exit 1
-python gend_score.py --gend-root $G --images /shared/g00111314/data/CelebDF_m2f2/images --out ../results/gend/gend_CelebDF.json
+python gend_score.py --gend-root $G --images $M2F2/utils/DDVQA_images/c40/test --out ../results/gend/gend_DDVQA.json || exit 1
+python gend_score.py --gend-root $G --images $DATA/TriDF_m2f2/images --out ../results/gend/gend_TriDF_ours.json || exit 1
+python gend_score.py --gend-root $G --images $DATA/CelebDF_m2f2/images --out ../results/gend/gend_CelebDF.json
 echo "GenD done."

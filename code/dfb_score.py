@@ -1,7 +1,7 @@
 """
 Run a DeepfakeBench detector (released FF++ c23 checkpoint, e.g. Xception or UCF) on a folder of face images
 and save its fake probability per image. No training. Same output format as effort_score.py / gend_score.py,
-so gate_score_updated.py --pdet-json works unchanged.
+so gate_score.py --pdet-json works unchanged.
 
 Preprocessing: our images are already face crops, so each image is resized to the detector's input
 resolution and normalised with the mean/std from its DeepfakeBench config.
@@ -9,7 +9,7 @@ The script prints how many checkpoint weights were loaded / missing; both 'missi
 (close to) zero, otherwise the checkpoint does not match the model and the scores are meaningless.
 
 Usage:
-  python dfb_score.py --dfb-root /shared/g00111314/projects/DeepfakeBench --detector xception \
+  python dfb_score.py --dfb-root $DFB --detector xception \
       --images <folder> --out ../results/dfb/xception_X.json
 """
 import os

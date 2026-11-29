@@ -11,7 +11,7 @@ Zero overlap = no video-level leakage. Some overlap = the high DD-VQA accuracy m
 
 Usage:
   python leakage_check.py --train <training json/jsonl file(s)> --test-dir <DD-VQA c40 test image folder>
-Find the training file with:  find /shared/g00111314/projects/M2F2_Det -iname "*train*" -name "*.json*"
+Find the training file with:  find $M2F2 -iname "*train*" -name "*.json*"
 """
 import os
 import re

@@ -1,4 +1,9 @@
+.DS_Store
 __pycache__/
 *.pyc
-.DS_Store
+*.log
 .ipynb_checkpoints/
+# model weights and the dataset are not stored here (see README)
+*.pth
+*.bin
+*.safetensors

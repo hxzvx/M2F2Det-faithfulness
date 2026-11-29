@@ -12,16 +12,17 @@
 # Submit from the project code folder:  sbatch run_dfb.sh
 
 cd "$SLURM_SUBMIT_DIR"
+source ./config.sh
 module load ml/gpu
-source /shared/g00111314/envs/mlr512/bin/activate
+source $VENV/bin/activate
 export PYTHONUNBUFFERED=1
-R=/shared/g00111314/projects/DeepfakeBench
+R=$DFB
 mkdir -p ../results/dfb
 
 for det in xception ucf; do
-  for pair in "DDVQA:/shared/g00111314/projects/M2F2_Det/utils/DDVQA_images/c40/test" \
-              "TriDF_ours:/shared/g00111314/data/TriDF_m2f2/images" \
-              "CelebDF:/shared/g00111314/data/CelebDF_m2f2/images"; do
+  for pair in "DDVQA:$M2F2/utils/DDVQA_images/c40/test" \
+              "TriDF_ours:$DATA/TriDF_m2f2/images" \
+              "CelebDF:$DATA/CelebDF_m2f2/images"; do
     name=${pair%%:*}; dir=${pair#*:}
     if [ -f ../results/dfb/${det}_${name}.json ]; then echo "skip ${det} ${name} (done)"; continue; fi
     python dfb_score.py --dfb-root $R --detector $det --images $dir --out ../results/dfb/${det}_${name}.json || exit 1

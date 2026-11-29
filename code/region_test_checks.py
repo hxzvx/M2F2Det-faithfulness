@@ -2,7 +2,7 @@
 Region test, checks: does the removal work, positive control, edit artifacts. Runs on the Mac, no GPU.
 
 Inputs (copied from outputs/causal/ on the HPC): causal_raw.jsonl, causal_expl.jsonl
-Needs hint_test_v1_score.py next to it (keyword stance, same as steps 8/9).
+Needs verdicts.py next to it (keyword stance).
 
 1. Removal checks - was the region really removed, and does the MODEL see the change?
    per operator: pixel correlation inside the mask, high-frequency energy kept inside, change

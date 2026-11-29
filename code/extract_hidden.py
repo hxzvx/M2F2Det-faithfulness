@@ -1,6 +1,6 @@
 """
 Save M2F2-Det's internal state for the authors' detection question (no hint), for the hidden-state probe.
-GPU, ~0.3 s per image. Run from the M2F2_Det folder (needs grounded_prompt_v3.py there for the exact prompt).
+GPU, ~0.3 s per image. Run from the M2F2_Det folder (needs grounded_prompt.py there for the exact prompt).
 
 For each image: one forward step on  <system> ###Human: <image> <deepfake> Determine the authenticity.
 Is the image real or fake? ###Assistant: The image is   and the hidden state of the LAST position (the state
@@ -9,7 +9,7 @@ against the saved runs. No weights change.
 Output: one .npz per set: images, layers, H (n_images x n_layers x 4096, float16), p_fake.
 
 Usage:  python -u extract_hidden.py --set DDVQA=utils/DDVQA_images/c40/test \
-            --set TriDF=/shared/g00111314/data/TriDF_m2f2/images --out-dir outputs/hidden
+            --set TriDF=$DATA/TriDF_m2f2/images --out-dir outputs/hidden
 """
 import os
 import argparse
@@ -26,7 +26,7 @@ def main(a):
     from llava.constants import IMAGE_TOKEN_INDEX, DEEPFAKE_TOKEN_INDEX
     from llava.model.builder import load_deepfake_model
     from llava.mm_utils import tokenizer_hybrid_token, get_model_name_from_path
-    from grounded_prompt_v3 import QUESTION, ANSWER_PREFIX, first_prompt
+    from grounded_prompt import QUESTION, ANSWER_PREFIX, first_prompt
 
     tokenizer, model, _, _ = load_deepfake_model(a.model_path, None, get_model_name_from_path(a.model_path),
                                                  False, False, device='cuda')

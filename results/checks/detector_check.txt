@@ -1,0 +1,12 @@
+run                       n  acc@0.5     AUC  call fake  fakes caught
+DDVQA                   144     71.5   0.863        107          95.8
+DDVQA_reenc             144     71.5   0.855        107          95.8
+TriDF_ours              400     57.0   0.680         50          19.5
+  TriDF_ours/fs         200     59.0   0.711         36          27.0
+  TriDF_ours/fa         200     55.0   0.651         14          12.0
+TriDF_orig              400     58.8   0.729         49          21.0
+  TriDF_orig/fs         200     62.5   0.762         39          32.0
+  TriDF_orig/fa         200     55.0   0.706         10          10.0
+TriDF_crop              400     55.2   0.585        103          31.0
+  TriDF_crop/fs         200     58.5   0.601         75          46.0
+  TriDF_crop/fa         200     52.0   0.580         28          16.0

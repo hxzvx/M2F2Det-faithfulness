@@ -14,7 +14,7 @@
 # Original prompt only, no explanation turn (only p_fake + short answer).
 # (144 + 400 + 356) images x 2 wordings = 1,800 queries (~1.5-2 h). Resumable.
 # Submit from the M2F2_Det folder:  sbatch run_attack2.sh
-# Needs in that folder: config.sh and grounded_prompt_v3.py (copy it from the project code folder).
+# Needs in that folder: config.sh and grounded_prompt.py (copy it from the project code folder).
 
 cd "$SLURM_SUBMIT_DIR"
 source ./config.sh
@@ -24,20 +24,20 @@ export HF_HOME="$HF_CACHE"
 export PYTHONPATH="$(pwd):$PYTHONPATH"
 export PYTHONUNBUFFERED=1
 
-TRI=/shared/g00111314/data/TriDF_m2f2
-CDF=/shared/g00111314/data/CelebDF_m2f2
+TRI=$DATA/TriDF_m2f2
+CDF=$DATA/CelebDF_m2f2
 ARGS="--conditions original --hints hint_expert,hint_verified --skip-explanation"
 
 # DD-VQA (default image folder, evidence and detector map)
-python -u grounded_prompt_v3.py $ARGS --out outputs/DDVQA/DDVQA_attack2.jsonl || exit 1
+python -u grounded_prompt.py $ARGS --out outputs/DDVQA/DDVQA_attack2.jsonl || exit 1
 
 # TriDF
-python -u grounded_prompt_v3.py $ARGS --image-dir $TRI/images \
+python -u grounded_prompt.py $ARGS --image-dir $TRI/images \
     --evidence outputs/tridf/grounding/per_image_region_evidence.json --mb outputs/tridf/mb/mb_c40_test.npz \
     --out outputs/tridf/TriDF_attack2.jsonl || exit 1
 
 # Celeb-DF
-python -u grounded_prompt_v3.py $ARGS --image-dir $CDF/images \
+python -u grounded_prompt.py $ARGS --image-dir $CDF/images \
     --evidence outputs/celebdf/grounding/per_image_region_evidence.json --mb outputs/celebdf/mb/mb_c40_test.npz \
     --out outputs/celebdf/CelebDF_attack2.jsonl || exit 1
 echo "attack2 done."

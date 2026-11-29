@@ -11,7 +11,7 @@ Balanced: all real test videos and the same number of fake test videos (random, 
 Names follow the project rule: 5_cdf_<video> = real, 1_cdf_<video> = fake.
 
 Usage:
-  python celebdf_prepare.py --root /shared/g00111314/data/Celeb-DF-v2 --out /shared/g00111314/data/CelebDF_m2f2
+  python celebdf_prepare.py --root $DATA/Celeb-DF-v2 --out $DATA/CelebDF_m2f2
   (--root must contain List_of_testing_videos.txt and the folders named in it,
    e.g. Celeb-real/, YouTube-real/, Celeb-synthesis/)
 """

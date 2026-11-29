@@ -11,9 +11,9 @@ Output: one JSON file {"<image stem>": {"p_fake": .., "face_found": ..}} plus a 
 (accuracy at 0.5, AUC, images called fake, fakes caught; TriDF also per type).
 
 Run from anywhere (the script adds the Effort code to the path):
-  python effort_score.py --effort-root /shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench \
+  python effort_score.py --effort-root $EFFORT \
       --weights <...>/effort_ffpp.pth --landmarks <...>/shape_predictor_81_face_landmarks.dat \
-      --images /shared/g00111314/data/checks/tridf_orig --out ../results/effort/effort_TriDF.json
+      --images $DATA/checks/tridf_orig --out ../results/effort/effort_TriDF.json
 """
 import os
 import sys

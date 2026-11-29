@@ -1,6 +1,6 @@
 """
 Extract M2F2-Det's forgery attention map M_b and the detector's fake probability
-for every DD-VQA c40 test image.
+for every image in a folder (.jpg or .png; DD-VQA c40 test by default).
 
 In the released code, M_b is `clip_scores` inside M2F2Det.forward
 (llava/model/deepfake/M2F2Det/model.py): the cosine similarity between each of
@@ -92,7 +92,7 @@ def main(args):
     model = model.to('cuda')
     model.load_deepfake_encoder(model.config.deepfake_model_path, verbose=True)
 
-    files = sorted(glob.glob(os.path.join(args.image_dir, '*.jpg')))
+    files = sorted(glob.glob(os.path.join(args.image_dir, '*.jpg')) + glob.glob(os.path.join(args.image_dir, '*.png')))
     print(f'Found {len(files)} images', flush=True)
     os.makedirs(os.path.join(args.out_dir, 'overlays'), exist_ok=True)
 
@@ -143,7 +143,7 @@ def main(args):
         for i in np.where(labels == cls)[0][:6]:
             img = Image.open(os.path.join(args.image_dir, names[i])).convert('RGB')
             title = f"{names[i]} {'fake' if cls else 'real'} p1={probs[i,1]:.2f}"
-            save_overlay(img, maps_raw[i], os.path.join(args.out_dir, 'overlays', names[i].replace('.jpg', '.png')), title)
+            save_overlay(img, maps_raw[i], os.path.join(args.out_dir, 'overlays', os.path.splitext(names[i])[0] + '.png'), title)
     print('Done.', flush=True)
 
 

@@ -23,7 +23,7 @@ TriDF region names are mapped onto our five parts (eyes, eyebrows, nose, mouth, 
 Any region name not in the map is listed in the summary; check it and extend the map if needed.
 
 Usage (from the project code folder):
-  python tridf_prepare.py --root /shared/g00111314/data/TriDF --out /shared/g00111314/data/TriDF_m2f2 --n-per-class 100
+  python tridf_prepare.py --root $DATA/TriDF --out $DATA/TriDF_m2f2 --n-per-class 100
 """
 import os
 import ast

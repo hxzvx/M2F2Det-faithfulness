@@ -23,7 +23,7 @@ model called fake, for the original and the grounded condition. Two team members
 (yes / no / unsure) by hand, exactly like hallucination_labels.csv in the report.
 
 Usage (laptop or login node, a few seconds):
-  python -u grounded_score.py --run /shared/g00111314/projects/M2F2_Det/outputs/DDVQA/DDVQA_grounded_c40.jsonl \
+  python -u grounded_score.py --run $M2F2/outputs/DDVQA/DDVQA_grounded_c40.jsonl \
       --out ../results/grounded
 Works on a partial file (while the job is running): conditions are scored on the images they have.
 """

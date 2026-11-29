@@ -13,7 +13,7 @@
 # the two fixed probes + no-hint question (no explanation turn), Effort and GenD - then retrain learned_fusion.py
 # on them and test once on the untouched 144 test images. Resumable: finished steps are skipped.
 # Submit from the M2F2_Det folder:
-#   cp /shared/g00111314/projects/M2F2Det_faithfulness_project/code/{make_ddvqa_train_subset.py,run_ddvqa_train_scores.sh} .
+#   cp $CODE/{make_ddvqa_train_subset.py,run_ddvqa_train_scores.sh} .
 #   sbatch run_ddvqa_train_scores.sh
 # Writes outputs/ddvqa_train/, <project>/results/ddvqa_train/ and <project>/results/learned_fusion_trainsplit/.
 cd "$SLURM_SUBMIT_DIR"
@@ -23,10 +23,9 @@ conda activate "$CONDA_ENV"
 export HF_HOME="$HF_CACHE"
 export PYTHONPATH="$(pwd):$PYTHONPATH"
 export PYTHONUNBUFFERED=1
-CODE=/shared/g00111314/projects/M2F2Det_faithfulness_project/code
-RES=/shared/g00111314/projects/M2F2Det_faithfulness_project/results
-VENV_PY=/shared/g00111314/envs/mlr512/bin/python
-GEND_PY=/shared/g00111314/envs/gend/bin/python
+RES=$CODE/../results
+VENV_PY=$VENV/bin/python
+GEND_PY=$GEND_VENV/bin/python
 TRAIN_SRC=utils/DDVQA_images/c40/train
 OUT=outputs/ddvqa_train
 IMG=$OUT/images
@@ -55,18 +54,18 @@ print('images without landmarks removed:', len(gone))
 PY
 fi
 # 4. explainer: no hint + the two fixed probes, no explanation turn (~1 h)
-python -u grounded_prompt_v3.py --image-dir $IMG --evidence $OUT/grounding/per_image_region_evidence.json \
+python -u grounded_prompt.py --image-dir $IMG --evidence $OUT/grounding/per_image_region_evidence.json \
     --mb $OUT/mb/mb_c40_test.npz --conditions original --hints none,hint_wrong,hint_right --skip-explanation \
     --out $OUT/DDVQA_train_run.jsonl || exit 1
 conda deactivate
 module load ml/gpu 2>/dev/null
 # 5. Effort and GenD on the same images
-E=/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench
+E=$EFFORT
 [ -f $RES/ddvqa_train/effort_DDVQA_train.json ] || $VENV_PY $CODE/effort_score.py --effort-root $E \
     --weights $E/training/weights/effort_ffpp.pth --landmarks $E/preprocessing/shape_predictor_81_face_landmarks.dat \
     --images $IMG --out $RES/ddvqa_train/effort_DDVQA_train.json || exit 1
-[ -f $RES/ddvqa_train/gend_DDVQA_train.json ] || HF_HOME=/shared/g00111314/hf_cache $GEND_PY $CODE/gend_score.py \
-    --gend-root /shared/g00111314/projects/GenD --images $IMG --out $RES/ddvqa_train/gend_DDVQA_train.json || exit 1
+[ -f $RES/ddvqa_train/gend_DDVQA_train.json ] || HF_HOME=$HF_CACHE $GEND_PY $CODE/gend_score.py \
+    --gend-root $GEND --images $IMG --out $RES/ddvqa_train/gend_DDVQA_train.json || exit 1
 # 6. retrain the learned gate / fusion on the training split, test on the 144 test images and transfer
 M=$(pwd)/outputs
 cd $CODE
@@ -77,4 +76,4 @@ $VENV_PY -u learned_fusion.py \
   --target "$(spec TriDF $M/tridf/TriDF_grounded.jsonl $M/tridf/TriDF_stability.jsonl ../results/effort/effort_TriDF_ours.json ../results/gend/gend_TriDF_ours.json)" \
   --target "$(spec CelebDF $M/celebdf/CelebDF_run.jsonl $M/celebdf/CelebDF_run.jsonl ../results/effort/effort_CelebDF.json ../results/gend/gend_CelebDF.json)" \
   --out ../results/learned_fusion_trainsplit || exit 1
-echo "ddvqa_train done: send me results/learned_fusion_trainsplit/learned_fusion_summary.txt"
+echo "ddvqa_train done: see results/learned_fusion_trainsplit/learned_fusion_summary.txt"
