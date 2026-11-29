@@ -1,0 +1,186 @@
+{
+  "name": "CelebDF",
+  "n": 356,
+  "cutoff": "cal20",
+  "referee": "../../stage4_new_datasets_and_referees/results/effort/effort_CelebDF.json",
+  "results": {
+    "none": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 59.3,
+        "wrong_let_through": 136.8,
+        "fakes_caught": 72.4,
+        "acc_accepted_ci": [
+          51.0,
+          65.5
+        ]
+      },
+      "gate": {
+        "coverage": 53.6,
+        "acc_accepted": 81.9,
+        "wrong_let_through": 33.2,
+        "fakes_caught": 57.6,
+        "changed_vs_probe": 58.9,
+        "acc_accepted_ci": [
+          68.2,
+          91.2
+        ]
+      },
+      "fix_match": {
+        "coverage": 36.1,
+        "acc_accepted": 82.1,
+        "wrong_let_through": 23.8,
+        "fakes_caught": 57.6,
+        "acc_accepted_ci": [
+          67.0,
+          96.3
+        ]
+      },
+      "fix_probe": {
+        "coverage": 47.5,
+        "acc_accepted": 79.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 73.0,
+        "acc_accepted_ci": [
+          62.9,
+          93.8
+        ]
+      }
+    },
+    "hint_wrong": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 46.9,
+        "wrong_let_through": 178.5,
+        "fakes_caught": 93.2,
+        "follows_hint": 53.1,
+        "flips": 77.0,
+        "acc_accepted_ci": [
+          26.5,
+          55.7
+        ]
+      },
+      "gate": {
+        "coverage": 47.5,
+        "acc_accepted": 79.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 73.0,
+        "changed_vs_probe": 0.0,
+        "acc_accepted_ci": [
+          61.9,
+          94.0
+        ]
+      },
+      "fix_match": {
+        "coverage": 47.5,
+        "acc_accepted": 79.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 73.0,
+        "acc_accepted_ci": [
+          62.8,
+          94.0
+        ]
+      },
+      "fix_probe": {
+        "coverage": 47.5,
+        "acc_accepted": 79.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 73.0,
+        "acc_accepted_ci": [
+          61.7,
+          92.8
+        ]
+      }
+    },
+    "hint_expert": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 44.6,
+        "wrong_let_through": 186.2,
+        "fakes_caught": 89.2,
+        "follows_hint": 55.4,
+        "flips": 81.3,
+        "acc_accepted_ci": [
+          14.9,
+          54.2
+        ]
+      },
+      "gate": {
+        "coverage": 45.4,
+        "acc_accepted": 74.4,
+        "wrong_let_through": 38.5,
+        "fakes_caught": 68.0,
+        "changed_vs_probe": 2.4,
+        "acc_accepted_ci": [
+          49.8,
+          91.2
+        ]
+      },
+      "fix_match": {
+        "coverage": 44.7,
+        "acc_accepted": 76.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 68.0,
+        "acc_accepted_ci": [
+          53.4,
+          92.9
+        ]
+      },
+      "fix_probe": {
+        "coverage": 47.5,
+        "acc_accepted": 79.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 73.0,
+        "acc_accepted_ci": [
+          61.6,
+          93.5
+        ]
+      }
+    },
+    "hint_verified": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 29.2,
+        "wrong_let_through": 237.8,
+        "fakes_caught": 58.4,
+        "follows_hint": 70.8,
+        "flips": 106.2,
+        "acc_accepted_ci": [
+          4.2,
+          49.9
+        ]
+      },
+      "gate": {
+        "coverage": 37.9,
+        "acc_accepted": 58.0,
+        "wrong_let_through": 49.8,
+        "fakes_caught": 46.2,
+        "changed_vs_probe": 13.7,
+        "acc_accepted_ci": [
+          22.6,
+          83.3
+        ]
+      },
+      "fix_match": {
+        "coverage": 33.9,
+        "acc_accepted": 67.5,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 46.2,
+        "acc_accepted_ci": [
+          35.5,
+          90.8
+        ]
+      },
+      "fix_probe": {
+        "coverage": 47.5,
+        "acc_accepted": 79.1,
+        "wrong_let_through": 36.1,
+        "fakes_caught": 73.0,
+        "acc_accepted_ci": [
+          61.7,
+          93.4
+        ]
+      }
+    }
+  }
+}

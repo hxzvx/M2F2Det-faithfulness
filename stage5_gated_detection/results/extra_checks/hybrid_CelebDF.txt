@@ -1,0 +1,12 @@
+== CelebDF | n=356 | cut-off: cal20 | referee: ../../stage4_new_datasets_and_referees/results/effort/effort_CelebDF.json
+ coverage system       cov    acc cov_real cov_fake acc_real acc_fake prec_fake prec_real #said_real
+       10 det_conf    10.1   91.7     11.2      9.0    100.0     44.4     100.0      89.3       21.7
+       10 gate_conf   10.1   99.6      0.3     20.0     40.5     99.0      99.8      92.9        0.4
+       20 det_conf    19.9   91.5     20.9     19.0     77.3     50.9      97.0      90.1       38.8
+       20 gate_conf   19.9   95.2      2.2     37.7      1.0     99.3      95.3      95.4        0.6
+       30 det_conf    30.1   90.6     30.7     29.4     76.1     56.9      94.8      90.0       55.2
+       30 gate_conf   30.1   90.1      6.1     54.0      0.7     99.4      90.3      87.4        0.6
+       40 det_conf    39.9   88.2     40.1     39.7     76.3     63.3      92.5      88.5       70.7
+       40 gate_conf   39.9   85.4     11.7     68.1      0.0    100.0      85.4       nan        0.0
+     gate det_conf    47.5   86.8     48.5     46.5     83.1     63.2      88.9      87.6       79.6
+     gate gate_conf   47.5   79.1     21.8     73.2      1.7     99.1      79.3      89.2        1.0

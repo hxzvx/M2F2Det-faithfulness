@@ -1,0 +1,191 @@
+{
+  "name": "CelebDF",
+  "n": 356,
+  "referee": "../../stage4_new_datasets_and_referees/results/effort/effort_CelebDF.json",
+  "by_labels": {
+    "20": {
+      "A": {
+        "coverage": 47.5,
+        "acc": 79.1,
+        "cov_real": 21.8,
+        "acc_real": 1.7,
+        "prec_real": 89.2,
+        "cov_fake": 73.2,
+        "acc_fake": 99.1,
+        "prec_fake": 79.3,
+        "fakes_caught": 73.0,
+        "bal_acc": 50.4,
+        "acc_ci95": [
+          61.3,
+          93.8
+        ]
+      },
+      "REF@A": {
+        "coverage": 47.5,
+        "acc": 86.8,
+        "cov_real": 48.5,
+        "acc_real": 83.1,
+        "prec_real": 87.6,
+        "cov_fake": 46.5,
+        "acc_fake": 63.2,
+        "prec_fake": 88.9,
+        "fakes_caught": 40.4,
+        "bal_acc": 73.2
+      },
+      "B": {
+        "coverage": 29.8,
+        "acc": 80.0,
+        "cov_real": 25.9,
+        "acc_real": 58.7,
+        "prec_real": 84.3,
+        "cov_fake": 33.6,
+        "acc_fake": 81.2,
+        "prec_fake": 82.6,
+        "fakes_caught": 29.1,
+        "bal_acc": 70.0,
+        "acc_ci95": [
+          64.1,
+          93.3
+        ]
+      },
+      "REF@B": {
+        "coverage": 29.8,
+        "acc": 90.2,
+        "cov_real": 30.0,
+        "acc_real": 77.7,
+        "prec_real": 89.3,
+        "cov_fake": 29.5,
+        "acc_fake": 57.3,
+        "prec_fake": 94.3,
+        "fakes_caught": 25.5,
+        "bal_acc": 67.6
+      },
+      "C": {
+        "coverage": 56.9,
+        "acc": 78.9,
+        "cov_real": 55.8,
+        "acc_real": 76.6,
+        "prec_real": 80.9,
+        "cov_fake": 58.1,
+        "acc_fake": 80.8,
+        "prec_fake": 80.2,
+        "fakes_caught": 46.5,
+        "bal_acc": 78.7,
+        "acc_ci95": [
+          68.2,
+          87.9
+        ]
+      },
+      "REF@C": {
+        "coverage": 56.9,
+        "acc": 85.4,
+        "cov_real": 55.5,
+        "acc_real": 79.2,
+        "prec_real": 85.8,
+        "cov_fake": 58.4,
+        "acc_fake": 73.5,
+        "prec_fake": 89.3,
+        "fakes_caught": 48.7,
+        "bal_acc": 76.4
+      },
+      "median_thresholds": {
+        "t_shared": 0.0,
+        "t_R": 0.0,
+        "t_F": 0.2993,
+        "t_det": 0.6453
+      }
+    },
+    "50": {
+      "A": {
+        "coverage": 47.9,
+        "acc": 79.4,
+        "cov_real": 20.8,
+        "acc_real": 0.5,
+        "prec_real": 69.9,
+        "cov_fake": 75.0,
+        "acc_fake": 99.8,
+        "prec_fake": 79.5,
+        "fakes_caught": 75.0,
+        "bal_acc": 50.2,
+        "acc_ci95": [
+          66.3,
+          92.0
+        ]
+      },
+      "REF@A": {
+        "coverage": 47.9,
+        "acc": 87.5,
+        "cov_real": 48.0,
+        "acc_real": 84.9,
+        "prec_real": 87.5,
+        "cov_fake": 47.8,
+        "acc_fake": 67.3,
+        "prec_fake": 90.2,
+        "fakes_caught": 41.6,
+        "bal_acc": 76.1
+      },
+      "B": {
+        "coverage": 29.1,
+        "acc": 80.8,
+        "cov_real": 28.9,
+        "acc_real": 68.7,
+        "prec_real": 83.9,
+        "cov_fake": 29.3,
+        "acc_fake": 75.7,
+        "prec_fake": 83.6,
+        "fakes_caught": 23.8,
+        "bal_acc": 72.2,
+        "acc_ci95": [
+          69.3,
+          94.4
+        ]
+      },
+      "REF@B": {
+        "coverage": 29.1,
+        "acc": 90.9,
+        "cov_real": 29.4,
+        "acc_real": 82.5,
+        "prec_real": 89.9,
+        "cov_fake": 28.9,
+        "acc_fake": 59.3,
+        "prec_fake": 95.4,
+        "fakes_caught": 24.9,
+        "bal_acc": 71.0
+      },
+      "C": {
+        "coverage": 54.6,
+        "acc": 79.9,
+        "cov_real": 53.5,
+        "acc_real": 78.1,
+        "prec_real": 81.3,
+        "cov_fake": 55.6,
+        "acc_fake": 81.4,
+        "prec_fake": 80.7,
+        "fakes_caught": 45.0,
+        "bal_acc": 79.8,
+        "acc_ci95": [
+          69.9,
+          88.0
+        ]
+      },
+      "REF@C": {
+        "coverage": 54.6,
+        "acc": 86.8,
+        "cov_real": 52.8,
+        "acc_real": 82.4,
+        "prec_real": 86.7,
+        "cov_fake": 56.3,
+        "acc_fake": 75.6,
+        "prec_fake": 90.2,
+        "fakes_caught": 48.0,
+        "bal_acc": 79.0
+      },
+      "median_thresholds": {
+        "t_shared": 0.0,
+        "t_R": 0.0,
+        "t_F": 0.8139,
+        "t_det": 0.6296
+      }
+    }
+  }
+}
