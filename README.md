@@ -11,8 +11,8 @@ MLR 512 Advanced Computer Vision · American University of Sharjah · Fall 2026
 <p align="center"><em>M2F2-Det (Guo et al., CVPR 2025) with our five test points.</em></p>
 
 Multimodal deepfake detectors such as M2F2-Det return a real/fake verdict together with a written explanation.
-We test whether these explanations are **faithful**, i.e. whether they reflect what actually drives the verdict,
-and propose **Faithfulness-Gated Detection**: a verdict is accepted only if two fixed probes with opposite
+We test whether these explanations are **faithful** (whether they reflect what actually drives the verdict).
+**Faithfulness-Gated Detection**: a verdict is accepted only if two fixed probes with opposite
 suggestions ("I think it is real / fake") agree and an image-only detector confirms it. The model is never
 retrained, and the user's own question never enters the decision.
 
