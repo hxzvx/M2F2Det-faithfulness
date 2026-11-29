@@ -227,7 +227,7 @@ as a batch job.
 
 
 
-## 8. Acknowledgements
+## 7. Acknowledgements
 
 We thank Prof. Omar Arif for his guidance, and the authors of M2F2-Det, DD-VQA, TriDF, Celeb-DF, Effort, GenD,
 DeepfakeBench and LaMa for releasing their code, models and data.
