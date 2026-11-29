@@ -372,13 +372,4 @@ stored twice). `results/` holds what the analysis scripts saved:
 
 Check the files with `cd results && sha256sum -c SHA256SUMS.txt` (on a Mac: `shasum -a 256 -c SHA256SUMS.txt`).
 
----
 
-## 8. Good to know
-
-- The test images, the M2F2-Det, LaMa, Effort, GenD, Xception and UCF weights, and the TriDF and
-  Celeb-DF data are not included, because they belong to their authors.
-- The leakage check needs the DD-VQA training file of the M2F2-Det repository
-  (`find $M2F2 -iname "*train*" -name "*.json*"`).
-- The DD-VQA gate was designed after seeing the DD-VQA hint results, and the Effort referee was chosen
-  after the TriDF results; the Celeb-DF run used settings fixed in advance (see Sec. VII of the report).
