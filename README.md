@@ -225,18 +225,7 @@ and, if accepted, the model's explanation. With `--user-question` it also shows 
 misleading question, next to the gate's unchanged verdict. `sbatch run_inference.sh` runs three example images
 as a batch job.
 
----
 
-## 7. Citation
-
-```bibtex
-@misc{alghfeli2026faithfulness,
-  title  = {Faithfulness-Gated Deepfake Detection: Evaluating and Improving the Reliability of Vision-Language Models},
-  author = {Alghfeli, Alreem and Altayasinah, Al Zahraa and Al-Zubaidi, Hafsa},
-  note   = {MLR 512 course project, American University of Sharjah},
-  year   = {2026}
-}
-```
 
 ## 8. Acknowledgements
 
