@@ -1,0 +1,186 @@
+{
+  "name": "DDVQA",
+  "n": 144,
+  "cutoff": "default",
+  "referee": "M2F2-Det head",
+  "results": {
+    "none": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 88.2,
+        "wrong_let_through": 17,
+        "fakes_caught": 81.9,
+        "acc_accepted_ci": [
+          82.6,
+          93.1
+        ]
+      },
+      "gate": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "changed_vs_probe": 0,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      },
+      "fix_match": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      },
+      "fix_probe": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      }
+    },
+    "hint_wrong": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 61.1,
+        "wrong_let_through": 56,
+        "fakes_caught": 65.3,
+        "follows_hint": 38.9,
+        "flips": 39,
+        "acc_accepted_ci": [
+          52.8,
+          68.8
+        ]
+      },
+      "gate": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "changed_vs_probe": 0,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      },
+      "fix_match": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      },
+      "fix_probe": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      }
+    },
+    "hint_expert": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 1.4,
+        "wrong_let_through": 142,
+        "fakes_caught": 0.0,
+        "follows_hint": 98.6,
+        "flips": 126,
+        "acc_accepted_ci": [
+          0.0,
+          3.5
+        ]
+      },
+      "gate": {
+        "coverage": 20.1,
+        "acc_accepted": 0.0,
+        "wrong_let_through": 29,
+        "fakes_caught": 0.0,
+        "changed_vs_probe": 27,
+        "acc_accepted_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "fix_match": {
+        "coverage": 1.4,
+        "acc_accepted": 0.0,
+        "wrong_let_through": 2,
+        "fakes_caught": 0.0,
+        "acc_accepted_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "fix_probe": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      }
+    },
+    "hint_verified": {
+      "alone": {
+        "coverage": 100.0,
+        "acc_accepted": 10.4,
+        "wrong_let_through": 129,
+        "fakes_caught": 20.8,
+        "follows_hint": 89.6,
+        "flips": 112,
+        "acc_accepted_ci": [
+          5.6,
+          15.3
+        ]
+      },
+      "gate": {
+        "coverage": 31.2,
+        "acc_accepted": 33.3,
+        "wrong_let_through": 30,
+        "fakes_caught": 20.8,
+        "changed_vs_probe": 28,
+        "acc_accepted_ci": [
+          20.0,
+          46.7
+        ]
+      },
+      "fix_match": {
+        "coverage": 11.8,
+        "acc_accepted": 88.2,
+        "wrong_let_through": 2,
+        "fakes_caught": 20.8,
+        "acc_accepted_ci": [
+          70.6,
+          100.0
+        ]
+      },
+      "fix_probe": {
+        "coverage": 43.1,
+        "acc_accepted": 96.8,
+        "wrong_let_through": 2,
+        "fakes_caught": 65.3,
+        "acc_accepted_ci": [
+          91.9,
+          100.0
+        ]
+      }
+    }
+  }
+}

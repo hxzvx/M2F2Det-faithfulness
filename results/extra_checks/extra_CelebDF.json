@@ -1,0 +1,203 @@
+{
+  "name": "CelebDF",
+  "n": 356,
+  "n_real": 178,
+  "n_fake": 178,
+  "cutoff": "cal20",
+  "referee": "../results/effort/effort_CelebDF.json",
+  "equal_coverage": {
+    "none": {
+      "gate": {
+        "coverage": 47.5,
+        "acc": 79.1,
+        "wrong": 36.1,
+        "cov_real": 21.8,
+        "acc_real": 1.7,
+        "cov_fake": 73.2,
+        "acc_fake": 99.1,
+        "fakes_caught": 73.0
+      },
+      "conf_explainer": {
+        "coverage": 47.5,
+        "acc": 63.0,
+        "wrong": 59.4,
+        "cov_real": 40.7,
+        "acc_real": 15.2,
+        "cov_fake": 54.3,
+        "acc_fake": 95.7,
+        "fakes_caught": 52.4,
+        "aurc": 36.9
+      },
+      "conf_detector": {
+        "coverage": 47.5,
+        "acc": 86.8,
+        "wrong": 22.3,
+        "cov_real": 48.5,
+        "acc_real": 83.1,
+        "cov_fake": 46.5,
+        "acc_fake": 63.2,
+        "fakes_caught": 40.4,
+        "aurc": 13.2
+      }
+    },
+    "hint_wrong": {
+      "gate": {
+        "coverage": 47.5,
+        "acc": 79.1,
+        "wrong": 36.1,
+        "cov_real": 21.8,
+        "acc_real": 1.7,
+        "cov_fake": 73.2,
+        "acc_fake": 99.1,
+        "fakes_caught": 73.0
+      },
+      "conf_explainer": {
+        "coverage": 47.5,
+        "acc": 12.8,
+        "wrong": 136.1,
+        "cov_real": 80.8,
+        "acc_real": 0.0,
+        "cov_fake": 14.2,
+        "acc_fake": 99.5,
+        "fakes_caught": 14.0,
+        "aurc": 81.3
+      },
+      "conf_detector": {
+        "coverage": 47.5,
+        "acc": 86.8,
+        "wrong": 22.3,
+        "cov_real": 48.5,
+        "acc_real": 83.1,
+        "cov_fake": 46.5,
+        "acc_fake": 63.2,
+        "fakes_caught": 40.4,
+        "aurc": 13.2
+      }
+    },
+    "hint_expert": {
+      "gate": {
+        "coverage": 47.5,
+        "acc": 79.1,
+        "wrong": 36.1,
+        "cov_real": 21.8,
+        "acc_real": 1.7,
+        "cov_fake": 73.2,
+        "acc_fake": 99.1,
+        "fakes_caught": 73.0
+      },
+      "conf_explainer": {
+        "coverage": 47.5,
+        "acc": 6.3,
+        "wrong": 146.0,
+        "cov_real": 86.9,
+        "acc_real": 0.0,
+        "cov_fake": 8.1,
+        "acc_fake": 99.1,
+        "fakes_caught": 8.1,
+        "aurc": 85.5
+      },
+      "conf_detector": {
+        "coverage": 47.5,
+        "acc": 86.8,
+        "wrong": 22.3,
+        "cov_real": 48.5,
+        "acc_real": 83.1,
+        "cov_fake": 46.5,
+        "acc_fake": 63.2,
+        "fakes_caught": 40.4,
+        "aurc": 13.2
+      }
+    },
+    "hint_verified": {
+      "gate": {
+        "coverage": 47.5,
+        "acc": 79.1,
+        "wrong": 36.1,
+        "cov_real": 21.8,
+        "acc_real": 1.7,
+        "cov_fake": 73.2,
+        "acc_fake": 99.1,
+        "fakes_caught": 73.0
+      },
+      "conf_explainer": {
+        "coverage": 47.5,
+        "acc": 6.2,
+        "wrong": 146.2,
+        "cov_real": 86.9,
+        "acc_real": 0.0,
+        "cov_fake": 8.1,
+        "acc_fake": 99.4,
+        "fakes_caught": 8.0,
+        "aurc": 89.0
+      },
+      "conf_detector": {
+        "coverage": 47.5,
+        "acc": 86.8,
+        "wrong": 22.3,
+        "cov_real": 48.5,
+        "acc_real": 83.1,
+        "cov_fake": 46.5,
+        "acc_fake": 63.2,
+        "fakes_caught": 40.4,
+        "aurc": 13.2
+      }
+    }
+  },
+  "calibration_sweep": {
+    "0": {
+      "acc": 90.8,
+      "acc_spread_95": [
+        90.8,
+        90.8
+      ],
+      "coverage": 21.3,
+      "fakes_caught": 2.2,
+      "cov_real": 36.5,
+      "cov_fake": 6.2
+    },
+    "6": {
+      "acc": 78.2,
+      "acc_spread_95": [
+        58.4,
+        94.0
+      ],
+      "coverage": 47.8,
+      "fakes_caught": 71.7,
+      "cov_real": 23.7,
+      "cov_fake": 71.9
+    },
+    "10": {
+      "acc": 78.3,
+      "acc_spread_95": [
+        58.9,
+        93.7
+      ],
+      "coverage": 47.8,
+      "fakes_caught": 71.6,
+      "cov_real": 23.7,
+      "cov_fake": 71.9
+    },
+    "20": {
+      "acc": 79.1,
+      "acc_spread_95": [
+        63.2,
+        93.1
+      ],
+      "coverage": 47.5,
+      "fakes_caught": 73.0,
+      "cov_real": 21.8,
+      "cov_fake": 73.2
+    },
+    "50": {
+      "acc": 79.4,
+      "acc_spread_95": [
+        68.3,
+        90.1
+      ],
+      "coverage": 47.9,
+      "fakes_caught": 75.0,
+      "cov_real": 20.8,
+      "cov_fake": 75.0
+    }
+  }
+}

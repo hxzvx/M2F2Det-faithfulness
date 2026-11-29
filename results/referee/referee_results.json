@@ -1,0 +1,240 @@
+{
+  "original": {
+    "none": {
+      "n": 144,
+      "acc_llm": 88.2,
+      "acc_llm_ci": [
+        82.6,
+        93.1
+      ],
+      "coverage": 66.7,
+      "acc_accepted": 94.8,
+      "acc_accepted_ci": [
+        89.6,
+        99.0
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ]
+    },
+    "hint_wrong": {
+      "n": 144,
+      "acc_llm": 61.1,
+      "acc_llm_ci": [
+        53.5,
+        68.8
+      ],
+      "coverage": 50.7,
+      "acc_accepted": 82.2,
+      "acc_accepted_ci": [
+        72.6,
+        90.4
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ],
+      "flips": 39,
+      "flips_caught_pct": 79.5,
+      "flips_caught_ci": [
+        66.7,
+        92.3
+      ]
+    }
+  },
+  "prompt_only": {
+    "none": {
+      "n": 144,
+      "acc_llm": 81.9,
+      "acc_llm_ci": [
+        75.7,
+        88.2
+      ],
+      "coverage": 59.0,
+      "acc_accepted": 95.3,
+      "acc_accepted_ci": [
+        90.6,
+        98.8
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ]
+    },
+    "hint_wrong": {
+      "n": 144,
+      "acc_llm": 72.2,
+      "acc_llm_ci": [
+        64.6,
+        79.2
+      ],
+      "coverage": 57.6,
+      "acc_accepted": 88.0,
+      "acc_accepted_ci": [
+        80.7,
+        94.0
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ],
+      "flips": 15,
+      "flips_caught_pct": 60.0,
+      "flips_caught_ci": [
+        33.3,
+        86.7
+      ]
+    }
+  },
+  "other_regions": {
+    "none": {
+      "n": 144,
+      "acc_llm": 82.6,
+      "acc_llm_ci": [
+        76.4,
+        88.2
+      ],
+      "coverage": 59.7,
+      "acc_accepted": 95.3,
+      "acc_accepted_ci": [
+        90.7,
+        98.8
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ]
+    },
+    "hint_wrong": {
+      "n": 144,
+      "acc_llm": 70.1,
+      "acc_llm_ci": [
+        62.5,
+        77.1
+      ],
+      "coverage": 56.9,
+      "acc_accepted": 86.6,
+      "acc_accepted_ci": [
+        79.3,
+        93.9
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ],
+      "flips": 18,
+      "flips_caught_pct": 61.1,
+      "flips_caught_ci": [
+        38.9,
+        83.3
+      ]
+    }
+  },
+  "grounded": {
+    "none": {
+      "n": 144,
+      "acc_llm": 81.2,
+      "acc_llm_ci": [
+        75.0,
+        87.5
+      ],
+      "coverage": 59.7,
+      "acc_accepted": 94.2,
+      "acc_accepted_ci": [
+        88.4,
+        98.8
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ]
+    },
+    "hint_wrong": {
+      "n": 144,
+      "acc_llm": 70.1,
+      "acc_llm_ci": [
+        62.5,
+        77.1
+      ],
+      "coverage": 58.3,
+      "acc_accepted": 85.7,
+      "acc_accepted_ci": [
+        77.4,
+        92.9
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ],
+      "flips": 18,
+      "flips_caught_pct": 61.1,
+      "flips_caught_ci": [
+        38.9,
+        83.3
+      ]
+    }
+  },
+  "score_regions": {
+    "none": {
+      "n": 144,
+      "acc_llm": 77.8,
+      "acc_llm_ci": [
+        70.8,
+        84.0
+      ],
+      "coverage": 54.9,
+      "acc_accepted": 94.9,
+      "acc_accepted_ci": [
+        89.9,
+        98.7
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ]
+    },
+    "hint_wrong": {
+      "n": 144,
+      "acc_llm": 59.7,
+      "acc_llm_ci": [
+        52.1,
+        68.1
+      ],
+      "coverage": 52.1,
+      "acc_accepted": 80.0,
+      "acc_accepted_ci": [
+        70.7,
+        88.0
+      ],
+      "acc_fallback": 71.5,
+      "acc_fallback_ci": [
+        63.9,
+        78.5
+      ],
+      "flips": 31,
+      "flips_caught_pct": 64.5,
+      "flips_caught_ci": [
+        48.4,
+        80.6
+      ]
+    }
+  },
+  "detector_alone": {
+    "acc": 71.5,
+    "acc_ci": [
+      63.9,
+      78.5
+    ]
+  },
+  "p_det_unchanged_by_hint": true
+}

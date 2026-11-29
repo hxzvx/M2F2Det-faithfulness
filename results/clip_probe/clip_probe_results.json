@@ -1,0 +1,162 @@
+{
+  "LIN": {
+    "design": "trained on 1339 DD-VQA training-split images; tested on the 144 test images",
+    "DDVQA": {
+      "n": 144,
+      "auc": 0.836,
+      "acc@0.5": 74.3,
+      "effort_auc": 0.799,
+      "auc_ci95": [
+        0.768,
+        0.896
+      ],
+      "minus_effort_ci95": [
+        -0.024,
+        0.099
+      ],
+      "minus_effort": 0.037
+    },
+    "TriDF_train_stats": {
+      "n": 400,
+      "auc": 0.781,
+      "acc@0.5": 73.0,
+      "effort_auc": 0.817,
+      "auc_ci95": [
+        0.732,
+        0.826
+      ],
+      "minus_effort_ci95": [
+        -0.086,
+        0.012
+      ],
+      "minus_effort": -0.036
+    },
+    "TriDF_label_free": {
+      "n": 400,
+      "auc": 0.777,
+      "acc@0.5": 72.0,
+      "effort_auc": 0.817,
+      "auc_ci95": [
+        0.729,
+        0.822
+      ],
+      "minus_effort_ci95": [
+        -0.091,
+        0.007
+      ],
+      "minus_effort": -0.04
+    },
+    "CelebDF_train_stats": {
+      "n": 356,
+      "auc": 0.625,
+      "acc@0.5": 54.2,
+      "effort_auc": 0.873,
+      "auc_ci95": [
+        0.57,
+        0.683
+      ],
+      "minus_effort_ci95": [
+        -0.299,
+        -0.193
+      ],
+      "minus_effort": -0.248
+    },
+    "CelebDF_label_free": {
+      "n": 356,
+      "auc": 0.627,
+      "acc@0.5": 59.3,
+      "effort_auc": 0.873,
+      "auc_ci95": [
+        0.571,
+        0.684
+      ],
+      "minus_effort_ci95": [
+        -0.298,
+        -0.19
+      ],
+      "minus_effort": -0.246
+    }
+  },
+  "MLP": {
+    "design": "trained on 1339 DD-VQA training-split images; tested on the 144 test images",
+    "DDVQA": {
+      "n": 144,
+      "auc": 0.819,
+      "acc@0.5": 72.2,
+      "effort_auc": 0.799,
+      "auc_ci95": [
+        0.749,
+        0.883
+      ],
+      "minus_effort_ci95": [
+        -0.04,
+        0.077
+      ],
+      "minus_effort": 0.02
+    },
+    "TriDF_train_stats": {
+      "n": 400,
+      "auc": 0.823,
+      "acc@0.5": 73.5,
+      "effort_auc": 0.817,
+      "auc_ci95": [
+        0.781,
+        0.861
+      ],
+      "minus_effort_ci95": [
+        -0.037,
+        0.05
+      ],
+      "minus_effort": 0.006
+    },
+    "TriDF_label_free": {
+      "n": 400,
+      "auc": 0.808,
+      "acc@0.5": 70.8,
+      "effort_auc": 0.817,
+      "auc_ci95": [
+        0.762,
+        0.851
+      ],
+      "minus_effort_ci95": [
+        -0.053,
+        0.034
+      ],
+      "minus_effort": -0.009
+    },
+    "CelebDF_train_stats": {
+      "n": 356,
+      "auc": 0.62,
+      "acc@0.5": 58.4,
+      "effort_auc": 0.873,
+      "auc_ci95": [
+        0.565,
+        0.677
+      ],
+      "minus_effort_ci95": [
+        -0.309,
+        -0.196
+      ],
+      "minus_effort": -0.253
+    },
+    "CelebDF_label_free": {
+      "n": 356,
+      "auc": 0.597,
+      "acc@0.5": 55.1,
+      "effort_auc": 0.873,
+      "auc_ci95": [
+        0.539,
+        0.657
+      ],
+      "minus_effort_ci95": [
+        -0.333,
+        -0.22
+      ],
+      "minus_effort": -0.276
+    }
+  },
+  "epochs": {
+    "LIN": 107,
+    "MLP": 79
+  }
+}

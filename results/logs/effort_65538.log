@@ -1,0 +1,19 @@
+2026-11-26 12:39:44.639068: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Traceback (most recent call last):
+  File "/shared/g00111314/projects/M2F2Det_faithfulness_project/code/effort_score.py", line 108, in <module>
+    main(a)
+  File "/shared/g00111314/projects/M2F2Det_faithfulness_project/code/effort_score.py", line 48, in main
+    import demo                                    # authors' inference code
+    ^^^^^^^^^^^
+  File "/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench/training/demo.py", line 16, in <module>
+    from detectors import DETECTOR
+  File "/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench/training/detectors/__init__.py", line 10, in <module>
+    from .effort_detector import EffortDetector
+  File "/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench/training/detectors/effort_detector.py", line 21, in <module>
+    from networks import BACKBONE
+  File "/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench/training/networks/__init__.py", line 5, in <module>
+    from .efficientnetb4 import EfficientNetB4
+  File "/shared/g00111314/projects/Effort-AIGI-Detection/DeepfakeBench/training/networks/efficientnetb4.py", line 13, in <module>
+    from efficientnet_pytorch import EfficientNet
+ModuleNotFoundError: No module named 'efficientnet_pytorch'

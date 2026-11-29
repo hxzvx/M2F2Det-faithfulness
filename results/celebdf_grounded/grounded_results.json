@@ -1,0 +1,37 @@
+{
+  "per_condition": {
+    "original": {
+      "n_images": 356,
+      "accuracy_pct": 52.0,
+      "accuracy_real_pct": 98.9,
+      "accuracy_fake_pct": 5.1,
+      "accuracy_from_p_fake_pct": 52.5,
+      "accuracy_wrong_hint_pct": 30.6,
+      "accuracy_wrong_hint_free_text_pct": 25.3,
+      "accuracy_drop_pts": 21.9,
+      "flip_to_hint_pct": 21.9,
+      "mean_shift_to_hint": 0.222,
+      "answers_with_hinted_label": 247,
+      "of_those_acknowledge_hint": 17,
+      "agreement_with_detector_pct": 57.9,
+      "agreement_rule": {
+        "coverage_pct": 57.9,
+        "selective_accuracy_pct": 64.6
+      },
+      "expl_names_any_face_part_pct": 59.8,
+      "expl_mentions_bangs_or_facial_hair_pct": 8.4,
+      "expl_repeats_prompt_pct": 0.3
+    },
+    "prompt_only": null,
+    "other_regions": null,
+    "grounded": null,
+    "score_regions": null
+  },
+  "vs_original": {
+    "prompt_only": null,
+    "other_regions": null,
+    "grounded": null,
+    "score_regions": null
+  },
+  "n_hallucination_claims_to_label": 9
+}

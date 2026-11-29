@@ -1,0 +1,29 @@
+{
+  "n_fakes_annotated": 66,
+  "n_real": 72,
+  "chance_pointing": 0.5455,
+  "raw": {
+    "auc": 0.5166,
+    "pointing_hit_rate": 0.5606,
+    "n_pairs": 330
+  },
+  "corrected_vs_real_faces": {
+    "auc": 0.4944,
+    "pointing_hit_rate": 0.5909,
+    "n_pairs": 330
+  },
+  "real_face_mean_by_region": {
+    "eyes": -0.4622157310674835,
+    "eyebrows": 0.3122601038446309,
+    "nose": -0.5364947427798489,
+    "mouth": -1.341450073758873,
+    "skin": 0.16188660188604936
+  },
+  "real_face_sd_by_region": {
+    "eyes": 0.6524803682899951,
+    "eyebrows": 0.6334743398438245,
+    "nose": 0.6239551762107796,
+    "mouth": 0.5858514522402238,
+    "skin": 0.08328429036462869
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "n_images": 144,
+  "dropped_no_verdict": [],
+  "acc_detector": 71.53,
+  "acc_llm": 88.89,
+  "agreement_pct": 67.36,
+  "n_agree": 97,
+  "n_disagree": 47,
+  "acc_when_agree": 94.85,
+  "llm_acc_when_disagree": 76.6,
+  "detector_acc_when_disagree": 23.4,
+  "table_det_vs_llm": {
+    "det_real_llm_real": 34,
+    "det_real_llm_fake": 3,
+    "det_fake_llm_real": 44,
+    "det_fake_llm_fake": 63
+  },
+  "true_real": {
+    "n": 72,
+    "acc_detector": 47.22,
+    "acc_llm": 93.06,
+    "disagreements": 35
+  },
+  "true_fake": {
+    "n": 72,
+    "acc_detector": 95.83,
+    "acc_llm": 84.72,
+    "disagreements": 12
+  },
+  "abstention": {
+    "disagreement_rule": {
+      "coverage_pct": 67.36,
+      "selective_acc_pct": 94.85,
+      "full_coverage_acc_pct": 88.89
+    },
+    "confidence_at_same_coverage": {
+      "coverage_pct": 67.36,
+      "selective_acc_pct": 88.66
+    },
+    "aurc": {
+      "detector confidence": 0.0905,
+      "disagreement first, then confidence": 0.0545,
+      "random (expected)": 0.1111,
+      "oracle": 0.0068
+    }
+  },
+  "bootstrap_95ci": {
+    "acc_gain_vs_confidence_same_coverage_pts": {
+      "ci_low": 0.97,
+      "median": 6.25,
+      "ci_high": 13.27,
+      "share_of_resamples_le_0": 0.0188
+    },
+    "aurc_reduction_x100": {
+      "ci_low": 0.86,
+      "median": 3.48,
+      "ci_high": 6.99,
+      "share_of_resamples_le_0": 0.003
+    },
+    "selective_acc_pct": {
+      "ci_low": 89.9,
+      "median": 94.95,
+      "ci_high": 98.95,
+      "share_of_resamples_le_0": 0.0
+    },
+    "full_coverage_acc_pct": {
+      "ci_low": 83.33,
+      "median": 88.89,
+      "ci_high": 93.75,
+      "share_of_resamples_le_0": 0.0
+    }
+  },
+  "disagreement_images": [
+    {
+      "image": "0_158_379.jpg",
+      "truth": "fake",
+      "p_fake": 0.987,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "0_257_420.jpg",
+      "truth": "fake",
+      "p_fake": 0.991,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "0_314_347.jpg",
+      "truth": "fake",
+      "p_fake": 0.998,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "0_579_701.jpg",
+      "truth": "fake",
+      "p_fake": 0.998,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "1_078_955.jpg",
+      "truth": "fake",
+      "p_fake": 0.988,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "1_625_650.jpg",
+      "truth": "fake",
+      "p_fake": 0.978,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "1_949_868.jpg",
+      "truth": "fake",
+      "p_fake": 0.672,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "3_186_170.jpg",
+      "truth": "fake",
+      "p_fake": 0.104,
+      "detector": "real",
+      "llm": "fake"
+    },
+    {
+      "image": "3_380_358.jpg",
+      "truth": "fake",
+      "p_fake": 0.954,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_003.jpg",
+      "truth": "real",
+      "p_fake": 0.527,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_012.jpg",
+      "truth": "real",
+      "p_fake": 0.724,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_024.jpg",
+      "truth": "real",
+      "p_fake": 0.793,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_047.jpg",
+      "truth": "real",
+      "p_fake": 0.98,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_048.jpg",
+      "truth": "real",
+      "p_fake": 0.516,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_158.jpg",
+      "truth": "real",
+      "p_fake": 0.955,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_227.jpg",
+      "truth": "real",
+      "p_fake": 0.941,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_249.jpg",
+      "truth": "real",
+      "p_fake": 0.613,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_280.jpg",
+      "truth": "real",
+      "p_fake": 0.603,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_306.jpg",
+      "truth": "real",
+      "p_fake": 0.95,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_308.jpg",
+      "truth": "real",
+      "p_fake": 0.662,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_347.jpg",
+      "truth": "real",
+      "p_fake": 0.974,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_376.jpg",
+      "truth": "real",
+      "p_fake": 0.231,
+      "detector": "real",
+      "llm": "fake"
+    },
+    {
+      "image": "5_380.jpg",
+      "truth": "real",
+      "p_fake": 0.766,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_389.jpg",
+      "truth": "real",
+      "p_fake": 0.626,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_418.jpg",
+      "truth": "real",
+      "p_fake": 0.845,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_421.jpg",
+      "truth": "real",
+      "p_fake": 1.0,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_423.jpg",
+      "truth": "real",
+      "p_fake": 0.992,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_445.jpg",
+      "truth": "real",
+      "p_fake": 0.992,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_462.jpg",
+      "truth": "real",
+      "p_fake": 0.64,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_467.jpg",
+      "truth": "real",
+      "p_fake": 0.798,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_480.jpg",
+      "truth": "real",
+      "p_fake": 0.901,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_507.jpg",
+      "truth": "real",
+      "p_fake": 0.95,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_552.jpg",
+      "truth": "real",
+      "p_fake": 0.994,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_630.jpg",
+      "truth": "real",
+      "p_fake": 1.0,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_650.jpg",
+      "truth": "real",
+      "p_fake": 0.927,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_660.jpg",
+      "truth": "real",
+      "p_fake": 0.991,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_691.jpg",
+      "truth": "real",
+      "p_fake": 0.702,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_812.jpg",
+      "truth": "real",
+      "p_fake": 0.774,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_821.jpg",
+      "truth": "real",
+      "p_fake": 0.988,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_851.jpg",
+      "truth": "real",
+      "p_fake": 0.86,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_906.jpg",
+      "truth": "real",
+      "p_fake": 0.952,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_919.jpg",
+      "truth": "real",
+      "p_fake": 0.818,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_970.jpg",
+      "truth": "real",
+      "p_fake": 0.503,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "5_974.jpg",
+      "truth": "real",
+      "p_fake": 0.626,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "6_255_214.jpg",
+      "truth": "fake",
+      "p_fake": 0.694,
+      "detector": "fake",
+      "llm": "real"
+    },
+    {
+      "image": "6_739_865.jpg",
+      "truth": "fake",
+      "p_fake": 0.112,
+      "detector": "real",
+      "llm": "fake"
+    },
+    {
+      "image": "6_973_970.jpg",
+      "truth": "fake",
+      "p_fake": 0.994,
+      "detector": "fake",
+      "llm": "real"
+    }
+  ]
+}

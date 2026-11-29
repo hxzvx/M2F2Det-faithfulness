@@ -1,0 +1,12 @@
+{
+  "n_images": 400,
+  "n_fake": 200,
+  "n_real": 200,
+  "detector_acc_if_index1_is_fake": 0.5875,
+  "detector_acc_if_index0_is_fake": 0.4125,
+  "mb_raw_mean_real": 0.19568203389644623,
+  "mb_raw_mean_fake": 0.16301734745502472,
+  "mb_raw_min": -0.69921875,
+  "mb_raw_max": 0.765625,
+  "clip_text_alpha": 4.03125
+}

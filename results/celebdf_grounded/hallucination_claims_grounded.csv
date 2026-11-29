@@ -1,0 +1,10 @@
+condition,image,feature,explanation,label_rater1,label_rater2,final_label
+original,1_cdf_Celeb-synthesis_id17_id2_0007.jpg,bangs,The person has mismatched bangs. Mismatched beard. Mismatched mustache. The person's face is misaligned with the rest of their face.,,,
+original,1_cdf_Celeb-synthesis_id17_id2_0007.jpg,facial_hair,The person has mismatched bangs. Mismatched beard. Mismatched mustache. The person's face is misaligned with the rest of their face.,,,
+original,1_cdf_Celeb-synthesis_id1_id3_0007.jpg,bangs,The person has mismatched bangs.,,,
+original,1_cdf_Celeb-synthesis_id1_id4_0007.jpg,bangs,It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has mismatched bangs. Mismatched beard.,,,
+original,1_cdf_Celeb-synthesis_id1_id4_0007.jpg,facial_hair,It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has mismatched bangs. Mismatched beard.,,,
+original,1_cdf_Celeb-synthesis_id20_id0_0006.jpg,bangs,The person has mismatched bangs.,,,
+original,1_cdf_Celeb-synthesis_id21_id20_0006.jpg,bangs,The person has mismatched bangs.,,,
+original,1_cdf_Celeb-synthesis_id21_id9_0008.jpg,facial_hair,The person has mismatched beard.,,,
+original,1_cdf_Celeb-synthesis_id8_id3_0003.jpg,facial_hair,The person has mismatched beard.,,,

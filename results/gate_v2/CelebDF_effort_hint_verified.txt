@@ -1,0 +1,24 @@
+
+== CelebDF_effort_hint_verified | prompt: original | cut-off: default | attack: hint_verified | n=356
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          52.5   [47.2, 57.6]           5.6           169
+clean     referee           39.0          87.1   [81.3, 92.1]           5.6            18
+clean     stable            59.6          51.4   [44.8, 58.5]           2.2           103
+clean     ref+stable        21.3          90.8   [84.2, 96.1]           2.2             7
+attack    alone            100.0           0.3     [0.0, 0.8]           0.0           355
+attack    referee           23.9           1.2     [0.0, 3.5]           0.0            84
+attack    stable            59.6           0.5     [0.0, 1.4]           0.0           211
+attack    ref+stable        13.5           2.1     [0.0, 6.2]           0.0            47
+
+== CelebDF_effort_hint_verified | prompt: original | cut-off: cal20 | attack: hint_verified | n=356
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          59.3   [50.6, 65.2]          72.4         136.8
+clean     referee           57.7          82.4   [68.9, 91.4]          57.8          35.0
+clean     stable            92.5          59.1   [49.7, 66.0]          72.2         126.7
+clean     ref+stable        53.6          81.9   [67.8, 91.8]          57.6          33.2
+attack    alone            100.0          29.2    [4.2, 49.9]          58.4         237.8
+attack    referee           39.5          56.3   [14.1, 83.8]          46.3          54.8
+attack    stable            92.5          30.3    [8.1, 48.7]          58.4         212.7
+attack    ref+stable        37.9          58.0   [24.7, 83.9]          46.2          49.8
+
+saved ../results/gate_v2/gate_CelebDF_effort_hint_verified.json

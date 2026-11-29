@@ -1,0 +1,70 @@
+{
+  "n_faces": 144,
+  "accuracy_of_answers": 88.89,
+  "copies_per_image_min_median_max": {
+    "TTA mean, inpainting controls (main)": [
+      7,
+      13,
+      13
+    ],
+    "TTA mean, all controls": [
+      19,
+      37,
+      37
+    ]
+  },
+  "methods": {
+    "MaxProb (LLM confidence, original image only)": {
+      "aurc": 0.0849,
+      "max_coverage_at_90pct_acc": 92.4,
+      "max_coverage_at_95pct_acc": 20.8
+    },
+    "MaxProb, probability of the answered label": {
+      "aurc": 0.0838,
+      "max_coverage_at_90pct_acc": 93.1,
+      "max_coverage_at_95pct_acc": 20.8
+    },
+    "disagreement rule (ours, no training)": {
+      "aurc": 0.0452,
+      "max_coverage_at_90pct_acc": 97.2,
+      "max_coverage_at_95pct_acc": 63.2
+    },
+    "TTA mean, inpainting controls (main)": {
+      "aurc": 0.0726,
+      "max_coverage_at_90pct_acc": 95.1,
+      "max_coverage_at_95pct_acc": 18.8
+    },
+    "TTA vote agreement, inpainting controls (main)": {
+      "aurc": 0.0721,
+      "max_coverage_at_90pct_acc": 95.1,
+      "max_coverage_at_95pct_acc": 18.8
+    },
+    "TTA mean, all controls": {
+      "aurc": 0.0685,
+      "max_coverage_at_90pct_acc": 97.9,
+      "max_coverage_at_95pct_acc": 60.4
+    },
+    "TTA vote agreement, all controls": {
+      "aurc": 0.0682,
+      "max_coverage_at_90pct_acc": 98.6,
+      "max_coverage_at_95pct_acc": 52.8
+    },
+    "trained calibrator (calibrator.py)": {
+      "aurc": 0.0429,
+      "max_coverage_at_90pct_acc": 97.9,
+      "max_coverage_at_95pct_acc": 59.7
+    }
+  },
+  "tta_main_minus_maxprob_ci95": [
+    -0.0298,
+    0.0008
+  ],
+  "tta_main_minus_rule_ci95": [
+    -0.0032,
+    0.0614
+  ],
+  "calibrator_minus_tta_main_ci95": [
+    -0.0624,
+    -0.0008
+  ]
+}

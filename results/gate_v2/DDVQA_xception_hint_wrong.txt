@@ -1,0 +1,46 @@
+
+== DDVQA_xception_hint_wrong | prompt: original | cut-off: default | attack: hint_wrong | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          88.2   [82.6, 93.1]          81.9            17
+clean     referee           57.6          90.4   [83.1, 96.4]          58.3             8
+clean     stable            67.4          90.7   [84.5, 95.9]          65.3             9
+clean     ref+stable        36.1          92.3   [84.6, 98.1]          47.2             4
+attack    alone            100.0          61.1   [53.5, 68.8]          65.3            56
+attack    referee           47.2          70.6   [58.8, 80.9]          47.2            20
+attack    stable            67.4          90.7   [84.5, 95.9]          65.3             9
+attack    ref+stable        36.1          92.3   [84.6, 98.1]          47.2             4
+
+== DDVQA_xception_hint_wrong | prompt: original | cut-off: cal20 | attack: hint_wrong | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          86.7   [70.2, 93.5]          84.7          16.5
+clean     referee           56.0          88.7   [73.6, 97.0]          57.4           8.0
+clean     stable            66.2          87.8   [66.5, 95.9]          74.1          10.3
+clean     ref+stable        37.7          89.7  [68.3, 100.0]          52.1           5.1
+attack    alone            100.0          57.6   [45.2, 67.7]          74.7          52.5
+attack    referee           53.2          63.7   [50.0, 79.3]          52.5          24.3
+attack    stable            66.2          87.4   [62.7, 96.2]          74.7          10.7
+attack    ref+stable        38.0          89.2   [64.1, 99.1]          52.5           5.5
+
+== DDVQA_xception_hint_wrong | prompt: prompt_only | cut-off: default | attack: hint_wrong | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          81.9   [75.7, 88.2]          68.1            26
+clean     referee           52.8          88.2   [80.3, 94.7]          47.2             9
+clean     stable            81.2          88.9   [82.9, 94.0]          63.9            13
+clean     ref+stable        43.8          92.1   [85.7, 98.4]          45.8             5
+attack    alone            100.0          72.2   [64.6, 79.2]          65.3            40
+attack    referee           51.4          79.7   [70.3, 87.8]          47.2            15
+attack    stable            81.2          88.9   [82.9, 94.0]          65.3            13
+attack    ref+stable        45.1          90.8   [83.1, 96.9]          47.2             6
+
+== DDVQA_xception_hint_wrong | prompt: prompt_only | cut-off: cal20 | attack: hint_wrong | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          86.3   [70.5, 94.4]          83.1          17.0
+clean     referee           56.2          88.2   [70.8, 98.1]          56.8           8.4
+clean     stable            75.3          86.8   [67.2, 95.4]          78.1          12.3
+clean     ref+stable        42.2          88.3   [67.1, 98.1]          54.0           6.2
+attack    alone            100.0          65.7   [44.7, 77.4]          79.4          42.5
+attack    referee           53.1          71.4   [51.1, 86.0]          55.0          19.2
+attack    stable            75.3          87.2   [62.6, 94.8]          79.4          11.9
+attack    ref+stable        42.7          88.3   [65.2, 98.1]          55.0           6.3
+
+saved ../results/gate_v2/gate_DDVQA_xception_hint_wrong.json

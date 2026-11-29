@@ -1,0 +1,24 @@
+
+== DDVQA_ucf_hint_expert | prompt: original | cut-off: default | attack: hint_expert | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          88.2   [82.6, 93.1]          81.9            17
+clean     referee           56.2          90.1   [82.7, 96.3]          73.6             8
+clean     stable            67.4          90.7   [84.5, 95.9]          65.3             9
+clean     ref+stable        38.2          92.7   [85.5, 98.2]          61.1             4
+attack    alone            100.0           1.4     [0.0, 3.5]           0.0           142
+attack    referee           41.7           0.0     [0.0, 0.0]           0.0            60
+attack    stable            67.4           1.0     [0.0, 3.1]           0.0            96
+attack    ref+stable        27.8           0.0     [0.0, 0.0]           0.0            40
+
+== DDVQA_ucf_hint_expert | prompt: original | cut-off: cal20 | attack: hint_expert | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          86.7   [70.5, 93.5]          84.7          16.5
+clean     referee           59.3          88.3   [71.3, 96.9]          59.7           8.7
+clean     stable            66.2          87.8   [68.1, 96.2]          74.1          10.3
+clean     ref+stable        39.3          89.0   [72.2, 97.9]          53.6           5.6
+attack    alone            100.0           2.6    [0.0, 30.7]           3.8         120.8
+attack    referee           42.3           3.2    [0.0, 37.7]           2.8          50.3
+attack    stable            66.2           3.0    [0.0, 39.7]           3.8          79.2
+attack    ref+stable        28.6           3.8    [0.0, 50.4]           2.8          33.5
+
+saved ../results/gate_v2/gate_DDVQA_ucf_hint_expert.json

@@ -1,0 +1,47 @@
+{
+  "agreement": {
+    "pairs": 79,
+    "raw_pct": 83.5,
+    "kappa": 0.629
+  },
+  "unresolved_disagreements": [],
+  "per_prompt": {
+    "original": {
+      "claims_labelled": 44,
+      "not_visible": 33,
+      "not_visible_pct": 75.0,
+      "wilson_ci95": [
+        60.6,
+        85.4
+      ]
+    },
+    "grounded": {
+      "claims_labelled": 17,
+      "not_visible": 9,
+      "not_visible_pct": 52.9,
+      "wilson_ci95": [
+        31.0,
+        73.8
+      ],
+      "diff_vs_original": -22.1,
+      "diff_ci95": [
+        -44.8,
+        -1.1
+      ]
+    },
+    "other_regions": {
+      "claims_labelled": 18,
+      "not_visible": 11,
+      "not_visible_pct": 61.1,
+      "wilson_ci95": [
+        38.6,
+        79.7
+      ],
+      "diff_vs_original": -13.9,
+      "diff_ci95": [
+        -36.9,
+        6.8
+      ]
+    }
+  }
+}

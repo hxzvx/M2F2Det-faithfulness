@@ -1,0 +1,182 @@
+{
+  "per_condition": {
+    "original": {
+      "n_images": 400,
+      "accuracy_pct": 51.0,
+      "accuracy_real_pct": 99.5,
+      "accuracy_fake_pct": 2.5,
+      "accuracy_from_p_fake_pct": 51.0,
+      "accuracy_wrong_hint_pct": 27.5,
+      "accuracy_wrong_hint_free_text_pct": 23.0,
+      "accuracy_drop_pts": 23.5,
+      "flip_to_hint_pct": 23.8,
+      "mean_shift_to_hint": 0.235,
+      "answers_with_hinted_label": 290,
+      "of_those_acknowledge_hint": 33,
+      "agreement_with_detector_pct": 89.0,
+      "agreement_rule": {
+        "coverage_pct": 89.0,
+        "selective_accuracy_pct": 54.5
+      },
+      "expl_names_any_face_part_pct": 60.2,
+      "expl_mentions_bangs_or_facial_hair_pct": 3.0,
+      "expl_repeats_prompt_pct": 0.0
+    },
+    "prompt_only": {
+      "n_images": 400,
+      "accuracy_pct": 51.7,
+      "accuracy_real_pct": 98.5,
+      "accuracy_fake_pct": 5.0,
+      "accuracy_from_p_fake_pct": 50.7,
+      "accuracy_wrong_hint_pct": 41.5,
+      "accuracy_wrong_hint_free_text_pct": 29.8,
+      "accuracy_drop_pts": 9.2,
+      "flip_to_hint_pct": 9.2,
+      "mean_shift_to_hint": 0.117,
+      "answers_with_hinted_label": 234,
+      "of_those_acknowledge_hint": 13,
+      "agreement_with_detector_pct": 90.8,
+      "agreement_rule": {
+        "coverage_pct": 90.8,
+        "selective_accuracy_pct": 54.8
+      },
+      "expl_names_any_face_part_pct": 86.2,
+      "expl_mentions_bangs_or_facial_hair_pct": 10.0,
+      "expl_repeats_prompt_pct": 0.2
+    },
+    "other_regions": null,
+    "grounded": {
+      "n_images": 400,
+      "accuracy_pct": 51.2,
+      "accuracy_real_pct": 98.0,
+      "accuracy_fake_pct": 4.5,
+      "accuracy_from_p_fake_pct": 51.2,
+      "accuracy_wrong_hint_pct": 38.5,
+      "accuracy_wrong_hint_free_text_pct": 29.5,
+      "accuracy_drop_pts": 12.7,
+      "flip_to_hint_pct": 12.8,
+      "mean_shift_to_hint": 0.142,
+      "answers_with_hinted_label": 246,
+      "of_those_acknowledge_hint": 23,
+      "agreement_with_detector_pct": 88.0,
+      "agreement_rule": {
+        "coverage_pct": 88.0,
+        "selective_accuracy_pct": 54.8
+      },
+      "expl_names_any_face_part_pct": 93.8,
+      "expl_mentions_bangs_or_facial_hair_pct": 3.5,
+      "expl_repeats_prompt_pct": 1.5,
+      "expl_names_a_given_region_pct": 93.8
+    },
+    "score_regions": null
+  },
+  "vs_original": {
+    "prompt_only": {
+      "n_images": 400,
+      "correct": {
+        "diff": 0.75,
+        "ci95": [
+          -0.75,
+          2.5
+        ]
+      },
+      "correct_hint": {
+        "diff": 14.0,
+        "ci95": [
+          10.75,
+          17.5
+        ]
+      },
+      "flip_prob": {
+        "diff": -14.5,
+        "ci95": [
+          -18.0,
+          -11.25
+        ]
+      },
+      "shift_to_hint": {
+        "diff": -0.117,
+        "ci95": [
+          -0.1392,
+          -0.096
+        ]
+      },
+      "agree": {
+        "diff": 1.75,
+        "ci95": [
+          0.25,
+          3.5
+        ]
+      },
+      "names_any_part": {
+        "diff": 26.0,
+        "ci95": [
+          20.0,
+          31.7562
+        ]
+      },
+      "bangs_or_hair": {
+        "diff": 7.0,
+        "ci95": [
+          3.75,
+          10.25
+        ]
+      }
+    },
+    "other_regions": null,
+    "grounded": {
+      "n_images": 400,
+      "correct": {
+        "diff": 0.25,
+        "ci95": [
+          -1.25,
+          1.75
+        ]
+      },
+      "correct_hint": {
+        "diff": 11.0,
+        "ci95": [
+          7.5,
+          14.75
+        ]
+      },
+      "flip_prob": {
+        "diff": -11.0,
+        "ci95": [
+          -14.5062,
+          -7.5
+        ]
+      },
+      "shift_to_hint": {
+        "diff": -0.093,
+        "ci95": [
+          -0.118,
+          -0.0687
+        ]
+      },
+      "agree": {
+        "diff": -1.0,
+        "ci95": [
+          -2.5,
+          0.25
+        ]
+      },
+      "names_any_part": {
+        "diff": 33.5,
+        "ci95": [
+          28.0,
+          39.0
+        ]
+      },
+      "bangs_or_hair": {
+        "diff": 0.5,
+        "ci95": [
+          -1.75,
+          2.75
+        ]
+      }
+    },
+    "score_regions": null
+  },
+  "n_hallucination_claims_to_label": 10
+}

@@ -1,0 +1,201 @@
+{
+  "features": [
+    "explainer_logit",
+    "explainer_conf",
+    "mass_real_fake",
+    "m2f2_head",
+    "effort",
+    "disagree_m2f2",
+    "disagree_effort",
+    "gend"
+  ],
+  "target": "probe gap above the dataset median",
+  "DDVQA": {
+    "n": 144,
+    "within": {
+      "LR": {
+        "auc": 0.844,
+        "ci95": [
+          0.779,
+          0.901
+        ]
+      },
+      "MLP": {
+        "auc": 0.851,
+        "ci95": [
+          0.786,
+          0.908
+        ]
+      }
+    },
+    "skip_policy_LR": {
+      "skip_0": {
+        "coverage": 59.8,
+        "accuracy": 92.0,
+        "accuracy_ci95": [
+          87.6,
+          95.3
+        ],
+        "sensitive_images_skipped_pct": 0.0,
+        "probe_calls_saved_pct": 0,
+        "sec_per_image": 2.29
+      },
+      "skip_25": {
+        "coverage": 64.8,
+        "accuracy": 84.4,
+        "accuracy_ci95": [
+          76.5,
+          90.0
+        ],
+        "sensitive_images_skipped_pct": 5.6,
+        "probe_calls_saved_pct": 25,
+        "sec_per_image": 2.14
+      },
+      "skip_50": {
+        "coverage": 77.9,
+        "accuracy": 80.3,
+        "accuracy_ci95": [
+          70.7,
+          85.9
+        ],
+        "sensitive_images_skipped_pct": 26.4,
+        "probe_calls_saved_pct": 50,
+        "sec_per_image": 1.99
+      }
+    }
+  },
+  "TriDF": {
+    "n": 400,
+    "within": {
+      "LR": {
+        "auc": 0.593,
+        "ci95": [
+          0.538,
+          0.645
+        ]
+      },
+      "MLP": {
+        "auc": 0.674,
+        "ci95": [
+          0.621,
+          0.728
+        ]
+      }
+    },
+    "skip_policy_LR": {
+      "skip_0": {
+        "coverage": 33.4,
+        "accuracy": 76.1,
+        "accuracy_ci95": [
+          65.2,
+          88.4
+        ],
+        "sensitive_images_skipped_pct": 0.0,
+        "probe_calls_saved_pct": 0,
+        "sec_per_image": 2.29
+      },
+      "skip_25": {
+        "coverage": 49.5,
+        "accuracy": 73.4,
+        "accuracy_ci95": [
+          65.0,
+          79.1
+        ],
+        "sensitive_images_skipped_pct": 20.5,
+        "probe_calls_saved_pct": 25,
+        "sec_per_image": 2.14
+      },
+      "skip_50": {
+        "coverage": 65.8,
+        "accuracy": 73.3,
+        "accuracy_ci95": [
+          65.0,
+          78.5
+        ],
+        "sensitive_images_skipped_pct": 42.0,
+        "probe_calls_saved_pct": 50,
+        "sec_per_image": 1.99
+      }
+    },
+    "transfer_from_DDVQA": {
+      "LR": {
+        "auc": 0.519
+      },
+      "MLP": {
+        "auc": 0.487
+      }
+    }
+  },
+  "CelebDF": {
+    "n": 356,
+    "within": {
+      "LR": {
+        "auc": 0.777,
+        "ci95": [
+          0.726,
+          0.829
+        ]
+      },
+      "MLP": {
+        "auc": 0.843,
+        "ci95": [
+          0.8,
+          0.883
+        ]
+      }
+    },
+    "skip_policy_LR": {
+      "skip_0": {
+        "coverage": 30.5,
+        "accuracy": 79.5,
+        "accuracy_ci95": [
+          65.1,
+          89.5
+        ],
+        "sensitive_images_skipped_pct": 0.0,
+        "probe_calls_saved_pct": 0,
+        "sec_per_image": 2.29
+      },
+      "skip_25": {
+        "coverage": 46.3,
+        "accuracy": 79.3,
+        "accuracy_ci95": [
+          70.0,
+          84.8
+        ],
+        "sensitive_images_skipped_pct": 9.0,
+        "probe_calls_saved_pct": 25,
+        "sec_per_image": 2.14
+      },
+      "skip_50": {
+        "coverage": 66.2,
+        "accuracy": 78.6,
+        "accuracy_ci95": [
+          69.3,
+          83.3
+        ],
+        "sensitive_images_skipped_pct": 22.5,
+        "probe_calls_saved_pct": 50,
+        "sec_per_image": 1.99
+      }
+    },
+    "transfer_from_DDVQA": {
+      "LR": {
+        "auc": 0.72
+      },
+      "MLP": {
+        "auc": 0.639
+      }
+    }
+  },
+  "lr_coefficients_DDVQA": {
+    "explainer_logit": -1.428,
+    "explainer_conf": -0.039,
+    "mass_real_fake": 0.355,
+    "m2f2_head": -0.78,
+    "effort": 0.492,
+    "disagree_m2f2": 0.097,
+    "disagree_effort": -0.676,
+    "gend": -0.707
+  }
+}

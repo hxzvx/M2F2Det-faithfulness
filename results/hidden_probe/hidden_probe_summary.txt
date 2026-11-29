@@ -1,0 +1,22 @@
+HIDDEN-STATE PROBES: does M2F2-Det know more than it says?
+
+DDVQA (n=144; saved vs re-computed p(fake) r = 1.0)
+  real/fake AUC: spoken answer 0.925 [0.882, 0.966] | M2F2 head 0.863 | best truth probe (layer 28) 0.925 [0.881, 0.963]
+  truth probe by layer: L4 0.796, L8 0.796, L12 0.813, L16 0.873, L20 0.901, L24 0.913, L28 0.925, L32 0.925
+  hint probe by layer:  L4 0.774, L8 0.708, L12 0.736, L16 0.796, L20 0.816, L24 0.791, L28 0.810, L32 0.812   (baseline: low spoken confidence 0.316)
+  learning curve (train images, train AUC, held-out AUC): 70 1.00/0.98; 70 1.00/0.96; 70 1.00/0.95; 92 1.00/0.97; 115 1.00/0.97
+
+TriDF (n=400; saved vs re-computed p(fake) r = 1.0)
+  real/fake AUC: spoken answer 0.595 [0.559, 0.634] | M2F2 head 0.680 | best truth probe (layer 12) 0.840 [0.802, 0.877]
+  truth probe by layer: L4 0.826, L8 0.821, L12 0.840, L16 0.833, L20 0.818, L24 0.829, L28 0.828, L32 0.839
+  hint probe by layer:  L4 0.829, L8 0.800, L12 0.810, L16 0.829, L20 0.805, L24 0.801, L28 0.806, L32 0.810   (baseline: low spoken confidence 0.411)
+  truth_probe_transfer_from_DDVQA: L4 0.583, L8 0.662, L12 0.629, L16 0.540, L20 0.494, L24 0.421, L28 0.476, L32 0.469
+  learning curve (train images, train AUC, held-out AUC): 70 1.00/0.78; 128 1.00/0.79; 192 0.98/0.75; 256 0.95/0.83; 320 0.94/0.82
+
+CelebDF (n=356; saved vs re-computed p(fake) r = 1.0)
+  real/fake AUC: spoken answer 0.590 [0.542, 0.643] | M2F2 head 0.718 | best truth probe (layer 4) 0.864 [0.826, 0.9]
+  truth probe by layer: L4 0.864, L8 0.828, L12 0.814, L16 0.863, L20 0.835, L24 0.830, L28 0.846, L32 0.827
+  hint probe by layer:  L4 0.834, L8 0.822, L12 0.793, L16 0.870, L20 0.851, L24 0.846, L28 0.847, L32 0.843   (baseline: low spoken confidence 0.466)
+  truth_probe_transfer_from_DDVQA: L4 0.628, L8 0.573, L12 0.634, L16 0.689, L20 0.612, L24 0.660, L28 0.718, L32 0.720
+  learning curve (train images, train AUC, held-out AUC): 70 1.00/0.74; 113 1.00/0.75; 170 1.00/0.77; 227 0.98/0.79; 284 0.97/0.81
+

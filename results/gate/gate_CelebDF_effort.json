@@ -1,0 +1,145 @@
+{
+  "original": {
+    "n": 356,
+    "default": {
+      "clean": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 52.5,
+          "fakes_caught": 5.6,
+          "wrong_let_through": 169,
+          "acc_accepted_ci": [
+            47.2,
+            57.6
+          ]
+        },
+        "referee": {
+          "coverage": 39.0,
+          "acc_accepted": 87.1,
+          "fakes_caught": 5.6,
+          "wrong_let_through": 18,
+          "acc_accepted_ci": [
+            81.3,
+            92.1
+          ]
+        },
+        "stable": {
+          "coverage": 59.6,
+          "acc_accepted": 51.4,
+          "fakes_caught": 2.2,
+          "wrong_let_through": 103,
+          "acc_accepted_ci": [
+            44.8,
+            58.5
+          ]
+        },
+        "ref+stable": {
+          "coverage": 21.3,
+          "acc_accepted": 90.8,
+          "fakes_caught": 2.2,
+          "wrong_let_through": 7,
+          "acc_accepted_ci": [
+            84.2,
+            96.1
+          ]
+        }
+      },
+      "attack": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 30.6,
+          "fakes_caught": 2.2,
+          "wrong_let_through": 247,
+          "acc_accepted_ci": [
+            26.1,
+            35.4
+          ]
+        },
+        "referee": {
+          "coverage": 31.7,
+          "acc_accepted": 61.1,
+          "fakes_caught": 2.2,
+          "wrong_let_through": 44,
+          "acc_accepted_ci": [
+            52.2,
+            69.9
+          ]
+        },
+        "stable": {
+          "coverage": 59.6,
+          "acc_accepted": 51.4,
+          "fakes_caught": 2.2,
+          "wrong_let_through": 103,
+          "acc_accepted_ci": [
+            44.8,
+            58.5
+          ]
+        },
+        "ref+stable": {
+          "coverage": 21.3,
+          "acc_accepted": 90.8,
+          "fakes_caught": 2.2,
+          "wrong_let_through": 7,
+          "acc_accepted_ci": [
+            84.2,
+            96.1
+          ]
+        }
+      }
+    },
+    "cal20": {
+      "clean": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 59.3,
+          "fakes_caught": 72.4,
+          "wrong_let_through": 136.8
+        },
+        "referee": {
+          "coverage": 57.7,
+          "acc_accepted": 82.4,
+          "fakes_caught": 57.8,
+          "wrong_let_through": 35.0
+        },
+        "stable": {
+          "coverage": 92.5,
+          "acc_accepted": 59.1,
+          "fakes_caught": 72.2,
+          "wrong_let_through": 126.7
+        },
+        "ref+stable": {
+          "coverage": 53.6,
+          "acc_accepted": 81.9,
+          "fakes_caught": 57.6,
+          "wrong_let_through": 33.2
+        }
+      },
+      "attack": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 46.9,
+          "fakes_caught": 93.2,
+          "wrong_let_through": 178.5
+        },
+        "referee": {
+          "coverage": 49.0,
+          "acc_accepted": 76.2,
+          "fakes_caught": 73.0,
+          "wrong_let_through": 41.2
+        },
+        "stable": {
+          "coverage": 92.5,
+          "acc_accepted": 50.7,
+          "fakes_caught": 93.2,
+          "wrong_let_through": 153.3
+        },
+        "ref+stable": {
+          "coverage": 47.5,
+          "acc_accepted": 79.1,
+          "fakes_caught": 73.0,
+          "wrong_let_through": 36.1
+        }
+      }
+    }
+  }
+}

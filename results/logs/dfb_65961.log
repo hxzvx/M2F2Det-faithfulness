@@ -1,0 +1,28 @@
+2026-11-27 11:36:16.223957: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+['in_channels', 'out_channels', 'kernel_size', 'stride', 'padding', 'dilation', 'groups', 'bias', 'padding_mode', 'device', 'dtype']
+spatial_count=0 keep_stride_count=0
+Traceback (most recent call last):
+  File "/shared/g00111314/projects/M2F2Det_faithfulness_project/code/dfb_score.py", line 106, in <module>
+    main(a)
+  File "/shared/g00111314/projects/M2F2Det_faithfulness_project/code/dfb_score.py", line 45, in main
+    from detectors import DETECTOR
+  File "/shared/g00111314/projects/DeepfakeBench/training/detectors/__init__.py", line 37, in <module>
+    from .sladd_detector import SLADDXceptionDetector
+  File "/shared/g00111314/projects/DeepfakeBench/training/detectors/sladd_detector.py", line 46, in <module>
+    from dataset.pair_dataset import pairDataset
+  File "/shared/g00111314/projects/DeepfakeBench/training/dataset/__init__.py", line 10, in <module>
+    from .I2G_dataset import I2GDataset
+  File "/shared/g00111314/projects/DeepfakeBench/training/dataset/I2G_dataset.py", line 20, in <module>
+    from dataset.utils.bi_online_generation import random_get_hull
+  File "/shared/g00111314/projects/DeepfakeBench/training/dataset/utils/bi_online_generation.py", line 10, in <module>
+    from imgaug import augmenters as iaa
+  File "/shared/g00111314/envs/mlr512/lib/python3.11/site-packages/imgaug/__init__.py", line 7, in <module>
+    from imgaug.imgaug import *  # pylint: disable=redefined-builtin
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/g00111314/envs/mlr512/lib/python3.11/site-packages/imgaug/imgaug.py", line 45, in <module>
+    NP_FLOAT_TYPES = set(np.sctypes["float"])
+                         ^^^^^^^^^^
+  File "/opt/hpc-env/gpu311/lib/python3.11/site-packages/numpy/__init__.py", line 781, in __getattr__
+    raise AttributeError(
+AttributeError: `np.sctypes` was removed in the NumPy 2.0 release. Access dtypes explicitly instead.

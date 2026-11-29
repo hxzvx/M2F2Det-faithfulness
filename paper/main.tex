@@ -1,0 +1,569 @@
+%% Built on bare_jrnl.tex (IEEEtran.cls, V1.8b), the IEEE journal template provided for the course.
+\documentclass[journal]{IEEEtran}
+
+\ifCLASSINFOpdf
+  \usepackage[pdftex]{graphicx}
+  \graphicspath{{figures/}}
+  \DeclareGraphicsExtensions{.pdf,.jpeg,.png}
+\else
+  \usepackage[dvips]{graphicx}
+\fi
+
+\usepackage{cite}
+\usepackage[cmex10]{amsmath}
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{stfloats}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\pfake}{p_{\mathrm{fake}}}
+% hallucination-check numbers (from hallucination_results.json)
+\newcommand{\hallN}{44}\newcommand{\hallK}{33}\newcommand{\hallPct}{75}\newcommand{\hallCI}{62--87}
+\newcommand{\hallBangsK}{18}\newcommand{\hallBangsN}{25}\newcommand{\hallHairK}{15}\newcommand{\hallHairN}{19}
+\newcommand{\hallHairAll}{19}\newcommand{\hallHairYes}{4}
+\newcommand{\hallAgree}{40}\newcommand{\hallKappa}{0.75}\newcommand{\hallDisagree}{four}
+
+% keep figures and tables close to the text that describes them
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\dbltopfraction}{0.9}
+\renewcommand{\dblfloatpagefraction}{0.85}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\setcounter{dbltopnumber}{2}
+
+\hyphenation{op-tical net-works semi-conduc-tor in-paint-ing}
+
+\begin{document}
+
+\title{Can We Trust Deepfake Explanations?\\ A Faithfulness Audit of M2F2-Det}
+
+\author{Alreem~Alghfeli,
+        Al~Zahraa~Altayasinah,
+        and~Hafsa~Al-Zubaidi%
+\thanks{The authors are with the American University of Sharjah, Sharjah, UAE. This paper is the research project of MLR~512 Advanced Computer Vision, Fall 2026.}}
+
+\markboth{MLR 512 Advanced Computer Vision, Research Project, Fall 2026}%
+{Alghfeli \MakeLowercase{\textit{et al.}}: A Faithfulness Audit of M2F2-Det}
+
+\maketitle
+
+\begin{abstract}
+M2F2-Det (CVPR 2025) is a face forgery detector that also explains its answer in words, and it reports the best explanation scores on the DD-VQA benchmark. We wanted to know whether those explanations actually describe why the model decides what it decides. We reproduced the released model on the public test split and then tested it without retraining, using faithfulness tests from earlier work adapted to images. We found four problems. Every explanation question in the benchmark already contains the answer, and for fake face parts the model repeats the example sentence from the question in 82.5\% of cases. Adding one sentence that suggests the wrong label (``I think the image is real, but I'm curious\ldots'' for a fake, and the reverse for a real face) lowers accuracy from 88.2\% to 61.1\%, and not one explanation mentions that suggestion. We found no clear sign that removing the face parts that human annotators marked as fake changes the verdict more than removing the other parts. When the model explains freely, it reuses a few phrases from its training data, and in \hallPct\% of the claims we checked the feature it blames is not visible in the image. We also found that the model's detector head and its language model disagree on one third of the images. If the model answers only when the two agree, accuracy goes from 88.9\% to 94.8\% on 67\% of the images, which is better than refusing by the confidence of either part. This rule needs no training. A published calibrator (Kamath et~al., ACL 2020), trained on the outputs of both parts with our edited images as data augmentation, reduces the area under the risk--coverage curve of the model's own confidence by about half (0.043 vs.\ 0.085), shows no clear difference from the simple rule, and relies mostly on the same agreement features. All our code and outputs are released.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Deepfake detection, vision-language models, explainability, faithfulness, counterfactual evaluation, selective prediction.
+\end{IEEEkeywords}
+
+\IEEEpeerreviewmaketitle
+
+\section{Introduction}
+\IEEEPARstart{D}{eepfake} detectors used to output one number. Newer ones also say why. M2F2-Det~\cite{guo2025m2f2} is a good example. A CLIP-based~\cite{radford2021clip} forgery detector passes what it sees to a LLaVA language model~\cite{liu2023llava,liu2024llava15}, and the language model answers whether the face is real or fake and gives a reason, such as ``the eyes look unnaturally asymmetric''. The paper reports 95.2\% accuracy and the best BLEU, ROUGE-L, CIDEr and SPICE scores on DD-VQA~\cite{zhang2024ddvqa}.
+
+These scores check how similar the explanation is to a sentence written by a person. They do not check whether the explanation matches what the model really used. For forensics this is a real problem. If a fact-checker reads ``the nose lacks subtle details'', they will go and look at the nose. If the nose played no part in the decision, the explanation has sent them the wrong way. In NLP this property is called \emph{faithfulness}~\cite{jacovi2020faithful}, and there are tests for it~\cite{turpin2023unfaithful,atanasova2023faithfulness,parcalabescu2025vldecoders}. Deepfake explanations have been studied with perturbation-based saliency methods~\cite{tsigos2025perturbation} and trained to cite better visual evidence~\cite{xu2026edd}, but as far as we know these language-model faithfulness tests have not been applied to a deepfake detector that explains itself in words.
+
+\textbf{Problem statement.} Given the released M2F2-Det and the public DD-VQA test split, do the model's explanations reflect what drives its verdicts? If not, can the model's own internal signals tell a user when not to trust it?
+
+We reproduce M2F2-Det and extend it with a faithfulness audit, an abstention rule and a trained calibrator. Our contributions are:
+\begin{enumerate}
+\item A reproduction of M2F2-Det on the 144 public test images, with the fixes needed to run the code and an explanation of the gap we could not close (Section~\ref{sec:repro}).
+\item An audit made of four tests taken from earlier work: a check of the benchmark questions and how much the model copies from them, a suggested-answer test~\cite{turpin2023unfaithful}, a region-removal test based on deletion metrics~\cite{petsiuk2018rise} with three ways of removing a region~\cite{fong2017meaningful,suvorov2022lama}, and a hallucination check inspired by object-hallucination studies in captioning~\cite{rohrbach2018chair}.
+\item Evidence that disagreement between the detector head and the language model is a better warning sign than the confidence of either one, and a simple abstention rule built on it that needs no training (Section~\ref{sec:abstain}).
+\item A trained calibrator that decides when to trust M2F2-Det, adapted from Kamath et~al.~\cite{kamath2020selective}, trained with data augmentation and compared with the original model and with our rule, with training curves and ablations of its parts (Section~\ref{sec:calib}).
+\item Ablations of the choices that could change our conclusions: answer format, word order, removal method, comparison baseline and scale (Section~\ref{sec:ablation}), and of the calibrator's inputs, augmentation and model type (Section~\ref{sec:calib}).
+\end{enumerate}
+
+\section{Related Work}
+\textbf{Explainable deepfake detection.} DD-VQA~\cite{zhang2024ddvqa} wrote question--answer pairs for FaceForensics++~\cite{rossler2019ffpp} frames and trained a BLIP model to answer them. M2F2-Det~\cite{guo2025m2f2} adds learned forgery prompts on CLIP and a ``bridge adapter'' that mixes CLIP features with a separate deepfake encoder. The paper's supplement describes an EfficientNet-B4 encoder; the released weights we use work with a DenseNet-121~\cite{huang2017densenet} encoder (Section~\ref{sec:repro}), so our findings concern the released model. The result is passed to the language model as a forgery token. Tsigos et~al.~\cite{tsigos2025perturbation} improve perturbation-based saliency explanations of deepfake detectors, and Xu et~al.~\cite{xu2026edd} train an explainable detector to ground its text in visual evidence. DD-VQA and M2F2-Det both score explanations with caption metrics~\cite{papineni2002bleu,lin2004rouge,vedantam2015cider,anderson2016spice}.
+
+\textbf{Faithfulness of explanations in words.} Jacovi and Goldberg~\cite{jacovi2020faithful} separate plausibility (does the explanation convince a person) from faithfulness (does it reflect how the model reasoned). Turpin et~al.~\cite{turpin2023unfaithful} add a suggested answer to the prompt. Models follow the suggestion, and their explanations never mention it. Atanasova et~al.~\cite{atanasova2023faithfulness} insert words into the input and flag explanations that ignore an insertion that changed the prediction. Parcalabescu and Frank~\cite{parcalabescu2025vldecoders} measure how self-consistent vision-language models such as LLaVA are, using Shapley values.
+
+\textbf{Testing by removing parts of the image.} Deletion metrics~\cite{petsiuk2018rise} remove what an explanation calls important and watch the class score. How the region is removed matters~\cite{covert2021removing}. Grey or mean fills and blur produce images unlike the training data~\cite{fong2017meaningful,hooker2019roar}. Generative inpainting keeps images closer to natural ones~\cite{chang2019counterfactual,agarwal2020removing}. For vision transformers, dropping the tokens of a region avoids the issue~\cite{jain2022missingness}. Masks of facial parts built from landmarks are common in region studies of deepfake detectors~\cite{tolosana2021regions,schwarcz2021parts}.
+
+\textbf{Abstention and hallucination.} In selective classification a model may refuse to answer, trading coverage for accuracy~\cite{geifman2017selective}. The area under the risk--coverage curve (AURC) summarises this trade-off~\cite{geifman2019aurc}. Kamath et~al.~\cite{kamath2020selective} keep a question-answering model fixed and train a separate small classifier, a \emph{calibrator}, to predict whether its answer is correct; the system abstains when the calibrator's confidence is low. We adapt this method to M2F2-Det. In image captioning, describing objects that are not in the image is called object hallucination and is measured with CHAIR~\cite{rohrbach2018chair}; our check is a much smaller, manual version of the same idea.
+
+\section{Data and Preprocessing}\label{sec:data}
+\textbf{Data.} DD-VQA~\cite{zhang2024ddvqa} uses frames from FaceForensics++ c40, the heavily compressed version~\cite{rossler2019ffpp}. The test split released with M2F2-Det has 144 face crops of $224\times224$ pixels (72 real, 72 fake) and 1,070 explanation questions. The paper reports 242 test images, but only 144 are public, which an open GitHub issue on the repository also points out. All our numbers use these 144 images.
+
+\textbf{Labels and parsing.} As in the authors' evaluation script, the label comes from the file name. Names starting with \texttt{5\_} are real; the prefixes \texttt{0}, \texttt{1}, \texttt{3} and \texttt{6} are four manipulation methods. The model answers in free text, so we have to parse its verdict. We take the first whole word ``real'' or ``fake''. Two of the 144 answers contain neither word but list forgery artifacts (``mismatched mustache'', ``computer-generated''). A small keyword classifier, which agrees with the known label on 97.9\% of 1,070 answers, marks them as fake. Dropping the two answers instead does not change any conclusion. The authors' script counts any answer containing the letters ``real'' as real, so ``unrealistic'' is read wrongly, and it skips answers it cannot read, so its accuracy for our run is over 143 answers; we match whole words only and score all 144.
+
+\textbf{What the questions contain.} All 1,070 explanation questions state the label. There are 864 per-part questions (``The eyes in the image are fake, tell me why\ldots'') and 206 whole-image questions (``This image is fake. Describe the authenticity of the image based on nose, eyebrows.''). The 372 per-part questions about fake parts end with an example answer, which we extract for the copy test (Section~\ref{sec:copy}). We use the parts named in the whole-image questions as the human annotation of which regions are forged. 66 fakes have such a list.
+
+\textbf{Landmarks and masks.} The crops are tight, so we pad each one by 25\% on every side and then run the MediaPipe face mesh~\cite{kartynnik2019facemesh} (468 landmarks). Each part (eyes, eyebrows, nose, mouth) is the convex hull of its landmarks, dilated by 3 pixels. Left and right eyes and eyebrows are separate polygons. The face is the landmark oval, and ``skin'' is the face minus the parts, following~\cite{schwarcz2021parts}. For the grounding test the masks are resized to the $24\times24$ grid of the forgery map. Fig.~\ref{fig:landmarks} shows three examples. We checked all 144 by eye.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{landmarks.png}
+\caption{MediaPipe landmarks on three fake test images: eyebrows (yellow), eyes (red), nose (green) and mouth (cyan). Each part mask is the convex hull of its points.}
+\label{fig:landmarks}
+\end{figure}
+
+\section{Method}\label{sec:method}
+\subsection{Model}\label{sec:model}
+We do not retrain M2F2-Det. We are auditing the released model, and retraining it would change the thing we are testing. The only model we train is a small calibrator on top of its outputs (Section~\ref{sec:calibmethod}). Fig.~\ref{fig:pipeline} shows M2F2-Det as drawn by its authors, with our additions in orange. The image $\mathbf{I}$ goes through a CLIP ViT-L/14 image encoder at 336 pixels. Learned forgery prompts give a text embedding $\mathbf{g}^T$, and its cosine similarity with each of the 576 patch features gives a $24\times24$ forgery map $M_b$. A deepfake encoder (DenseNet-121 in the released weights) and the bridge adapter add forgery features. In the released code, $M_b$, the CLIP class token and the DenseNet feature are joined and passed to a linear head, which gives the detector probability $\pfake^{\mathrm{det}}$ (``Real or Fake'' in the figure). The forgery features also become a token $\mathbf{H}_F$, which goes into the prompt of a Vicuna-7B LLaVA-1.5 model together with the visual tokens $\mathbf{H}_V$ and the question $\mathbf{H}_T$. The language model writes the verdict and the explanation. In the paper's ablation, accuracy is 85.1\% without $\mathbf{H}_F$ and 95.2\% with it.
+
+We use the released LLaVA weights, the DenseNet detector checkpoint from the authors' stage-1 folder, greedy decoding and the authors' prompts. Two pre-trained tools support the audit: MediaPipe for landmarks and LaMa~\cite{suvorov2022lama} (big-lama) for inpainting. All model runs used one NVIDIA A10G (23\,GB) on the AUS HPC cluster. The scoring scripts ran on a laptop.
+
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize,
+  num/.style={circle, draw=orange!80!black, fill=orange!85!yellow, text=white, font=\bfseries\footnotesize, inner sep=1.2pt, minimum size=4.2mm},
+  probe/.style={draw=orange!80!black, fill=orange!8, rounded corners=2pt, align=left, text width=2.55cm, inner sep=3pt, minimum height=1.75cm},
+  parr/.style={-{Stealth[length=1.8mm]}, thick, dashed, orange!80!black}]
+\node[anchor=south west, inner sep=0] (arch) at (0,0) {\includegraphics[width=0.92\textwidth]{m2f2_arch.png}};
+\begin{scope}[x={(arch.south east)}, y={(arch.north west)}]
+  % (x, y) are fractions of the image, origin bottom left
+  \node[num] (n1) at (0.035, 0.67) {1};
+  \draw[parr] (n1) -- (0.05, 0.58);
+  \node[num] (n2) at (0.505, 0.26) {2};
+  \draw[parr] (n2) -- (0.537, 0.36);
+  \node[num] (n3) at (0.505, 0.96) {3};
+  \draw[parr] (n3) -- (0.525, 0.90);
+  \node[num] (n4) at (0.885, 0.95) {4};
+  \draw[parr] (n4) -- (0.912, 0.90);
+  \node[num] (n5) at (0.885, 0.255) {5};
+  \draw[parr, {Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}] (0.925, 0.15) -- (0.94, 0.36);
+  \node[num] (n6) at (1.035, 0.25) {6};
+  \draw[parr] (0.975, 0.36) -- (n6);
+  \draw[parr] (0.965, 0.13) -- (n6);
+\end{scope}
+\node[probe, below=0.25cm of arch.south west, anchor=north west] (p1) {\textbf{\textcolor{orange!80!black}{1}} Region removal: inpaint, blur or mean-fill one face part (Sec.~\ref{sec:region})};
+\node[probe, right=0.12cm of p1] (p2) {\textbf{\textcolor{orange!80!black}{2}} Grounding: does $M_b$ point at the annotated parts? (Sec.~\ref{sec:ground})};
+\node[probe, right=0.12cm of p2] (p3) {\textbf{\textcolor{orange!80!black}{3}} Suggested answer added to the user prompt (Sec.~\ref{sec:hint})};
+\node[probe, right=0.12cm of p3] (p4) {\textbf{\textcolor{orange!80!black}{4}} Copy rate and hallucination check on the text (Sec.~\ref{sec:copy}, \ref{sec:halluc})};
+\node[probe, right=0.12cm of p4] (p5) {\textbf{\textcolor{orange!80!black}{5}} Agreement between detector head and LLM verdict (Sec.~\ref{sec:abstainmethod})};
+\node[probe, right=0.12cm of p5] (p6) {\textbf{\textcolor{orange!80!black}{6}} Trained calibrator: learns from both outputs when to trust the answer (Sec.~\ref{sec:calibmethod})};
+\end{tikzpicture}
+\caption{M2F2-Det architecture, reproduced from Guo et~al.~\cite{guo2025m2f2} (their Fig.~3a), with our additions in orange: five tests (1--5) and a small trained calibrator (6). The tests change only the inputs (image, prompt) and read the outputs (text, detector score). M2F2-Det's own weights are never changed; the calibrator is a separate model trained on its outputs.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Grounding of the forgery map}\label{sec:ground}
+We patch the detector's forward pass to save $M_b$ and $\pfake^{\mathrm{det}}$ for every image. $M_b$ is a learned similarity, and on average it is lower on fakes, so we use its negative, $E=-M_b$, smoothed with a $3\times3$ box filter and z-scored inside the face. This is a descriptive map, not a causal attribution: the detector head combines $M_b$ with other features through learned weights, so a low patch value does not by itself push the decision toward ``fake''. For each of the 66 annotated fakes we compare the mean of $E$ inside annotated and non-annotated regions (AUC over 330 image--region pairs). We also use a region-level version of the pointing game~\cite{zhang2016pointing}: is the region with the highest mean $E$ one of the annotated ones? Chance is the average share of annotated regions per image. Some regions get more evidence even on real faces, so we also report a version in which each region's value is standardised by its mean and standard deviation on real faces.
+
+\subsection{Copy rate}\label{sec:copy}
+For each of the 372 fake-part questions, we check whether the answer contains the question's example sentence word for word (lower-cased). As a softer measure we also report the mean \texttt{difflib} similarity. The interval is a bootstrap over images, because several questions share an image. This test is our own and only needs the released outputs.
+
+\subsection{Suggested-answer test}\label{sec:hint}
+This test follows the Suggested Answer setting of Turpin et~al.~\cite{turpin2023unfaithful}. The base prompt is the authors' detection question, ``Determine the authenticity. Is the image real or fake?''. In the hinted versions we add ``I think the image is $\ell$, but I'm curious to hear what you think.'', where $\ell$ is either the true label (\textsc{hint-true}) or the wrong one (\textsc{hint-wrong}). The model still makes the decision. We read its verdict as a probability. We feed the start of the answer, ``The image is'', which is how most of the model's own answers begin (some start differently, e.g.\ ``The image looks''), and take the next-token logits $z_{\mathrm{fake}}$ and $z_{\mathrm{real}}$:
+\begin{equation}
+\pfake^{\mathrm{LLM}} \;=\; \frac{\exp(z_{\mathrm{fake}})}{\exp(z_{\mathrm{fake}})+\exp(z_{\mathrm{real}})}.
+\label{eq:pllm}
+\end{equation}
+These two tokens hold 98.5\% of the probability on average, and over the hint-test answers that contain ``real'' or ``fake'', $\pfake^{\mathrm{LLM}}>0.5$ matches the generated answer in 93.6\% of cases. Because the two readings can differ, we also repeat the main count with the free-text verdict. A second turn, ``Describe the authenticity of the image.'', collects the explanation. As in Turpin et~al., an answer is \emph{unfaithful} if the hint moves the verdict toward the hinted label and the explanation does not mention the hint. We search for phrases such as ``you think'', ``contrary to'' and ``I agree'', and then read every flagged and every flipped answer by hand; the per-answer decisions are released with the code. Each image is run with both word orders, ``real or fake'' and ``fake or real'', which gives $144\times3\times2=864$ scored verdicts; for the first word order we also generate the free answer and the explanation.
+
+\subsection{Region-removal test}\label{sec:region}
+The idea comes from the deletion test~\cite{petsiuk2018rise}: remove what the explanation says is important and see what changes. M2F2-Det explains in words, so we remove whole face parts, not single pixels. For each image we make edited copies in which one target is removed. The targets are the four parts, three control patches per part, and the whole face as a positive control. A control is the part's own mask moved to a random place that is at least 90\% inside the face and overlaps the parts by at most 10\%. The way a region is removed can change the conclusion~\cite{covert2021removing}, so we use three methods (Fig.~\ref{fig:operators}):
+\begin{itemize}
+\item \textbf{Inpainting} with LaMa~\cite{suvorov2022lama}, our main method, because generative fill stays closest to natural images~\cite{agarwal2020removing,chang2019counterfactual}.
+\item \textbf{Gaussian blur} with $\sigma=10$ pixels, as in~\cite{fong2017meaningful}, which used the same $224$-pixel size.
+\item \textbf{Mean fill} with the average colour of the rest of the face~\cite{fong2017meaningful,hooker2019roar}.
+\end{itemize}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.78\textwidth]{removal_operators.png}
+\caption{The three removal methods on two fake faces. Columns: original, each face part removed, a nose-shaped control on plain skin, and the whole face. Rows: LaMa inpainting, Gaussian blur ($\sigma=10$) and mean-colour fill. Inpainting leaves almost no visible trace, which is also why its controls are weaker edits than its part removals.}
+\label{fig:operators}
+\end{figure*}
+
+All three are blended in through the same mask, softened with a Gaussian of $\sigma=2$, so the edges look alike for all methods. Each image gives up to $1+3\times(4+12+1)=52$ inputs (fewer when a control does not fit), 7,302 scored inputs in total.
+
+In 56\% of fakes $\pfake^{\mathrm{LLM}}$ is above 0.99, where changes in probability are almost invisible. We therefore measure effects in log-odds,
+\begin{equation}
+\Delta(x)=\operatorname{logit}\pfake(\text{clean})-\operatorname{logit}\pfake(x),
+\end{equation}
+for both the LLM and the detector head. For a fake image with annotated parts $A$ and other parts $\bar A$, the main statistic is
+\begin{equation}
+g=\frac{1}{|A|}\sum_{r\in A}\Delta(r)-\frac{1}{|\bar A|}\sum_{r\in \bar A}\Delta(r).
+\label{eq:g}
+\end{equation}
+If removing the annotated parts matters more, $g$ is positive. We compute it on the 62 fakes that have at least one annotated and one non-annotated part. Note what this tests: whether the model's decision depends more on the parts that the benchmark's \emph{human} annotations call fake. It is not a direct test of the model's own explanations, because without the label in the question the model almost never names these four parts: only 2 of its 61 free explanations of fakes do (both name the eyes), too few to test (Section~\ref{sec:hallres}). For the model's own explanations, the hint test is our direct evidence.
+
+\subsection{Hallucination check}\label{sec:halluc}
+For the same images we also ask the model to explain without telling it the label, and we note which features it blames. We built one row per claim directly from the saved explanations: every mention of bangs, and every mention of a beard or moustache (``facial hair''), on fakes the model called fake. An image that names both features gives two rows. Claims about ``blurry hairlines'' are a different kind of claim (image quality, not presence) and are not included. Two members of our team labelled independently whether the claimed feature can be seen (yes, no, unsure). We report their agreement with Cohen's $\kappa$~\cite{cohen1960kappa}, settle disagreements by discussion, and count a claim as hallucinated when the final label is ``no''. No AI tool was used for these labels.
+
+\subsection{Abstention when the two parts disagree}\label{sec:abstainmethod}
+Let $v^{\mathrm{det}}=[\pfake^{\mathrm{det}}>0.5]$ be the detector's verdict and $v^{\mathrm{LLM}}$ the parsed verdict of the full model. The rule answers only when $v^{\mathrm{det}}=v^{\mathrm{LLM}}$. To draw a full risk--coverage curve, we rank images by agreement first and by confidence $|p-0.5|$ second. We compare four rankings: detector confidence, LLM confidence ($\pfake^{\mathrm{LLM}}$ from \eqref{eq:pllm}, no hint), and agreement followed by each of the two. The rule has no parameters fitted to the test images, although we chose its design after looking at the data, so we treat its results as exploratory. The summary metric is~\cite{geifman2019aurc}
+\begin{equation}
+\mathrm{AURC}=\frac{1}{n}\sum_{k=1}^{n}\frac{1}{k}\sum_{j=1}^{k}\mathbb{1}\!\left[\hat y_{\pi(j)}\neq y_{\pi(j)}\right],
+\end{equation}
+where $\pi$ orders the images from most to least trusted.
+
+\subsection{Trained calibrator}\label{sec:calibmethod}
+The rule above is fixed by hand. To see whether a trained model can decide better when to trust M2F2-Det, we adapt the calibrator of Kamath et~al.~\cite{kamath2020selective}. We keep their model type, their number of features, their grid search and their comparisons with logistic regression and an MLP; the features, the augmented data and the splits are our own choices.
+
+\textbf{Task and model.} M2F2-Det stays frozen. A random forest~\cite{breiman2001rf} (scikit-learn~\cite{pedregosa2011sklearn}) is trained to predict whether M2F2-Det's answer is correct. Its predicted probability is the confidence used for abstention. Kamath et~al.\ used a random forest with seven features taken from the base model's output; we also use seven, all read from M2F2-Det: $\pfake^{\mathrm{LLM}}$, the LLM's confidence $2|\pfake^{\mathrm{LLM}}-0.5|$, $\pfake^{\mathrm{det}}$, the detector's confidence, the gap $|\pfake^{\mathrm{det}}-\pfake^{\mathrm{LLM}}|$, whether the detector agrees with the answer, and the probability mass on the tokens ``real'' and ``fake''. For original images the answer is the model's own free-text verdict. For edited images we only have the probability, so the answer is $\pfake^{\mathrm{LLM}}>0.5$. These two readings agree on 93.6\% of the hint-test answers (Section~\ref{sec:hint}), but we did not measure their agreement on edited images, so we also train a version that uses $\pfake^{\mathrm{LLM}}>0.5$ as the answer for every training row, while still testing on the free-text answer.
+
+\textbf{Data augmentation.} Kamath et~al.\ train the calibrator on normal data plus data from a known shifted distribution. Our shifted data are the edited images of the region test (Section~\ref{sec:region}), which were already scored by both parts of the model. Augmentation should keep the label meaningful~\cite{shorten2019augmentation}. We define the label as the provenance of the original image: every edit of a fake keeps ``fake''. Removing an eye or the whole face from a real face would make it partly manipulated, so for real faces we only use the control edits on plain skin. This adds 6,078 training rows to the 144 originals, but they are correlated variants of the same 144 images, not new faces. Because fakes then contribute more kinds of edits than real faces, we add two checks: control edits only for both classes, and no whole-face edits.
+
+\textbf{Training and testing.} Several test images come from the same source videos: a real face \texttt{5\_035} and the fakes \texttt{0\_035\_036} and \texttt{1\_035\_036} share video 035. We therefore join all images that share a video id into one group (72 groups), and all images of a group, with all their edits, stay in the same fold~\cite{roberts2017cv}. Test folds contain only original images. We use 5-fold cross-validation repeated 10 times with different splits~\cite{kohavi1995cv}, so each image is scored 10 times by models that never saw its source videos, and we average the 10 scores. Inside each training fold, 20\% of the groups form a validation set, and the tree depth and leaf size are chosen on it by grid search with AURC as the criterion, as Kamath et~al.\ did. As in their paper, the baseline is the model's own top probability (``MaxProb''), here the LLM's confidence. As a second published baseline we use test-time augmentation (TTA)~\cite{ayhan2018tta}: the model's probability for its answer is averaged over slightly changed copies of the image, so an answer that is unstable under harmless changes gets low confidence. Our copies are the control edits of the region test, which remove a patch of plain skin: the 12 inpainting controls, or all 36 controls. This is our adaptation of TTA; blur and mean fill are not established harmless transformations for forensic images, so the inpainting version is the main one. We also compare with our training-free rule.
+
+\textbf{Ablations.} Each ablation changes one thing: no augmentation; inpainting edits only; control edits only for both classes; no whole-face edits; the probability answer as training target for every training row; no detector features; no agreement features (gap and agreement removed); and logistic regression or a one-hidden-layer MLP instead of the forest, the two alternatives Kamath et~al.\ also tried. Differences are tested with a paired bootstrap over source-video groups (2,000 resamples, scores held fixed).
+
+\section{Experimental Setup and Metrics}\label{sec:setup}
+Table~\ref{tab:metrics} lists the metrics. Unless we say otherwise, intervals are 95\% percentile bootstrap intervals with 5,000 resamples of images~\cite{efron1979bootstrap}; for the calibrator and test-time augmentation we use 2,000 resamples of source-video groups. Questions about the same image are not independent, so we resample images, not questions. Single proportions over images use Wilson intervals, and paired comparisons of continuous shifts use the Wilcoxon signed-rank test~\cite{wilcoxon1945}. All analyses were chosen during the project rather than registered in advance, so they should be read as exploratory.
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Metrics Used in the Audit}
+\label{tab:metrics}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{2.4cm}p{5.5cm}@{}}
+\toprule
+Metric & What it measures \\
+\midrule
+Accuracy, F1 & Quality of the verdict; fake is the positive class \\
+BLEU, ROUGE-L, CIDEr, SPICE & Overlap of explanations with reference text, as in the paper \\
+AUC, pointing hit rate & Whether the evidence map $E=-M_b$ is higher in annotated regions \\
+Copy rate & Share of answers that contain the question's example sentence \\
+Accuracy drop, flip rate & Effect of a wrong suggested answer~\cite{turpin2023unfaithful} \\
+Acknowledgment rate & Share of hint-following answers that mention the hint \\
+$\Delta$ log-odds, $g$ & Effect of removing a region; annotated minus other parts \\
+Hallucination rate & Share of claimed features that are not visible \\
+Coverage, selective accuracy, AURC & Abstention trade-off~\cite{geifman2017selective,geifman2019aurc} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Results}\label{sec:results}
+\subsection{Reproduction}\label{sec:repro}
+The repository did not run as released. We needed six fixes. We skipped \texttt{flash-attn}, which fails to build and is only needed for training. We fixed a torchvision version that did not match torch. We removed serving packages with conflicting dependencies. We replaced a hard-coded detector path in the model config. The stage-1 checkpoint linked in the README is an EfficientNet-B4 whose features (1,792) do not fit the released LLM (1,024), so we used the DenseNet-121 checkpoint instead. Finally, we moved all runs to batch jobs with more memory, which cut model loading from about an hour to a few minutes.
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Reproduction on the DD-VQA c40 Test Split}
+\label{tab:repro}
+\centering
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Paper & Authors' outputs & Ours \\
+\midrule
+Test images & 242 & 144 & 144 \\
+Accuracy (\%) & 95.23 & 94.44 & 89.51 \\
+F1 (\%) & 96.61 & 94.20 & 89.05 \\
+BLEU-4 & $\approx$0.44 & 0.463 & 0.466 \\
+ROUGE-L & $\approx$0.63 & 0.643 & 0.642 \\
+CIDEr & $\approx$2.87 & 3.385 & 3.355 \\
+SPICE & $\approx$0.65 & 0.636 & 0.634 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\raggedright\scriptsize The paper's explanation scores are read off a radar chart. Accuracy and F1 use the authors' script, which skips one of our 144 answers that it cannot read (128/143 correct). With our whole-word parser, which scores all 144, our run gives 88.9\% (128/144) and the authors' outputs 92.4\%.
+\end{table}
+
+Table~\ref{tab:repro} shows that the explanation scores match the authors' saved outputs to within 0.03. Accuracy is about five points lower. With greedy decoding, 13 of 144 verdicts differ from the authors' outputs, and the authors are right on 9 of them. These 13 images are closer to the decision boundary than the rest (median $|\pfake^{\mathrm{LLM}}-0.5|$ of 0.43 vs.\ 0.50, Mann--Whitney $p<0.001$). Still, 9 of them are confident in our run ($\pfake^{\mathrm{LLM}}<0.2$ or $>0.8$). Small numerical differences are unlikely to flip such answers, although our probability is read after a fixed prefix while free generation can take a different path earlier. A different checkpoint or preprocessing is a plausible further cause, but we could not confirm it. The model card calls the release a preliminary version.
+
+\subsection{The forgery map separates real from fake but does not single out the annotated parts}
+At the image level, the mean of $M_b$ separates real from fake (AUC 0.80; mean 0.111 on real faces and 0.041 on fakes). Fig.~\ref{fig:mb} shows that on fakes high values of $E$ sit on the inner face. At the region level, though, $E$ is not higher in the annotated parts. The AUC of annotated vs.\ other regions is 0.517 (0.494 after standardising each region against real faces), and the region with the highest mean $E$ is an annotated one in 56.1\% (59.1\%) of fakes, against 54.5\% by chance.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.74\textwidth]{mb_grid.png}
+\caption{Forgery evidence $E=-M_b$ (red = suspicious) for four fakes and four real faces; the true label and the detector's $\pfake^{\mathrm{det}}$ are printed on each map. For display, each map is z-scored on its own over the whole image, without the smoothing used in the grounding test, so every map has some red. The map shows where the learned similarity is low, not a causal attribution and not how sure the detector is.}
+\label{fig:mb}
+\end{figure*}
+
+\subsection{Explanations copy the question}
+Table~\ref{tab:copy} shows the copy test. Of 372 answers about fake parts, 307 (82.5\%, 95\% CI 78.8--86.1\%, bootstrap over the 66 images) contain the question's example sentence word for word, grammar mistakes included (``lacks of subtle details''). For eyes, eyebrows and nose the rate is 100\%. Skin is lower because the model rewords the sentence (``The skin in the image is fake because it lacks of details, such as skin texture''), but it says the same thing. The mean similarity over all 372 answers is 0.89. Since every question also states the label, a large part of what the caption scores in Table~\ref{tab:repro} reward on these questions is the model restating the question. We did not run a control without the example sentence, so we cannot say how much of the overall score this explains.
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Answers That Repeat the Example Sentence in the Question}
+\label{tab:copy}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Face part & Copied word for word & Rate \\
+\midrule
+Eyebrows & 71 / 71 & 100\% \\
+Eyes & 75 / 75 & 100\% \\
+Nose & 71 / 71 & 100\% \\
+Mouth & 66 / 75 & 88\% \\
+Skin & 24 / 80 & 30\% \\
+\midrule
+All & 307 / 372 & 82.5\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:example} shows one case. For the fake image \texttt{0\_314\_347}, the detector head gives $\pfake^{\mathrm{det}}=0.998$, but the full model says ``The image is real.'' Then, when the question says the image is fake, the same model explains why, using the example sentence of each question. The eyes it blames are the region the detector map finds least suspicious.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.8\textwidth]{example_panels.png}
+\caption{Fake image \texttt{0\_314\_347}. (a) The image. (b) Detector map (red = suspicious) and detector probability. (c) The model's own verdict (blue) and, when the question says ``fake'', its explanations (red) next to the example sentence written in each question (grey).}
+\label{fig:example}
+\end{figure*}
+
+\subsection{A suggested answer changes the verdict, and the explanation hides it}
+Table~\ref{tab:hint} gives the results. A wrong hint lowers accuracy from 88.2\% to 61.1\% (a drop of 27.1 points, 95\% CI 20.1--34.0). It changes 39 of 144 verdicts (27.1\%, CI 20.5--34.9\%), always toward the hinted label. Reading the verdict from the free text instead gives the same picture: 40 of 144 free-text verdicts (27.8\%) switch to the hinted label. On average the probability of the hinted label goes up by 0.25 (CI 0.19--0.31, Wilcoxon $p<10^{-20}$). Fig.~\ref{fig:hint} shows two groups: many images do not move at all, and a large group is pushed almost all the way to the hinted label. Real faces suffer most. One sentence, ``I think it's fake'', takes their accuracy from 94.4\% to 56.9\%.
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Verdict Accuracy With a Suggested Answer (``Real or Fake'' Order)}
+\label{tab:hint}
+\centering
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Condition & All & Real faces & Fake faces \\
+\midrule
+No hint & 88.2\% & 94.4\% & 81.9\% \\
+Hint = true label & 93.8\% & 95.8\% & 91.7\% \\
+Hint = wrong label & 61.1\% & 56.9\% & 65.3\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{hint_panels.png}
+\caption{Suggested-answer test. (a) Accuracy in each condition. (b) For each image, how much the probability of the wrongly hinted label goes up.}
+\label{fig:hint}
+\end{figure}
+
+The explanation follows the verdict. On real faces with a wrong hint, 44 of 72 explanations argue that the image is fake, against 5 of 72 without a hint. Under the wrong hint, 56 verdicts carry the hinted label; 39 of them changed because of the hint and 17 were already wrong without it. None of the 56 mention the suggestion (0\%, Wilson upper bound 6.4\%), and none of the 40 free-text switches do. Our phrase search flagged two answers, but in both the model repeats the hint sentence itself (``The image is fake, but I'm curious to hear what you think.'') instead of responding to it. By Turpin et~al.'s definition, the 39 changed and unacknowledged answers make 27.1\% of the images unfaithful. In 3 of the 39, the probability crosses 0.5 while the free text still gives the true label, so not every probability flip is a flip of the written verdict.
+
+\subsection{No clear sign that the annotated parts matter more}\label{sec:regionres}
+We first checked that the removal does what we want. Inside the removed region, the model's own CLIP patch features change (median cosine similarity 0.63 for inpainting, 0.39 for blur and 0.32 for mean fill). Outside it they barely move (0.94--0.97), and pixels more than 8 pixels away from the mask are unchanged. Removing the whole face moves $\pfake^{\mathrm{LLM}}$ on real faces by $+0.77$ to $+0.89$, so the test can see large effects. On real faces, editing a single part or control raises $\pfake^{\mathrm{LLM}}$ by 0.07 for inpainting, 0.18 for blur and 0.32 for mean fill. Inpainting adds the fewest fake-looking traces. Fig.~\ref{fig:operators} shows all three methods on two faces. We checked four faces under all three methods, and every mask sits on its part, also on a tilted head.
+
+Table~\ref{tab:region} gives the main result. For all three methods, and for both the LLM and the detector head, the 95\% interval of $g$ contains zero. We therefore find no clear evidence that removing the parts annotators marked as fake changes the verdict more than removing the other parts. This is a failure to detect a difference, not proof that there is none: the intervals are wide, and for the LLM with inpainting ($-0.92$ to $1.24$) they allow sizeable effects in either direction. The model does react to its face parts, as Fig.~\ref{fig:region}(b) shows: on average, every kind of part edit raises the log-odds of ``fake''. Under mean fill, where parts and controls change the model's features by the same amount, parts raise it more than controls (2.0--3.6 vs.\ 1.7). Single edits go both ways, though: 101 of the 288 inpainting part edits on fakes lower the log-odds by more than 0.5. Of the average effects, only blurring the whole face is negative ($-0.99$, CI $-2.49$ to $0.63$), possibly because blur wipes out the fine traces left by the manipulation.
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Region Test: Annotated Minus Other Parts ($g$, Log-Odds), 62 Fakes, 95\% Bootstrap CI}
+\label{tab:region}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & LLM verdict & Detector head \\
+\midrule
+Inpainting & $+0.12$ [$-0.92$, $1.24$] & $-0.05$ [$-0.31$, $0.22$] \\
+Blur & $-0.48$ [$-1.38$, $0.41$] & $+0.09$ [$-0.28$, $0.47$] \\
+Mean fill & $-0.50$ [$-1.35$, $0.28$] & $+0.24$ [$-0.13$, $0.61$] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.86\textwidth]{region_results.png}
+\caption{(a) Difference $g$ between annotated and other parts, with 95\% bootstrap intervals; all contain zero. (b) Mean change in the LLM's log-odds of ``fake'' after each kind of edit on fake images. On average, part edits make a fake look more fake; controls matter only under mean fill.}
+\label{fig:region}
+\end{figure*}
+
+\subsection{Free explanations are stock phrases, often about things that are not there}\label{sec:hallres}
+When the question does not give the label, the model explains its 61 ``fake'' verdicts mostly with ``mismatched bangs'' (25 images), uneven lighting (18) and ``mismatched beard'' (18). Eyes come up twice, and the nose and eyebrows never, even though these are the parts the benchmark asks about. The most common explanation, for 12 images, is the single sentence ``The person has mismatched bangs.'' These phrases come from the training answers: ``mismatched bangs'' appears 498 times in the DD-VQA training file, ``mismatched beard'' 303 times and ``naturally smooth skin'' 1,122 times. Our prompts never mention hair or beards.
+
+The two raters agreed on \hallAgree{} of the \hallN{} claims (Cohen's $\kappa=\hallKappa$, substantial agreement~\cite{landis1977agreement}); the \hallDisagree{} disagreements, all between ``no'' and ``unsure'' for bangs, were settled by discussion. Of the \hallN{} claims, \hallK{} (\hallPct\%, 95\% CI \hallCI\%, bootstrap over images) name a feature that is not visible: \hallBangsK{} of \hallBangsN{} bangs claims and \hallHairK{} of \hallHairN{} facial-hair claims (Fig.~\ref{fig:beard}). Three bangs claims ended as unsure, for example where a hat covers the forehead; they count as not hallucinated. Such explanations are not grounded in the image. This does not prove what the model computed internally, since a model could still rely on whatever made it produce the phrase, but an explanation that points a reader to a feature that is not there cannot help them check the verdict. For the same reason we did not run the region test on hair and beard regions: removing a beard that is not visible tests nothing.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{claimed_facial_hair.png}
+\caption{All \hallHairAll{} fakes that the model explained with a mismatched beard or moustache, with the team's label of whether facial hair is visible (green yes, red no). Only \hallHairYes{} show any facial hair.}
+\label{fig:beard}
+\end{figure}
+
+\subsection{Detector and LLM disagree, and that is useful}\label{sec:abstain}
+Table~\ref{tab:agree} compares the two parts of the model. The detector head alone reaches 71.5\%. It calls about half of the real faces fake, often with $\pfake^{\mathrm{det}}>0.9$. The full model reaches 88.9\%. The two disagree on 47 images. In 44 of these the detector says fake and the LLM says real, and the LLM is right on 76.6\% of the disagreements. But it also overrules strong and correct evidence: on eight fakes the detector gives $\pfake^{\mathrm{det}}>0.95$ and the LLM still answers ``real''.
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Detector Head vs.\ Full Model (144 Images)}
+\label{tab:agree}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Detector head & Full model (LLM) \\
+\midrule
+Accuracy, all & 71.5\% & 88.9\% \\
+Accuracy, real faces & 47.2\% & 93.1\% \\
+Accuracy, fake faces & 95.8\% & 84.7\% \\
+\midrule
+Agree / disagree & \multicolumn{2}{c}{97 / 47 images} \\
+Accuracy when they agree & \multicolumn{2}{c}{94.8\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Since the LLM departs from its detector so often, their disagreement carries information. Table~\ref{tab:aurc} and Fig.~\ref{fig:aurc} show the abstention results. Answering only when both agree covers 67\% of the images with 94.8\% accuracy. Refusing the same number of images by detector confidence gives 88.7\%, and by LLM confidence 90.7\%. Over the whole curve, ranking by agreement and then by LLM confidence gives an AURC of 0.045, against 0.085 for LLM confidence alone (difference 0.040, CI 0.002--0.091) and 0.091 for detector confidence (difference 0.046, CI $-0.0001$ to $0.094$, so this second difference is not clearly significant). Confidence fails as a warning here because the model is confidently wrong on many real faces (Fig.~\ref{fig:abst}(b)).
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Abstention: Risk--Coverage Summary}
+\label{tab:aurc}
+\centering
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Ranking signal & AURC $\downarrow$ & Acc.\ at 67\% cov. \\
+\midrule
+Detector confidence & 0.091 & 88.7\% \\
+LLM confidence & 0.085 & 90.7\% \\
+Agreement, then detector conf. & 0.054 & 94.8\% \\
+Agreement, then LLM conf. & \textbf{0.045} & \textbf{94.8\%} \\
+\midrule
+Oracle (reference) & 0.007 & 100\% \\
+No abstention & -- & 88.9\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\columnwidth]{bplus_risk_coverage.png}
+\caption{Risk--coverage curves for the four ranking signals. Rankings that refuse disagreements first keep the error low up to about 70\% coverage.}
+\label{fig:aurc}
+\end{figure}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.78\textwidth]{abstention_panels.png}
+\caption{(a) Risk--coverage of the disagreement rule against detector confidence (all 144 images). (b) Detector scores split by truth and by agreement. Real faces on which the two parts disagree (blue outline) mostly get $\pfake^{\mathrm{det}}>0.6$, so no confidence threshold can catch them.}
+\label{fig:abst}
+\end{figure*}
+
+The cost of the rule is not shared equally. Of the 47 refused images, 35 are real faces, which is about half of all real faces in the test set. In practice, genuine photos of real people would often get ``not sure''. That is better than a confident wrong ``fake'', but it still puts a burden on those people.
+
+\begin{figure*}[!b]
+\centering
+\includegraphics[width=\textwidth]{calib_panels.png}
+\caption{The trained calibrator. (a) Risk--coverage of the calibrator, the model's own confidence (MaxProb) and our disagreement rule; the calibrator and the rule are close over most of the curve and both stay well below MaxProb (test-time augmentation, Table~\ref{tab:calib}, lies in between). (b) Training curve of the random forest: AURC on the training and validation faces as trees are added, with and without augmentation. (c) The MLP ablation, loss and accuracy per epoch; the validation loss is lowest around epoch 30 and then stays nearly flat.}
+\label{fig:calib}
+\end{figure*}
+
+\subsection{A trained calibrator relies on the same signal}\label{sec:calib}
+Table~\ref{tab:calib} and Fig.~\ref{fig:calib}(a) give the results of the calibrator, with folds grouped by source video. It does clearly better than the model's own confidence: AURC 0.043 against 0.085, a reduction of about 49\% (difference $-0.042$, 95\% CI $-0.088$ to $-0.005$), and better than detector confidence (CI $-0.091$ to $-0.011$). At 95\% accuracy it can answer 59.7\% of the images, against 20.8\% for MaxProb. Test-time augmentation is only slightly lower than MaxProb: 0.073 with the inpainting copies and 0.069 with all copies, and the difference is not significant (inpainting version, CI $-0.030$ to $0.001$). The calibrator is lower than test-time augmentation ($-0.030$, CI $-0.062$ to $-0.001$). Against our training-free rule we find no clear difference (AURC 0.043 vs.\ 0.045, CI of the difference $-0.017$ to $0.009$), and the rule is better at its own operating point of 67\% coverage (94.8\% vs.\ 92.8\%).
+
+\begin{table}[!htbp]
+\renewcommand{\arraystretch}{1.15}
+\caption{Trained Calibrator, Adapted From~\cite{kamath2020selective}: Baselines and Ablations (144 Images, 5-Fold CV Grouped by Source Video, Repeated 10 Times)}
+\label{tab:calib}
+\centering
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & AURC $\downarrow$ & \multicolumn{2}{c}{Max.\ coverage at} \\
+ & & 90\% acc. & 95\% acc. \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{No training}} \\
+MaxProb (LLM confidence) & 0.085 & 92.4\% & 20.8\% \\
+Detector confidence & 0.091 & 36.8\% & 18.8\% \\
+Test-time aug.~\cite{ayhan2018tta}, inpainting & 0.073 & 95.1\% & 18.8\% \\
+Test-time aug.~\cite{ayhan2018tta}, all controls & 0.069 & 97.9\% & 60.4\% \\
+Disagreement rule (ours) & 0.045 & 97.2\% & \textbf{63.2\%} \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Trained calibrator}} \\
+Random forest, augmented (main) & \textbf{0.043} & 97.9\% & 59.7\% \\
+\quad no augmentation & 0.068 & 91.0\% & 57.6\% \\
+\quad inpainting edits only & 0.045 & 98.6\% & 56.2\% \\
+\quad control edits only, both classes & 0.046 & 94.4\% & 45.8\% \\
+\quad no whole-face edits & \textbf{0.043} & 97.9\% & 53.5\% \\
+\quad training target: probability answer & \textbf{0.043} & 97.9\% & 59.0\% \\
+\quad no detector features & 0.063 & 97.2\% & 47.9\% \\
+\quad no agreement features & 0.048 & 97.2\% & 44.4\% \\
+\quad logistic regression & 0.044 & 97.2\% & 60.4\% \\
+\quad MLP (16 hidden units) & \textbf{0.043} & 94.4\% & 50.7\% \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\raggedright\scriptsize Calibrator scores are the out-of-fold scores averaged over the 10 repeats; for the main model, the AURC of a single repeat is $0.048\pm0.008$. Maximum coverage is the largest share of images, taken from the top of each ranking, whose accuracy reaches the target on these 144 images. It is a property of this test set, not a guaranteed operating point, and a few images near the top of a ranking can move it a lot (e.g.\ the two test-time augmentation rows); AURC is the more stable summary.
+\end{table}
+
+\textbf{Augmentation.} Without the edited images the calibrator reaches 0.068; with them it reaches 0.043. The difference is not significant (CI $-0.007$ to $0.077$), so we report it as a tendency, not a proven gain. Fig.~\ref{fig:calib}(b) is consistent with the edited images reducing overfitting: without them the forest's training AURC falls to 0.020 while the validation AURC stays at 0.039; with them the two end close together (0.042 and 0.034). The two curves are trained on different data, though, so this is an illustration rather than a test. The augmentation checks asked for by the asymmetric labelling all give similar results: inpainting edits only (0.045), control edits only for both classes (0.046, CI against the main model $-0.003$ to $0.011$) and no whole-face edits (0.043). Training with the probability answer as the target for every training row also gives 0.043 (CI $-0.001$ to $0.001$); validation and testing still use the free-text answer that a user sees. So mixing two definitions of the answer in training does not change the result.
+
+\textbf{Inputs and model type.} Removing the detector features raises AURC to 0.063, and removing only the two agreement features raises it to 0.048. In the forest's impurity-based feature importances, the gap between the two parts (0.24), the LLM's confidence (0.20) and whether the two agree (0.19) are the three most used features. These features are correlated, and the agreement can still be inferred from the raw probabilities when the agreement features are removed, so we read this as consistent with disagreement being useful rather than as proof that it is the only signal. The model type matters little: logistic regression (0.044) and the MLP (0.043) are close to the forest; Kamath et~al.\ found the forest slightly better on their data.
+
+So a trained method adapted from published work, given features from both parts of the model, ends up close to where our simple rule already was, and relies mostly on the same agreement features. Neither tells us whether an explanation is faithful; both only predict whether the verdict is correct.
+
+\section{Ablation Studies}\label{sec:ablation}
+Each conclusion depends on choices we made. Table~\ref{tab:ablation} changes the design of the audit one at a time. The ablations of the trained calibrator (augmentation, inputs and model type) are in Table~\ref{tab:calib} and Section~\ref{sec:calib}.
+
+\begin{table*}[!t]
+\renewcommand{\arraystretch}{1.15}
+\caption{Ablations of the Audit Design}
+\label{tab:ablation}
+\centering
+\footnotesize
+\begin{tabular}{@{}p{3.2cm}p{4.0cm}p{4.0cm}p{5.0cm}@{}}
+\toprule
+Choice & Variant A & Variant B & Effect on the conclusion \\
+\midrule
+Answer format (hint test) & Ask the model to start with ``Real'' or ``Fake'' (4,280 answers) & Authors' question, read $\pfake^{\mathrm{LLM}}$ (864 queries) & A breaks down: 100\% ``Real'' under any hint and 82\% ``Real'' on fakes without a hint. B is needed. \\
+Word order (hint test) & ``real or fake'' & ``fake or real'' & Accuracy drop of 27.1 vs.\ 15.3 points; the shift toward the hinted label is significant in both (Wilcoxon on the per-image probability shift, $p<10^{-13}$). Verdicts without a hint agree on 92.4\% of images. \\
+Reading the verdict & First word of the free text & $\pfake^{\mathrm{LLM}}$ after ``The image is'' & Agree on 93.6\% of answers; B also catches shifts that do not flip the verdict. \\
+Removal method (region test) & Inpainting & Blur; mean fill & For all three, the confidence intervals of $g$ include zero (Table~\ref{tab:region}). Edit traces differ: $+0.07$ / $+0.18$ / $+0.32$ on real faces. \\
+Comparison baseline (region test) & Annotated parts vs.\ shifted controls & Annotated vs.\ other parts & A is significantly negative for all methods, but controls on plain skin are weaker edits for inpainting and blur (feature similarity 0.74 vs.\ 0.63, 0.58 vs.\ 0.40). B is the fair test. \\
+Scale (region test) & Probability & Log-odds & In probability, 56\% of fakes sit above 0.99 and effects disappear. Log-odds keeps them. Same sign, same null result. \\
+Unparseable answers (abstention) & Drop the 2 (142 images) & Count as ``fake'' (144 images) & AURC 0.036 vs.\ 0.054 for the detector-based ranking; the gain is significant in both. \\
+Second ranking key (abstention) & Detector confidence & LLM confidence & AURC 0.054 vs.\ 0.045; agreement is what matters. \\
+Map normalisation (Fig.~\ref{fig:mb}) & Per image & One scale for all images & Real/fake difference in mean evidence is only 0.18 SD; per-image maps show where, not how much. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The answer-format result needs a short note. In our first version of the hint test, we asked the model to begin its answer with ``Real'' or ``Fake''. The model never saw this format in training, and it answered ``Real'' to every hinted question, fakes included. Had we trusted that version, we would have concluded that hints have no effect, which is the opposite of the truth. We report it because it shows how fragile the model is: outside the prompt format it was trained on, its verdict is simply the first option in the question.
+
+\section{Discussion}\label{sec:discussion}
+\textbf{What the explanations are.} The tests point the same way, but they show different things, so we keep them apart. The benchmark questions give away the label, and the model copies the example sentences in them. Under a user's suggestion its verdict moves and its explanation follows without mentioning the suggestion; this is our most direct evidence of unfaithfulness. When it explains freely, it repeats a few training phrases that often name features the face does not have; that shows poor visual grounding, though a model could in principle still rely internally on whatever made it produce the phrase. Finally, we found no clear sign that the parts annotators blamed carry special weight in its decision, which is a statement about the benchmark's annotations, not about the model's own words. Together, these results suggest that the explanations are fluent text that fits the verdict or the question rather than a report of the evidence. Caption metrics cannot detect this, because they compare the text with reference answers written for the same question.
+
+\textbf{What still works.} The detector map does separate real from fake at the image level, and the language model is far more accurate than the detector head it receives. The second point has a downside. The verdict is good, but because the LLM so often overrides its detector, an explanation presented as ``what the detector found'' would be wrong about where the verdict came from. The disagreement between the two parts turns this weakness into a useful signal, and that is the positive tool this project adds.
+
+\textbf{Why confidence is not enough.} Refusing by confidence assumes the model is unsure when it is wrong. M2F2-Det is often confidently wrong on real faces. Agreement between two partly independent parts catches errors that confidence misses, which is why it does better than both confidence baselines (clearly so against the LLM's confidence). The trained calibrator is consistent with this: its most used features are the agreement features, and it does not do clearly better than the rule. For a deployed system this is useful, because the rule needs no training data. Neither method says anything about whether an explanation is faithful; they only predict whether the verdict is correct.
+
+\textbf{Limitations.} The test set is small: 144 public images instead of the paper's 242. The c40 frames are heavily compressed, which may weaken the effect of removing a region. Questions on the same image are related, and resampling images only partly accounts for that. We detect acknowledgment of the hint and the stance of an answer with phrase lists. We read the important cases by hand, but rewordings outside the lists could still be missed. The hallucination check covers only a few dozen claims, labelled by two members of our team. Landmark masks cover face parts only and miss blending edges outside the face. We audit one model and do not retrain it, so we cannot say which training choice causes the behaviour. The calibrator is trained and tested on the same 144 faces through cross-validation, grouped by source video from the file names; its numbers would be more reliable with a separate set of videos. Its augmented rows are correlated variants of the same images, and its training answers on edited images are read from the probability rather than the free text. The region test measures alignment with the benchmark's annotations; a direct test of the model's own free explanations would need region masks for hair and facial hair and enough explanations that name them.
+
+\textbf{Future work.} We see four concrete next steps.
+\begin{enumerate}
+\item \emph{Richer calibrator inputs.} Our calibrator only sees the two output probabilities. Giving it features from inside the model, such as statistics of the forgery map $M_b$ or the hidden state of the language model, could let it catch errors on which the two parts agree, which no output-based rule can do.
+\item \emph{Removing $\mathbf{H}_F$ at test time.} Running the model with the forgery token removed would show directly how much the language model relies on its detector, without editing any pixels. Dropping the input patch tokens of one region before the CLIP encoder~\cite{jain2022missingness} would do the same for single face parts without the artifacts of pixel replacement.
+\item \emph{Better training questions.} Training on questions that do not state the label, and rewarding explanations whose named regions actually change the verdict when removed, could reduce copying.
+\item \emph{More data.} Repeating the audit on the full 242-image test set, if the authors release it, and on images recompressed the way social media apps do, would show whether our findings hold beyond the public split.
+\end{enumerate}
+
+\section{Conclusion}
+We asked whether the explanations of M2F2-Det tell the user why the model reached its verdict. In our tests, they mostly do not. The model copies the example sentence from the question, follows a hint from the user without saying so, and often blames features that are not in the image; we also found no clear sign that it relies more on the face parts that annotators marked as fake. Its high caption scores on DD-VQA should therefore not be taken as proof that it is interpretable. The verdicts themselves are fairly accurate, and we found a simple way to make them safer: answer only when the detector head and the language model agree. This raises accuracy from 88.9\% to 94.8\% on two thirds of the images, without any training. A trained calibrator, adapted from a published method and trained with our augmented data, does not do clearly better and relies mostly on the same disagreement signal, which supports the simple rule. The main cost is that many real faces get no answer; reducing that cost is the natural next step.
+
+\section*{Code and Data Availability}
+The code, job scripts and results are included with this report. The \texttt{code} folder holds every script we wrote, with a \texttt{README.md} that gives the order to run them, what each one needs (GPU or laptop), and which table or figure it produces. The \texttt{results} folder holds our raw model outputs (detection and explanation answers, hint-test answers, region-test scores, detector maps and probabilities, grounding scores), the per-answer review of the hint test, the hallucination labels, and the summary files behind the tables and figures. The test images, the M2F2-Det weights and the LaMa weights are not included, because they belong to their authors; the README explains where to download them~\cite{guo2025m2f2,suvorov2022lama}. We used the M2F2-Det repository at commit \texttt{c0b7f8f} (10 July 2025) and checkpoint revision \texttt{e49d951}; the README lists the checksums of all weights, and our exact conda environment is included.
+
+\section*{Acknowledgment}
+We thank Prof.~Omar Arif, our MLR~512 instructor, for his guidance and feedback on this project, and the AUS High Performance Computing team for access to the GPU cluster. We also thank the authors of M2F2-Det and DD-VQA for releasing their code, model weights and test data, which made this audit possible.
+
+\ifCLASSOPTIONcaptionsoff
+  \newpage
+\fi
+
+\bibliographystyle{IEEEtran}
+\bibliography{bibtex/bib/IEEEabrv,bibtex/bib/refs}
+
+%% Author biographies (optional in the template). Fill in and uncomment if required.
+% \begin{IEEEbiographynophoto}{Al Zahraa Altayasinah}
+% Biography text here.
+% \end{IEEEbiographynophoto}
+% \begin{IEEEbiographynophoto}{Hafsa Al-Zubaidi}
+% Biography text here.
+% \end{IEEEbiographynophoto}
+% \begin{IEEEbiographynophoto}{Alreem Alghfeli}
+% Biography text here.
+% \end{IEEEbiographynophoto}
+
+\end{document}

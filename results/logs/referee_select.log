@@ -1,0 +1,42 @@
+nohup: ignoring input
+DDVQA done
+TriDF done
+CelebDF done
+
+AUTOMATIC REFEREE SELECTION (per-image choice among Effort, GenD, Xception, UCF, M2F2 head)
+Cross-validation inside each dataset, mean over 5 repeats (SD over repeats). AURC: lower is better.
+
+DDVQA (n=144): oracle accuracy 92.4%; selected share {'effort': 26.2, 'gend': 14.3, 'xception': 5.8, 'ucf': 2.6, 'm2f2': 51.0}
+system         acc@100      AURC    acc@40    bal@40
+SELECT            74.7      16.5      86.5      86.9   (SD AURC 1.0)
+SELECT-BAL         nan      16.4      87.6      88.0   (SD AURC 1.7)
+BEST              73.5      11.8      90.0      90.0   (SD AURC 1.1)
+ENS2              70.4      18.3      83.1      83.1   (SD AURC 0.8)
+ENS2-BAL           nan      17.8      84.5      84.9   (SD AURC 1.1)
+ENS5              72.0      16.7      82.8      83.0   (SD AURC 0.4)
+ENS5-BAL           nan      16.7      83.1      83.5   (SD AURC 0.5)
+
+TriDF (n=400): oracle accuracy 92.4%; selected share {'effort': 52.9, 'gend': 25.1, 'xception': 2.3, 'ucf': 4.5, 'm2f2': 15.2}
+system         acc@100      AURC    acc@40    bal@40
+SELECT            71.2      17.7      83.2      81.3   (SD AURC 1.4)
+SELECT-BAL         nan      19.4      82.9      83.8   (SD AURC 1.6)
+BEST              74.3      16.0      86.9      87.1   (SD AURC 0.5)
+ENS2              75.0      12.7      88.4      86.6   (SD AURC 0.3)
+ENS2-BAL           nan      14.0      87.5      88.5   (SD AURC 0.4)
+ENS5              69.5      21.5      78.0      77.4   (SD AURC 0.2)
+ENS5-BAL           nan      21.7      78.8      78.8   (SD AURC 0.3)
+  transfer_from_DDVQA: SELECT AURC 25.9 acc@40 76.2; SELECT-BAL AURC 26.7 acc@40 76.2; BEST AURC 28.1 acc@40 71.9; ENS2 AURC 12.6 acc@40 86.9; ENS2-BAL AURC 13.3 acc@40 88.8; ENS5 AURC 21.1 acc@40 78.8; ENS5-BAL AURC 21.5 acc@40 78.8
+
+CelebDF (n=356): oracle accuracy 97.9%; selected share {'effort': 44.0, 'gend': 35.6, 'xception': 14.3, 'ucf': 1.3, 'm2f2': 4.7}
+system         acc@100      AURC    acc@40    bal@40
+SELECT            75.1      13.4      89.4      88.8   (SD AURC 0.9)
+SELECT-BAL         nan      13.4      89.3      89.4   (SD AURC 0.9)
+BEST              75.6      12.2      90.0      89.4   (SD AURC 1.1)
+ENS2              80.6       7.1      95.1      93.4   (SD AURC 0.2)
+ENS2-BAL           nan       6.8      95.9      96.0   (SD AURC 0.1)
+ENS5              75.6       9.6      93.7      93.8   (SD AURC 0.3)
+ENS5-BAL           nan       9.8      94.1      94.2   (SD AURC 0.3)
+  transfer_from_DDVQA: SELECT AURC 25.3 acc@40 73.2; SELECT-BAL AURC 23.0 acc@40 76.8; BEST AURC 23.8 acc@40 74.7; ENS2 AURC 6.3 acc@40 96.5; ENS2-BAL AURC 6.2 acc@40 96.5; ENS5 AURC 8.6 acc@40 95.8; ENS5-BAL AURC 8.7 acc@40 95.8
+
+wrote ../results/referee_select/referee_select_results.json, referee_select_summary.txt
+referee_select done: send me ../results/referee_select/referee_select_summary.txt

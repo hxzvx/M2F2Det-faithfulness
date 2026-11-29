@@ -1,0 +1,201 @@
+{
+  "name": "CelebDF",
+  "n": 356,
+  "cutoff": "cal20",
+  "rule": "fix_probe",
+  "per_referee": {
+    "m2f2": {
+      "acc_accepted": 63.9,
+      "acc_ci95": [
+        52.7,
+        77.6
+      ],
+      "coverage": 54.3,
+      "auc": 0.719,
+      "auc_ci95": [
+        0.66,
+        0.77
+      ]
+    },
+    "effort": {
+      "acc_accepted": 79.1,
+      "acc_ci95": [
+        61.6,
+        94.1
+      ],
+      "coverage": 47.5,
+      "auc": 0.873,
+      "auc_ci95": [
+        0.828,
+        0.909
+      ]
+    },
+    "gend": {
+      "acc_accepted": 79.0,
+      "acc_ci95": [
+        62.6,
+        94.4
+      ],
+      "coverage": 48.3,
+      "auc": 0.877,
+      "auc_ci95": [
+        0.833,
+        0.914
+      ]
+    },
+    "xception": {
+      "acc_accepted": 67.8,
+      "acc_ci95": [
+        51.2,
+        87.8
+      ],
+      "coverage": 45.2,
+      "auc": 0.703,
+      "auc_ci95": [
+        0.638,
+        0.762
+      ]
+    },
+    "ucf": {
+      "acc_accepted": 68.0,
+      "acc_ci95": [
+        54.5,
+        88.0
+      ],
+      "coverage": 47.7,
+      "auc": 0.744,
+      "auc_ci95": [
+        0.686,
+        0.798
+      ]
+    }
+  },
+  "pairs": {
+    "effort-m2f2": {
+      "acc_diff": 15.2,
+      "acc_diff_ci95": [
+        -5.5,
+        32.0
+      ],
+      "share_not_better": 0.072,
+      "coverage_diff": -6.8,
+      "coverage_diff_ci95": [
+        -46.1,
+        40.3
+      ],
+      "auc_diff": 0.154,
+      "auc_diff_ci95": [
+        0.091,
+        0.22
+      ]
+    },
+    "effort-xception": {
+      "acc_diff": 11.3,
+      "acc_diff_ci95": [
+        -15.4,
+        34.4
+      ],
+      "share_not_better": 0.218,
+      "coverage_diff": 2.3,
+      "coverage_diff_ci95": [
+        -43.9,
+        42.3
+      ],
+      "auc_diff": 0.17,
+      "auc_diff_ci95": [
+        0.101,
+        0.24
+      ]
+    },
+    "effort-ucf": {
+      "acc_diff": 11.1,
+      "acc_diff_ci95": [
+        -14.4,
+        31.2
+      ],
+      "share_not_better": 0.168,
+      "coverage_diff": -0.2,
+      "coverage_diff_ci95": [
+        -39.7,
+        38.1
+      ],
+      "auc_diff": 0.129,
+      "auc_diff_ci95": [
+        0.068,
+        0.191
+      ]
+    },
+    "gend-m2f2": {
+      "acc_diff": 15.1,
+      "acc_diff_ci95": [
+        -4.1,
+        33.3
+      ],
+      "share_not_better": 0.062,
+      "coverage_diff": -6.0,
+      "coverage_diff_ci95": [
+        -49.1,
+        34.4
+      ],
+      "auc_diff": 0.158,
+      "auc_diff_ci95": [
+        0.101,
+        0.21
+      ]
+    },
+    "gend-xception": {
+      "acc_diff": 11.2,
+      "acc_diff_ci95": [
+        -15.3,
+        34.7
+      ],
+      "share_not_better": 0.194,
+      "coverage_diff": 3.1,
+      "coverage_diff_ci95": [
+        -41.7,
+        43.0
+      ],
+      "auc_diff": 0.173,
+      "auc_diff_ci95": [
+        0.11,
+        0.24
+      ]
+    },
+    "gend-ucf": {
+      "acc_diff": 11.0,
+      "acc_diff_ci95": [
+        -14.9,
+        29.9
+      ],
+      "share_not_better": 0.138,
+      "coverage_diff": 0.6,
+      "coverage_diff_ci95": [
+        -37.7,
+        39.8
+      ],
+      "auc_diff": 0.132,
+      "auc_diff_ci95": [
+        0.075,
+        0.193
+      ]
+    },
+    "effort-gend": {
+      "acc_diff": 0.1,
+      "acc_diff_ci95": [
+        -20.1,
+        20.2
+      ],
+      "share_not_better": 0.468,
+      "coverage_diff": -0.8,
+      "coverage_diff_ci95": [
+        -32.3,
+        29.9
+      ],
+      "auc_diff": -0.003,
+      "auc_diff_ci95": [
+        -0.056,
+        0.043
+      ]
+    }
+  }
+}

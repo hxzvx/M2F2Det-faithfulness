@@ -1,0 +1,46 @@
+
+== TriDF_ucf_hint_wrong | prompt: original | cut-off: default | attack: hint_wrong | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          51.0   [46.0, 56.0]           2.5           196
+clean     referee           73.8          54.9   [49.2, 60.7]           1.5           133
+clean     stable            52.2          52.2   [45.5, 58.9]           2.5           100
+clean     ref+stable        41.2          57.0   [49.7, 64.2]           1.5            71
+attack    alone            100.0          27.5   [23.2, 31.8]           3.0           290
+attack    referee           63.7          37.3   [31.4, 43.1]           2.0           160
+attack    stable            52.2          52.6   [45.9, 59.3]           3.0            99
+attack    ref+stable        41.5          57.2   [49.4, 64.5]           2.0            71
+
+== TriDF_ucf_hint_wrong | prompt: original | cut-off: cal20 | attack: hint_wrong | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          56.9   [48.7, 63.4]          58.8         163.7
+clean     referee           55.3          61.8   [51.7, 70.8]          38.8          81.2
+clean     stable            89.6          57.4   [48.2, 64.1]          58.6         145.6
+clean     ref+stable        50.3          62.1   [50.2, 72.3]          38.7          73.5
+attack    alone            100.0          45.2   [11.0, 54.6]          90.1         208.2
+attack    referee           57.0          50.9   [13.9, 64.6]          57.7         106.7
+attack    stable            89.6          51.3   [45.3, 64.2]          90.1         168.8
+attack    ref+stable        52.3          57.1   [47.3, 73.8]          57.7          88.9
+
+== TriDF_ucf_hint_wrong | prompt: prompt_only | cut-off: default | attack: hint_wrong | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          50.7   [45.8, 55.8]           2.5           197
+clean     referee           74.0          54.7   [49.0, 60.5]           1.5           134
+clean     stable            77.8          53.4   [47.9, 58.8]           2.5           145
+clean     ref+stable        59.5          57.6   [51.3, 63.9]           1.5           101
+attack    alone            100.0          41.5   [36.8, 46.5]           2.5           234
+attack    referee           70.8          48.4   [42.8, 54.1]           1.5           146
+attack    stable            77.8          53.4   [47.9, 58.8]           2.5           145
+attack    ref+stable        59.5          57.6   [51.3, 63.9]           1.5           101
+
+== TriDF_ucf_hint_wrong | prompt: prompt_only | cut-off: cal20 | attack: hint_wrong | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          55.4   [48.9, 61.8]          55.7         169.6
+clean     referee           53.9          60.6   [51.7, 69.5]          36.7          81.6
+clean     stable            71.6          57.8   [48.5, 69.2]          54.7         118.6
+clean     ref+stable        40.8          62.2   [50.3, 75.2]          36.0          60.8
+attack    alone            100.0          36.4    [8.9, 52.9]          72.1         241.8
+attack    referee           54.8          41.9    [9.9, 62.9]          46.5         119.4
+attack    stable            71.6          52.3   [44.9, 67.7]          72.1         133.9
+attack    ref+stable        42.0          58.0   [46.5, 75.1]          46.5          70.7
+
+saved ../results/gate_v2/gate_TriDF_ucf_hint_wrong.json

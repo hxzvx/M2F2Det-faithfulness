@@ -1,0 +1,59 @@
+{
+  "rater_agreement": {
+    "claims_rated_by_both": 44,
+    "raw_agreement_pct": 90.9,
+    "cohen_kappa": 0.753,
+    "disagreements_needing_final_label": []
+  },
+  "all": {
+    "claims": 44,
+    "not_visible": 33,
+    "visible": 8,
+    "unsure": 3,
+    "unlabelled": 0,
+    "not_visible_pct": 75.0,
+    "wilson_ci95": [
+      60.6,
+      85.4
+    ],
+    "image_bootstrap_ci95": [
+      61.9,
+      87.0
+    ],
+    "images": 40
+  },
+  "bangs": {
+    "claims": 25,
+    "not_visible": 18,
+    "visible": 4,
+    "unsure": 3,
+    "unlabelled": 0,
+    "not_visible_pct": 72.0,
+    "wilson_ci95": [
+      52.4,
+      85.7
+    ],
+    "image_bootstrap_ci95": [
+      52.0,
+      88.0
+    ],
+    "images": 25
+  },
+  "facial hair": {
+    "claims": 19,
+    "not_visible": 15,
+    "visible": 4,
+    "unsure": 0,
+    "unlabelled": 0,
+    "not_visible_pct": 78.9,
+    "wilson_ci95": [
+      56.7,
+      91.5
+    ],
+    "image_bootstrap_ci95": [
+      57.9,
+      94.7
+    ],
+    "images": 19
+  }
+}

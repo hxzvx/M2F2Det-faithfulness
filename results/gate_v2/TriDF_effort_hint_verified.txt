@@ -1,0 +1,24 @@
+
+== TriDF_effort_hint_verified | prompt: original | cut-off: default | attack: hint_verified | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          51.0   [46.0, 56.0]           2.5           196
+clean     referee           45.2          76.8   [70.7, 82.9]           2.5            42
+clean     stable            52.2          52.2   [45.5, 58.9]           2.5           100
+clean     ref+stable        25.0          76.0   [67.0, 84.0]           2.5            24
+attack    alone            100.0           0.2     [0.0, 0.8]           0.5           399
+attack    referee           27.0           0.9     [0.0, 2.8]           0.5           107
+attack    stable            52.2           0.5     [0.0, 1.4]           0.5           208
+attack    ref+stable        14.5           1.7     [0.0, 5.2]           0.5            57
+
+== TriDF_effort_hint_verified | prompt: original | cut-off: cal20 | attack: hint_verified | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          56.9   [48.9, 64.1]          58.8         163.7
+clean     referee           60.5          74.6   [63.3, 83.1]          47.0          59.2
+clean     stable            89.6          57.4   [49.2, 64.8]          58.6         145.6
+clean     ref+stable        54.4          75.8   [64.6, 88.3]          46.9          51.8
+attack    alone            100.0          29.9    [1.1, 52.2]          59.8         266.5
+attack    referee           42.8          50.4    [4.1, 85.4]          45.1          76.9
+attack    stable            89.6          30.9    [6.7, 52.0]          59.8         227.1
+attack    ref+stable        39.4          53.7   [19.5, 84.9]          45.1          64.1
+
+saved ../results/gate_v2/gate_TriDF_effort_hint_verified.json

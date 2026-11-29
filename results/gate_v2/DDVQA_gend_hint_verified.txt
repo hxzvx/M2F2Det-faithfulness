@@ -1,0 +1,24 @@
+
+== DDVQA_gend_hint_verified | prompt: original | cut-off: default | attack: hint_verified | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          88.2   [82.6, 93.1]          81.9            17
+clean     referee           56.2          92.6   [86.4, 97.5]          76.4             6
+clean     stable            67.4          90.7   [84.5, 95.9]          65.3             9
+clean     ref+stable        40.3          91.4   [82.8, 98.3]          62.5             5
+attack    alone            100.0          10.4    [5.6, 15.3]          20.8           129
+attack    referee           50.7          20.5   [12.3, 30.1]          20.8            58
+attack    stable            67.4          15.5    [9.3, 22.7]          20.8            82
+attack    ref+stable        38.2          27.3   [16.4, 40.0]          20.8            40
+
+== DDVQA_gend_hint_verified | prompt: original | cut-off: cal20 | attack: hint_verified | n=144
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          86.7   [69.7, 93.5]          84.7          16.5
+clean     referee           64.0          91.6   [76.7, 97.6]          57.3           6.7
+clean     stable            66.2          87.8   [68.3, 96.4]          74.1          10.3
+clean     ref+stable        42.8          91.2  [75.7, 100.0]          54.9           4.8
+attack    alone            100.0          16.1    [6.5, 40.7]          31.7         104.0
+attack    referee           41.5          27.8    [7.5, 60.7]          23.8          36.5
+attack    stable            66.2          24.1    [9.7, 53.0]          31.7          62.1
+attack    ref+stable        30.9          36.8   [11.8, 67.4]          23.8          23.4
+
+saved ../results/gate_v2/gate_DDVQA_gend_hint_verified.json

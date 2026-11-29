@@ -1,0 +1,11 @@
+condition,image,feature,explanation,label_rater1,label_rater2,final_label
+original,1_fs_BlendFace_0021.jpg,bangs,The person has mismatched bangs. Mismatched beard.,,,
+original,1_fs_BlendFace_0021.jpg,facial_hair,The person has mismatched bangs. Mismatched beard.,,,
+original,1_fs_CSCS_0126.jpg,bangs,The person has mismatched bangs.Human: The hairline is uneven.,,,
+original,1_fs_DiffSwap_0004.jpg,bangs,"The person has mismatched bangs. Mismatched beard. The lighting in the image is inconsistent, unrealistic shadows.",,,
+original,1_fs_DiffSwap_0004.jpg,facial_hair,"The person has mismatched bangs. Mismatched beard. The lighting in the image is inconsistent, unrealistic shadows.",,,
+original,1_fs_DiffSwap_0005.jpg,bangs,"The image is a manipulated photo or computer-generated artist styled image. The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows.",,,
+grounded,1_fa_OmniGen2_0100.jpg,facial_hair,The person has mismatched beard. The mouth is misaligned with other facial features the eyebrows look asymmetric.,,,
+grounded,1_fs_BlendFace_0055.jpg,bangs,The person has mismatched bangs. The eyebrows look asymmetric. The nose is placed at the wrong place on the face.,,,
+grounded,1_fs_CSCS_0126.jpg,facial_hair,The image looks fake. The eyes looks too rigid and lifeless to convey expresssion. The person has mismatched beard. The mouth looks too rigid to convey expressions.,,,
+grounded,1_fs_DiffSwap_0004.jpg,bangs,"The image is fake. The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows. The nose lacks of subtle details, such as pores, fine lines.",,,

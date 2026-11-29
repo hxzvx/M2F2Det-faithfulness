@@ -1,0 +1,6002 @@
+[
+ {
+  "image": "1_fa_AdaTrans_0003.jpg",
+  "label": 1,
+  "p_fake": 0.954647421836853,
+  "landmark_conf": 5.735960483551025,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.09999346488832513,
+  "E_eyebrows": 0.20500494181280474,
+  "E_nose": -1.1605634313840831,
+  "E_mouth": -1.584950411986634,
+  "E_skin": 0.26573185878646716
+ },
+ {
+  "image": "1_fa_AdaTrans_0004.jpg",
+  "label": 1,
+  "p_fake": 0.86200350522995,
+  "landmark_conf": 14.994279861450195,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6481885395183666,
+  "E_eyebrows": 0.6587846222980093,
+  "E_nose": -1.5192611975149184,
+  "E_mouth": -1.3686729873193977,
+  "E_skin": 0.17445308227499776
+ },
+ {
+  "image": "1_fa_AdaTrans_0005.jpg",
+  "label": 1,
+  "p_fake": 0.40450742840766907,
+  "landmark_conf": 12.90151596069336,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.4085590317714329,
+  "E_eyebrows": 0.26185797528251986,
+  "E_nose": -1.3436456179935519,
+  "E_mouth": -1.4342513764275042,
+  "E_skin": 0.36921915377466613
+ },
+ {
+  "image": "1_fa_AdaTrans_0006.jpg",
+  "label": 1,
+  "p_fake": 0.42679932713508606,
+  "landmark_conf": 18.955785751342773,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.37457335189489505,
+  "E_eyebrows": -0.34309753852712355,
+  "E_nose": -1.1290608438880099,
+  "E_mouth": -1.4723271027454172,
+  "E_skin": 0.3514535708331342
+ },
+ {
+  "image": "1_fa_AdaTrans_0013.jpg",
+  "label": 1,
+  "p_fake": 0.0008693674462847412,
+  "landmark_conf": 9.652280807495117,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.4341394911755223,
+  "E_eyebrows": 0.11216987459923443,
+  "E_nose": -1.2543025636750493,
+  "E_mouth": -1.0938416911625326,
+  "E_skin": 0.25257369970283605
+ },
+ {
+  "image": "1_fa_AdaTrans_0014.jpg",
+  "label": 1,
+  "p_fake": 0.02822098694741726,
+  "landmark_conf": 12.406014442443848,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6419619782653874,
+  "E_eyebrows": -0.6030724840539962,
+  "E_nose": -0.3616539368080975,
+  "E_mouth": -1.227937097273926,
+  "E_skin": 0.2217225632165625
+ },
+ {
+  "image": "1_fa_AdaTrans_0015.jpg",
+  "label": 1,
+  "p_fake": 0.034358687698841095,
+  "landmark_conf": 17.21221160888672,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.17679341524078382,
+  "E_eyebrows": 0.34569924969339,
+  "E_nose": -0.4455632987542546,
+  "E_mouth": -2.0231633861921345,
+  "E_skin": 0.20072547752686143
+ },
+ {
+  "image": "1_fa_AdaTrans_0017.jpg",
+  "label": 1,
+  "p_fake": 0.19253936409950256,
+  "landmark_conf": 12.462610244750977,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.4149116448122346,
+  "E_eyebrows": 0.719898852657017,
+  "E_nose": -1.3238458691989856,
+  "E_mouth": -1.0308798594527555,
+  "E_skin": 0.1616966383457791
+ },
+ {
+  "image": "1_fa_AdaTrans_0018.jpg",
+  "label": 1,
+  "p_fake": 0.29421496391296387,
+  "landmark_conf": 15.21347427368164,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.013389557531640105,
+  "E_eyebrows": 0.6504207256345997,
+  "E_nose": -1.4572081420234635,
+  "E_mouth": -1.7114461885897199,
+  "E_skin": 0.21814218161812668
+ },
+ {
+  "image": "1_fa_AdaTrans_0026.jpg",
+  "label": 1,
+  "p_fake": 0.03541072830557823,
+  "landmark_conf": 20.61948585510254,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.07540453768845613,
+  "E_eyebrows": 0.7487694373827303,
+  "E_nose": -0.6292369235314826,
+  "E_mouth": -1.587600594568631,
+  "E_skin": 0.16170786088794134
+ },
+ {
+  "image": "1_fa_AdaTrans_0031.jpg",
+  "label": 1,
+  "p_fake": 0.915808916091919,
+  "landmark_conf": 13.510089874267578,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.9971160188806031,
+  "E_eyebrows": -0.4829123225488064,
+  "E_nose": -0.8900547171072055,
+  "E_mouth": 0.9350814797192886,
+  "E_skin": 0.18294986605519595
+ },
+ {
+  "image": "1_fa_AdaTrans_0033.jpg",
+  "label": 1,
+  "p_fake": 0.07055959850549698,
+  "landmark_conf": 7.815087795257568,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.5711927950245773,
+  "E_eyebrows": 1.2408021493397403,
+  "E_nose": -0.5027851690472558,
+  "E_mouth": -1.6583652650172274,
+  "E_skin": 0.19743491403221386
+ },
+ {
+  "image": "1_fa_AdaTrans_0034.jpg",
+  "label": 1,
+  "p_fake": 0.7579735517501831,
+  "landmark_conf": 7.519353866577148,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.05782845214380636,
+  "E_eyebrows": 0.5046779584175837,
+  "E_nose": -1.12671193757229,
+  "E_mouth": -0.8069798844032835,
+  "E_skin": 0.1279443167375629
+ },
+ {
+  "image": "1_fa_AdaTrans_0035.jpg",
+  "label": 1,
+  "p_fake": 0.7367795705795288,
+  "landmark_conf": 8.335704803466797,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2984749178290235,
+  "E_eyebrows": 0.7056201818866648,
+  "E_nose": -1.0009862433940455,
+  "E_mouth": -0.9456528097096255,
+  "E_skin": 0.16526995233365138
+ },
+ {
+  "image": "1_fa_AdaTrans_0036.jpg",
+  "label": 1,
+  "p_fake": 0.05108273774385452,
+  "landmark_conf": 11.071392059326172,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.0944275439409373,
+  "E_eyebrows": 0.7279846603098715,
+  "E_nose": -0.47725190205677165,
+  "E_mouth": -2.0769579512941174,
+  "E_skin": 0.22867759169983368
+ },
+ {
+  "image": "1_fa_AdaTrans_0038.jpg",
+  "label": 1,
+  "p_fake": 0.0029810331761837006,
+  "landmark_conf": 14.203191757202148,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8287744635964742,
+  "E_eyebrows": 0.4674336920690125,
+  "E_nose": -0.8788007215556168,
+  "E_mouth": -1.5285283913602397,
+  "E_skin": 0.26362905120748964
+ },
+ {
+  "image": "1_fa_AdaTrans_0039.jpg",
+  "label": 1,
+  "p_fake": 0.002082970691844821,
+  "landmark_conf": 14.73233699798584,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.1390680316556818,
+  "E_eyebrows": -0.6778432394603073,
+  "E_nose": -0.3546101500178698,
+  "E_mouth": -0.8826362814302439,
+  "E_skin": 0.32247820749419365
+ },
+ {
+  "image": "1_fa_AdaTrans_0043.jpg",
+  "label": 1,
+  "p_fake": 0.0333368219435215,
+  "landmark_conf": 12.814868927001953,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7480591543966538,
+  "E_eyebrows": 0.44081340208358866,
+  "E_nose": -1.085668131308671,
+  "E_mouth": -1.408303599893691,
+  "E_skin": 0.24435937182767567
+ },
+ {
+  "image": "1_fa_AdaTrans_0047.jpg",
+  "label": 1,
+  "p_fake": 0.06512755155563354,
+  "landmark_conf": 6.912062644958496,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5764322016470829,
+  "E_eyebrows": 0.4022121718052153,
+  "E_nose": -0.6935241314136062,
+  "E_mouth": -1.131287514935287,
+  "E_skin": 0.15692462013603692
+ },
+ {
+  "image": "1_fa_AdaTrans_0049.jpg",
+  "label": 1,
+  "p_fake": 0.07978201657533646,
+  "landmark_conf": 13.067033767700195,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.993900939355129,
+  "E_eyebrows": -0.3162211358340631,
+  "E_nose": -0.9592664761806442,
+  "E_mouth": -1.1946490202375764,
+  "E_skin": 0.28780358869690675
+ },
+ {
+  "image": "1_fa_AdaTrans_0050.jpg",
+  "label": 1,
+  "p_fake": 0.8250265121459961,
+  "landmark_conf": 15.307496070861816,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.07693759767738768,
+  "E_eyebrows": 0.8686487920146769,
+  "E_nose": -1.3007603682209308,
+  "E_mouth": -1.4991990147533432,
+  "E_skin": 0.20883720435801637
+ },
+ {
+  "image": "1_fa_AdaTrans_0054.jpg",
+  "label": 1,
+  "p_fake": 0.9923043847084045,
+  "landmark_conf": 12.573432922363281,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.03255126308472385,
+  "E_eyebrows": 0.9873382201517182,
+  "E_nose": -0.9593594119575888,
+  "E_mouth": -2.0129625984621553,
+  "E_skin": 0.16411563348309477
+ },
+ {
+  "image": "1_fa_AdaTrans_0058.jpg",
+  "label": 1,
+  "p_fake": 0.06560483574867249,
+  "landmark_conf": 11.26763916015625,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.845674221692605,
+  "E_eyebrows": -0.3577921901780316,
+  "E_nose": -0.41398279377553376,
+  "E_mouth": -0.9232158220294329,
+  "E_skin": 0.2411517550950257
+ },
+ {
+  "image": "1_fa_AdaTrans_0059.jpg",
+  "label": 1,
+  "p_fake": 0.11797800660133362,
+  "landmark_conf": 12.659133911132812,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.596595504679749,
+  "E_eyebrows": -0.02885570179872116,
+  "E_nose": -0.07842970490735175,
+  "E_mouth": -1.5972101677187969,
+  "E_skin": 0.26435739498366057
+ },
+ {
+  "image": "1_fa_AdaTrans_0060.jpg",
+  "label": 1,
+  "p_fake": 0.14033624529838562,
+  "landmark_conf": 12.773077964782715,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.2522383352526907,
+  "E_eyebrows": 0.29020895076340825,
+  "E_nose": -0.9946512327329424,
+  "E_mouth": -1.862292227951626,
+  "E_skin": 0.2727003723483438
+ },
+ {
+  "image": "1_fa_AdaTrans_0061.jpg",
+  "label": 1,
+  "p_fake": 0.008577484637498856,
+  "landmark_conf": 9.488737106323242,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.015418115845341335,
+  "E_eyebrows": 0.9592533246084513,
+  "E_nose": -0.7103499143436521,
+  "E_mouth": -1.7167769863216211,
+  "E_skin": 0.14283134746648612
+ },
+ {
+  "image": "1_fa_AdaTrans_0068.jpg",
+  "label": 1,
+  "p_fake": 0.11716748028993607,
+  "landmark_conf": 4.978090286254883,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.4821026904481466,
+  "E_eyebrows": 0.640365535541423,
+  "E_nose": -1.3409565320979986,
+  "E_mouth": -0.5067380345417455,
+  "E_skin": 0.18644338201597394
+ },
+ {
+  "image": "1_fa_AdaTrans_0074.jpg",
+  "label": 1,
+  "p_fake": 0.3254133462905884,
+  "landmark_conf": 2.8187427520751953,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.6471897995591224,
+  "E_eyebrows": 0.6940888118232083,
+  "E_nose": -1.175331056196954,
+  "E_mouth": -0.9289849501585375,
+  "E_skin": 0.15886859785916768
+ },
+ {
+  "image": "1_fa_AdaTrans_0075.jpg",
+  "label": 1,
+  "p_fake": 0.971563994884491,
+  "landmark_conf": 1.0715477466583252,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.12519195185239085,
+  "E_eyebrows": 0.13099522660853047,
+  "E_nose": -1.4911234858293343,
+  "E_mouth": -0.8874479594944952,
+  "E_skin": 0.20425716523480414
+ },
+ {
+  "image": "1_fa_AdaTrans_0079.jpg",
+  "label": 1,
+  "p_fake": 0.009412589482963085,
+  "landmark_conf": -2.4066858291625977,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.35307012412556665,
+  "E_eyebrows": 0.6092844398404987,
+  "E_nose": -1.668251957548036,
+  "E_mouth": -0.10278915674109253,
+  "E_skin": 0.17750268735086797
+ },
+ {
+  "image": "1_fa_OmniGen2_0006.jpg",
+  "label": 1,
+  "p_fake": 0.0010162439430132508,
+  "landmark_conf": 8.139433860778809,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.22140851028284167,
+  "E_eyebrows": 0.5136635225291869,
+  "E_nose": -1.0854023821766594,
+  "E_mouth": -1.5695598333772374,
+  "E_skin": 0.32278058066898035
+ },
+ {
+  "image": "1_fa_OmniGen2_0009.jpg",
+  "label": 1,
+  "p_fake": 0.003429603762924671,
+  "landmark_conf": 8.968802452087402,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.24624643976879457,
+  "E_eyebrows": 0.014557441416740058,
+  "E_nose": -0.5233026079078474,
+  "E_mouth": -1.6049220411265268,
+  "E_skin": 0.28720376699368344
+ },
+ {
+  "image": "1_fa_OmniGen2_0011.jpg",
+  "label": 1,
+  "p_fake": 0.14223188161849976,
+  "landmark_conf": 7.031161308288574,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.8180162008469813,
+  "E_eyebrows": 1.0660095477887608,
+  "E_nose": -0.6896300951754031,
+  "E_mouth": -1.608005000864197,
+  "E_skin": 0.17413484453011016
+ },
+ {
+  "image": "1_fa_OmniGen2_0013.jpg",
+  "label": 1,
+  "p_fake": 0.15974104404449463,
+  "landmark_conf": 7.787684440612793,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.42265493591392483,
+  "E_eyebrows": 0.006658344919899,
+  "E_nose": -1.0885071869542973,
+  "E_mouth": -1.023948674394084,
+  "E_skin": 0.2827819438827548
+ },
+ {
+  "image": "1_fa_OmniGen2_0014.jpg",
+  "label": 1,
+  "p_fake": 0.00016865275392774493,
+  "landmark_conf": 5.956976413726807,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7727814311221786,
+  "E_eyebrows": 0.48729290909881445,
+  "E_nose": -0.7249216965979043,
+  "E_mouth": -1.0757848261767813,
+  "E_skin": 0.2572626751172128
+ },
+ {
+  "image": "1_fa_OmniGen2_0015.jpg",
+  "label": 1,
+  "p_fake": 0.0035380860790610313,
+  "landmark_conf": 9.911666870117188,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6843456080889223,
+  "E_eyebrows": 0.20451101989906068,
+  "E_nose": -0.5047042921939943,
+  "E_mouth": -1.6376501013190543,
+  "E_skin": 0.32939051334562586
+ },
+ {
+  "image": "1_fa_OmniGen2_0020.jpg",
+  "label": 1,
+  "p_fake": 0.00023050671734381467,
+  "landmark_conf": 5.588515281677246,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.42971363516019856,
+  "E_eyebrows": 1.0143446862841994,
+  "E_nose": -0.9112043183695517,
+  "E_mouth": -1.6560199054746139,
+  "E_skin": 0.2832016342412262
+ },
+ {
+  "image": "1_fa_OmniGen2_0021.jpg",
+  "label": 1,
+  "p_fake": 0.0006166296661831439,
+  "landmark_conf": 13.904838562011719,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.909589606383897,
+  "E_eyebrows": -0.46514169941962913,
+  "E_nose": -0.9536595369187774,
+  "E_mouth": -1.1739539750887626,
+  "E_skin": 0.37318009943765523
+ },
+ {
+  "image": "1_fa_OmniGen2_0024.jpg",
+  "label": 1,
+  "p_fake": 0.00011235327110625803,
+  "landmark_conf": 11.946764945983887,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2909276473464474,
+  "E_eyebrows": 0.2344899200139684,
+  "E_nose": -0.7228121480721726,
+  "E_mouth": -1.3847245215502546,
+  "E_skin": 0.2831109343744812
+ },
+ {
+  "image": "1_fa_OmniGen2_0028.jpg",
+  "label": 1,
+  "p_fake": 0.24006123840808868,
+  "landmark_conf": 8.735782623291016,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6128538536406001,
+  "E_eyebrows": 0.5303476855593567,
+  "E_nose": -0.8447957270760424,
+  "E_mouth": -0.998775601294486,
+  "E_skin": 0.16731374781576705
+ },
+ {
+  "image": "1_fa_OmniGen2_0036.jpg",
+  "label": 1,
+  "p_fake": 0.0002492325147613883,
+  "landmark_conf": 15.435455322265625,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6597949182394544,
+  "E_eyebrows": -0.07791852080041947,
+  "E_nose": -0.9838280091998368,
+  "E_mouth": -1.5046678735132295,
+  "E_skin": 0.2468629249739928
+ },
+ {
+  "image": "1_fa_OmniGen2_0039.jpg",
+  "label": 1,
+  "p_fake": 0.011331753805279732,
+  "landmark_conf": 7.145005226135254,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.4465720202020641,
+  "E_eyebrows": 0.3741792483679412,
+  "E_nose": -1.0655050875447811,
+  "E_mouth": -1.4893872395973344,
+  "E_skin": 0.264501114347835
+ },
+ {
+  "image": "1_fa_OmniGen2_0043.jpg",
+  "label": 1,
+  "p_fake": 0.0013458604225888848,
+  "landmark_conf": 8.47616958618164,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.7755385817965819,
+  "E_eyebrows": 1.1130012656705872,
+  "E_nose": -0.509305721339764,
+  "E_mouth": -1.4469375988668378,
+  "E_skin": 0.19195919536001976
+ },
+ {
+  "image": "1_fa_OmniGen2_0045.jpg",
+  "label": 1,
+  "p_fake": 0.9713473320007324,
+  "landmark_conf": 13.662729263305664,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6842580850827138,
+  "E_eyebrows": 0.3066716695392483,
+  "E_nose": -0.6632138240970272,
+  "E_mouth": -0.8774892017648557,
+  "E_skin": 0.21757754724558995
+ },
+ {
+  "image": "1_fa_OmniGen2_0048.jpg",
+  "label": 1,
+  "p_fake": 0.0007672925130464137,
+  "landmark_conf": 13.611645698547363,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.34818172491686444,
+  "E_eyebrows": 0.5098387587401053,
+  "E_nose": -0.9060847799696388,
+  "E_mouth": -1.426960286743303,
+  "E_skin": 0.3693522996028514
+ },
+ {
+  "image": "1_fa_OmniGen2_0052.jpg",
+  "label": 1,
+  "p_fake": 0.001987774157896638,
+  "landmark_conf": 9.805007934570312,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.04492444426071968,
+  "E_eyebrows": 0.8083098343967346,
+  "E_nose": -0.8027521237100179,
+  "E_mouth": -1.3043121156245028,
+  "E_skin": 0.12210241855276846
+ },
+ {
+  "image": "1_fa_OmniGen2_0053.jpg",
+  "label": 1,
+  "p_fake": 0.9453993439674377,
+  "landmark_conf": 14.740303039550781,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.16816229156209325,
+  "E_eyebrows": 1.0802639770000995,
+  "E_nose": -0.7779558027374697,
+  "E_mouth": -1.846703553142439,
+  "E_skin": 0.07992130000029896
+ },
+ {
+  "image": "1_fa_OmniGen2_0056.jpg",
+  "label": 1,
+  "p_fake": 0.0002611903182696551,
+  "landmark_conf": 6.086662769317627,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.1277460988139346,
+  "E_eyebrows": 0.7819641840455146,
+  "E_nose": -0.9825292242718447,
+  "E_mouth": -1.4312972414135858,
+  "E_skin": 0.1999828798511256
+ },
+ {
+  "image": "1_fa_OmniGen2_0059.jpg",
+  "label": 1,
+  "p_fake": 0.000816738058347255,
+  "landmark_conf": 18.563112258911133,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7518548215186853,
+  "E_eyebrows": 0.11337842185369706,
+  "E_nose": -1.4594539602390506,
+  "E_mouth": -1.4629536809895693,
+  "E_skin": 0.3572506567549612
+ },
+ {
+  "image": "1_fa_OmniGen2_0061.jpg",
+  "label": 1,
+  "p_fake": 0.0002868540759664029,
+  "landmark_conf": 7.134674072265625,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.5635539521160126,
+  "E_eyebrows": 0.8994819768424873,
+  "E_nose": -0.10536073637839219,
+  "E_mouth": -1.763100122525954,
+  "E_skin": 0.1746490528113395
+ },
+ {
+  "image": "1_fa_OmniGen2_0069.jpg",
+  "label": 1,
+  "p_fake": 0.007011794950813055,
+  "landmark_conf": 4.139872074127197,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5285651389287302,
+  "E_eyebrows": 0.6027604025866276,
+  "E_nose": -0.19223590491166373,
+  "E_mouth": -1.4390306166720888,
+  "E_skin": 0.22115757894229293
+ },
+ {
+  "image": "1_fa_OmniGen2_0070.jpg",
+  "label": 1,
+  "p_fake": 0.0006070755189284682,
+  "landmark_conf": 11.057239532470703,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.48590693005556845,
+  "E_eyebrows": 0.5740613151976872,
+  "E_nose": -1.0204019170270946,
+  "E_mouth": -1.340036678156564,
+  "E_skin": 0.2789921444155208
+ },
+ {
+  "image": "1_fa_OmniGen2_0071.jpg",
+  "label": 1,
+  "p_fake": 0.002714985515922308,
+  "landmark_conf": 12.216169357299805,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.15027145919678508,
+  "E_eyebrows": 0.42312088419214144,
+  "E_nose": -1.0286990429177094,
+  "E_mouth": -1.6395451329141133,
+  "E_skin": 0.34209696568337333
+ },
+ {
+  "image": "1_fa_OmniGen2_0074.jpg",
+  "label": 1,
+  "p_fake": 0.010818448849022388,
+  "landmark_conf": 12.294795989990234,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.18845544030638153,
+  "E_eyebrows": 0.8011881721871527,
+  "E_nose": -0.6594467073085729,
+  "E_mouth": -1.5942749647268566,
+  "E_skin": 0.2663047854304359
+ },
+ {
+  "image": "1_fa_OmniGen2_0080.jpg",
+  "label": 1,
+  "p_fake": 5.829126530443318e-05,
+  "landmark_conf": 18.543554306030273,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.28658725089488674,
+  "E_eyebrows": -0.24623430456015907,
+  "E_nose": -0.1762632014929948,
+  "E_mouth": -1.3541167546883799,
+  "E_skin": 0.30841865019559295
+ },
+ {
+  "image": "1_fa_OmniGen2_0082.jpg",
+  "label": 1,
+  "p_fake": 2.7535690605873242e-05,
+  "landmark_conf": 9.057861328125,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.37855551118305847,
+  "E_eyebrows": -0.046264670043311765,
+  "E_nose": -1.0497763039829087,
+  "E_mouth": -0.8505100015687026,
+  "E_skin": 0.24414026269932812
+ },
+ {
+  "image": "1_fa_OmniGen2_0088.jpg",
+  "label": 1,
+  "p_fake": 0.003376612439751625,
+  "landmark_conf": 9.083642959594727,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.14742129964470857,
+  "E_eyebrows": 0.2936883552829839,
+  "E_nose": -0.9815890929686706,
+  "E_mouth": -1.7059499940387486,
+  "E_skin": 0.3471613999937294
+ },
+ {
+  "image": "1_fa_OmniGen2_0096.jpg",
+  "label": 1,
+  "p_fake": 0.20946967601776123,
+  "landmark_conf": 1.1635236740112305,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.2909140497579331,
+  "E_eyebrows": 0.6697479202125254,
+  "E_nose": -1.1316105521666648,
+  "E_mouth": -0.9254747021687268,
+  "E_skin": 0.17317911376465195
+ },
+ {
+  "image": "1_fa_OmniGen2_0100.jpg",
+  "label": 1,
+  "p_fake": 0.4902355968952179,
+  "landmark_conf": -0.3038252294063568,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7656272276791084,
+  "E_eyebrows": 0.3570032064181169,
+  "E_nose": -0.8496136948411201,
+  "E_mouth": -0.7457633358887465,
+  "E_skin": 0.12403157820884408
+ },
+ {
+  "image": "1_fa_OmniGen2_0106.jpg",
+  "label": 1,
+  "p_fake": 0.07159119844436646,
+  "landmark_conf": -1.7375953197479248,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.3076701705519108,
+  "E_eyebrows": 0.26558117087249133,
+  "E_nose": -0.46520271798719115,
+  "E_mouth": 0.45241666083928705,
+  "E_skin": -0.0009890753109094638
+ },
+ {
+  "image": "1_fa_Preim3D_0001.jpg",
+  "label": 1,
+  "p_fake": 0.016657041385769844,
+  "landmark_conf": 18.61858558654785,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7776297350725287,
+  "E_eyebrows": 0.260976178951945,
+  "E_nose": -0.8603270571001398,
+  "E_mouth": -1.4390781034969735,
+  "E_skin": 0.27240653743796084
+ },
+ {
+  "image": "1_fa_Preim3D_0002.jpg",
+  "label": 1,
+  "p_fake": 0.008315778337419033,
+  "landmark_conf": 14.174972534179688,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.1508569390326833,
+  "E_eyebrows": 0.15324936857335747,
+  "E_nose": -1.1441275936363313,
+  "E_mouth": -1.7690164195601672,
+  "E_skin": 0.2813227212807414
+ },
+ {
+  "image": "1_fa_Preim3D_0003.jpg",
+  "label": 1,
+  "p_fake": 0.029535338282585144,
+  "landmark_conf": 19.209400177001953,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.23852967253018398,
+  "E_eyebrows": 0.5804275120785936,
+  "E_nose": -1.0174239261866336,
+  "E_mouth": -1.4954529785536685,
+  "E_skin": 0.2343943835740111
+ },
+ {
+  "image": "1_fa_Preim3D_0004.jpg",
+  "label": 1,
+  "p_fake": 0.2598256766796112,
+  "landmark_conf": 17.847410202026367,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.015456218462869155,
+  "E_eyebrows": 0.5833046611961114,
+  "E_nose": -1.003773017064885,
+  "E_mouth": -1.5607023619876526,
+  "E_skin": 0.21938701424080811
+ },
+ {
+  "image": "1_fa_Preim3D_0005.jpg",
+  "label": 1,
+  "p_fake": 0.38954654335975647,
+  "landmark_conf": 22.948150634765625,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2324247206502499,
+  "E_eyebrows": 0.22031419190172485,
+  "E_nose": -0.9988154207749137,
+  "E_mouth": -1.272297123619646,
+  "E_skin": 0.19696686934014568
+ },
+ {
+  "image": "1_fa_Preim3D_0006.jpg",
+  "label": 1,
+  "p_fake": 0.6431612372398376,
+  "landmark_conf": 22.46169090270996,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.0718399821532736,
+  "E_eyebrows": 0.5833367637396886,
+  "E_nose": -1.2145493399552105,
+  "E_mouth": -1.2716215629546006,
+  "E_skin": 0.21731585387722097
+ },
+ {
+  "image": "1_fa_Preim3D_0007.jpg",
+  "label": 1,
+  "p_fake": 0.07159119844436646,
+  "landmark_conf": 14.319096565246582,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.12915792481744146,
+  "E_eyebrows": 0.4588945498949393,
+  "E_nose": -1.1704536915082737,
+  "E_mouth": -1.6196569219276946,
+  "E_skin": 0.2888159436107665
+ },
+ {
+  "image": "1_fa_Preim3D_0008.jpg",
+  "label": 1,
+  "p_fake": 0.0333368219435215,
+  "landmark_conf": 11.821224212646484,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2431358169529654,
+  "E_eyebrows": 0.35980787319162344,
+  "E_nose": -1.1601146201787655,
+  "E_mouth": -1.5936658970081186,
+  "E_skin": 0.2887827831246159
+ },
+ {
+  "image": "1_fa_Preim3D_0009.jpg",
+  "label": 1,
+  "p_fake": 0.011508149094879627,
+  "landmark_conf": 15.3031005859375,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6359344698970621,
+  "E_eyebrows": -0.16829080293358034,
+  "E_nose": -0.9439800258937787,
+  "E_mouth": -1.5556404084747089,
+  "E_skin": 0.3111189667949743
+ },
+ {
+  "image": "1_fa_Preim3D_0010.jpg",
+  "label": 1,
+  "p_fake": 0.010328153148293495,
+  "landmark_conf": 14.055754661560059,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7315512349991239,
+  "E_eyebrows": -0.27254849118646063,
+  "E_nose": -0.8830663541696386,
+  "E_mouth": -1.5410524732682775,
+  "E_skin": 0.30181960477029307
+ },
+ {
+  "image": "1_fa_Preim3D_0011.jpg",
+  "label": 1,
+  "p_fake": 0.009268013760447502,
+  "landmark_conf": 13.215961456298828,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7025807775954901,
+  "E_eyebrows": -0.07459584931879013,
+  "E_nose": -0.898182707839803,
+  "E_mouth": -1.4195857230568782,
+  "E_skin": 0.27492537972215736
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0003.jpg",
+  "label": 1,
+  "p_fake": 0.12210385501384735,
+  "landmark_conf": 12.693177223205566,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.08001422438581107,
+  "E_eyebrows": 0.5631705407067886,
+  "E_nose": -1.2052320920077961,
+  "E_mouth": -1.3139281831824774,
+  "E_skin": 0.15478629063684818
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0007.jpg",
+  "label": 1,
+  "p_fake": 0.03760863468050957,
+  "landmark_conf": 9.762803077697754,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5486862967798103,
+  "E_eyebrows": 0.8214291745733591,
+  "E_nose": -1.1733843300791416,
+  "E_mouth": -1.1159224128051075,
+  "E_skin": 0.14888192705234773
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0011.jpg",
+  "label": 1,
+  "p_fake": 0.002082970691844821,
+  "landmark_conf": 8.857972145080566,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.05445276002741557,
+  "E_eyebrows": 0.21554692164603742,
+  "E_nose": -0.4924292191144941,
+  "E_mouth": -1.6024294470990244,
+  "E_skin": 0.2820604251670018
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0020.jpg",
+  "label": 1,
+  "p_fake": 7.722191367065534e-05,
+  "landmark_conf": 8.704400062561035,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.1548477378382988,
+  "E_eyebrows": 0.5437918302585465,
+  "E_nose": -1.294484246472536,
+  "E_mouth": -1.0367505531078804,
+  "E_skin": 0.2050197775638637
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0023.jpg",
+  "label": 1,
+  "p_fake": 1.723157038213685e-05,
+  "landmark_conf": 5.959878921508789,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.055248387745055416,
+  "E_eyebrows": 0.6654720019668744,
+  "E_nose": -1.1348754505666505,
+  "E_mouth": -1.292522906746253,
+  "E_skin": 0.22743669618908557
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0024.jpg",
+  "label": 1,
+  "p_fake": 0.00014425987319555134,
+  "landmark_conf": 15.030506134033203,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8210719315861545,
+  "E_eyebrows": -0.2098215876589383,
+  "E_nose": -0.945046934077176,
+  "E_mouth": -1.2808185177519427,
+  "E_skin": 0.33178736495109995
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0027.jpg",
+  "label": 1,
+  "p_fake": 0.00014425987319555134,
+  "landmark_conf": 3.290867328643799,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6106258761481681,
+  "E_eyebrows": 0.16298286915028992,
+  "E_nose": -0.6569115151896371,
+  "E_mouth": -0.9388586165615033,
+  "E_skin": 0.2787197977200651
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0030.jpg",
+  "label": 1,
+  "p_fake": 0.012431650422513485,
+  "landmark_conf": 10.801167488098145,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5145843617132245,
+  "E_eyebrows": 0.5753907249950045,
+  "E_nose": -0.7981382475589348,
+  "E_mouth": -1.31182622063707,
+  "E_skin": 0.22940649371016592
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0043.jpg",
+  "label": 1,
+  "p_fake": 0.001782196224667132,
+  "landmark_conf": 8.134730339050293,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.016939460288898298,
+  "E_eyebrows": 0.017468693078714397,
+  "E_nose": -0.5706197584959454,
+  "E_mouth": -1.5417872625822762,
+  "E_skin": 0.15623721258787118
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0048.jpg",
+  "label": 1,
+  "p_fake": 0.0004655269149225205,
+  "landmark_conf": 12.946327209472656,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.680706794143206,
+  "E_eyebrows": 0.04533185619563681,
+  "E_nose": -0.9050458625552608,
+  "E_mouth": -1.5841302353267617,
+  "E_skin": 0.27142510992118724
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0049.jpg",
+  "label": 1,
+  "p_fake": 0.06804042309522629,
+  "landmark_conf": 9.34129810333252,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.48175963849776693,
+  "E_eyebrows": -0.21379872355683094,
+  "E_nose": -0.8726852389669895,
+  "E_mouth": -0.17018295495055644,
+  "E_skin": 0.15862664104695065
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0053.jpg",
+  "label": 1,
+  "p_fake": 0.010328153148293495,
+  "landmark_conf": 17.8065128326416,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8598330698683361,
+  "E_eyebrows": 0.33657555908511655,
+  "E_nose": -1.0675036479525317,
+  "E_mouth": -0.6311190399597368,
+  "E_skin": 0.2464557492084783
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0057.jpg",
+  "label": 1,
+  "p_fake": 0.0019267345778644085,
+  "landmark_conf": 9.576059341430664,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.08302652844728153,
+  "E_eyebrows": 0.9074732876786679,
+  "E_nose": -0.6454668364954683,
+  "E_mouth": -1.9649751234393338,
+  "E_skin": 0.17403692444155708
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0058.jpg",
+  "label": 1,
+  "p_fake": 0.0006878511630930007,
+  "landmark_conf": 13.458148002624512,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.32562487834688164,
+  "E_eyebrows": 0.28906122317132193,
+  "E_nose": -0.9487420292293127,
+  "E_mouth": -1.464072475021685,
+  "E_skin": 0.42111182952051024
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0065.jpg",
+  "label": 1,
+  "p_fake": 0.0060975621454417706,
+  "landmark_conf": 8.406428337097168,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.0194546837539389,
+  "E_eyebrows": 0.5021086632630072,
+  "E_nose": -1.5591809144651785,
+  "E_mouth": -0.33416654287042125,
+  "E_skin": 0.18792158443944057
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0068.jpg",
+  "label": 1,
+  "p_fake": 0.0844927504658699,
+  "landmark_conf": 15.107647895812988,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5991051384422024,
+  "E_eyebrows": 0.43345083505319154,
+  "E_nose": -1.569158737844079,
+  "E_mouth": -1.1197744574664144,
+  "E_skin": 0.26407911397546907
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0069.jpg",
+  "label": 1,
+  "p_fake": 0.0029349515680223703,
+  "landmark_conf": 19.63612174987793,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7542107238039886,
+  "E_eyebrows": 0.6846873466969555,
+  "E_nose": -0.6019843871424029,
+  "E_mouth": -1.3708996712115107,
+  "E_skin": 0.209845936074011
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0070.jpg",
+  "label": 1,
+  "p_fake": 0.002287227427586913,
+  "landmark_conf": 10.454856872558594,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.1128650891498708,
+  "E_eyebrows": 0.5859061241355359,
+  "E_nose": -0.7452814762365122,
+  "E_mouth": -1.6290235289972617,
+  "E_skin": 0.19938433583072704
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0073.jpg",
+  "label": 1,
+  "p_fake": 0.0018386653391644359,
+  "landmark_conf": 4.318236827850342,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.08711171559361594,
+  "E_eyebrows": 0.23881294235370107,
+  "E_nose": -0.7059329685457142,
+  "E_mouth": -1.224009412914196,
+  "E_skin": 0.16795039914298757
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0082.jpg",
+  "label": 1,
+  "p_fake": 0.0010322310263291001,
+  "landmark_conf": 11.409770011901855,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.24161784073554435,
+  "E_eyebrows": 0.7048551916263449,
+  "E_nose": -0.8301892061524098,
+  "E_mouth": -1.518244144105608,
+  "E_skin": 0.27040022327179614
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0086.jpg",
+  "label": 1,
+  "p_fake": 0.06465348601341248,
+  "landmark_conf": 8.254729270935059,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.4105285453584705,
+  "E_eyebrows": 0.5662442247373061,
+  "E_nose": -0.9686576483567673,
+  "E_mouth": -1.1548550117583687,
+  "E_skin": 0.16415454749362793
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0089.jpg",
+  "label": 1,
+  "p_fake": 0.8774768114089966,
+  "landmark_conf": 12.255668640136719,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.37811888757686263,
+  "E_eyebrows": 1.0601653729675853,
+  "E_nose": -0.9982095366959408,
+  "E_mouth": -1.8641605014351403,
+  "E_skin": 0.15551338534348563
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0092.jpg",
+  "label": 1,
+  "p_fake": 0.006388320587575436,
+  "landmark_conf": 2.432389497756958,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.10732623304191478,
+  "E_eyebrows": 0.37457874220642884,
+  "E_nose": -0.7920007877737734,
+  "E_mouth": -1.6810580906133075,
+  "E_skin": 0.25345094148012304
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0098.jpg",
+  "label": 1,
+  "p_fake": 0.0006263342220336199,
+  "landmark_conf": 14.450541496276855,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.3918066169406228,
+  "E_eyebrows": 0.15597614740838978,
+  "E_nose": -1.150695032703887,
+  "E_mouth": -0.7835368170314478,
+  "E_skin": 0.24353671970110802
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0116.jpg",
+  "label": 1,
+  "p_fake": 0.000816738058347255,
+  "landmark_conf": -0.38437655568122864,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.1543321837591502,
+  "E_eyebrows": 0.701283507900998,
+  "E_nose": -0.749669166434998,
+  "E_mouth": -1.7860813671261713,
+  "E_skin": 0.2065193174322839
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0118.jpg",
+  "label": 1,
+  "p_fake": 0.0012448432389646769,
+  "landmark_conf": 2.357186794281006,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.62024122699678,
+  "E_eyebrows": 0.10408962817435324,
+  "E_nose": -0.9901182718296292,
+  "E_mouth": -0.8539966956251897,
+  "E_skin": 0.21700396901493116
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0125.jpg",
+  "label": 1,
+  "p_fake": 0.004070138093084097,
+  "landmark_conf": 4.889852046966553,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.3083703709715288,
+  "E_eyebrows": 0.5984697198905264,
+  "E_nose": -1.1777674535317677,
+  "E_mouth": -1.167433217504898,
+  "E_skin": 0.2549395012763426
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0126.jpg",
+  "label": 1,
+  "p_fake": 0.0034834241960197687,
+  "landmark_conf": -3.078723669052124,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7398630495602846,
+  "E_eyebrows": -0.04238595099439164,
+  "E_nose": -1.2922527715771703,
+  "E_mouth": 0.539306015124172,
+  "E_skin": 0.11406994512702687
+ },
+ {
+  "image": "1_fa_Step1X-Edit_0127.jpg",
+  "label": 1,
+  "p_fake": 0.0006361912819556892,
+  "landmark_conf": 3.0283803939819336,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.6383742153415011,
+  "E_eyebrows": 1.240114310094745,
+  "E_nose": -0.795050966898152,
+  "E_mouth": -1.5466164731932097,
+  "E_skin": 0.25380756784675673
+ },
+ {
+  "image": "1_fs_BlendFace_0005.jpg",
+  "label": 1,
+  "p_fake": 0.027169231325387955,
+  "landmark_conf": 12.20620346069336,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8915764259718745,
+  "E_eyebrows": -0.15097701211667483,
+  "E_nose": -1.3304369848803106,
+  "E_mouth": -0.6332837494461605,
+  "E_skin": 0.24450146958035354
+ },
+ {
+  "image": "1_fs_BlendFace_0008.jpg",
+  "label": 1,
+  "p_fake": 0.0035380860790610313,
+  "landmark_conf": 9.535323143005371,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.2861412656977283,
+  "E_eyebrows": 1.1789384586690872,
+  "E_nose": -0.9541031941067216,
+  "E_mouth": -1.6787140449844142,
+  "E_skin": 0.1673784212669589
+ },
+ {
+  "image": "1_fs_BlendFace_0009.jpg",
+  "label": 1,
+  "p_fake": 0.27747300267219543,
+  "landmark_conf": 9.548666954040527,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.8626428829806835,
+  "E_eyebrows": 0.68306625695152,
+  "E_nose": -1.136280962726986,
+  "E_mouth": -1.5806571395416977,
+  "E_skin": 0.09333558836283781
+ },
+ {
+  "image": "1_fs_BlendFace_0010.jpg",
+  "label": 1,
+  "p_fake": 0.9278878569602966,
+  "landmark_conf": 5.615206718444824,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.371948829364694,
+  "E_eyebrows": 0.0776238042572422,
+  "E_nose": -0.8517137827575163,
+  "E_mouth": -1.6362713217404214,
+  "E_skin": 0.18011424651726674
+ },
+ {
+  "image": "1_fs_BlendFace_0011.jpg",
+  "label": 1,
+  "p_fake": 0.021125193685293198,
+  "landmark_conf": 14.472758293151855,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.4625115631886795,
+  "E_eyebrows": 1.0020559875110195,
+  "E_nose": -1.1478143619039038,
+  "E_mouth": -1.1039358725147692,
+  "E_skin": 0.09548573804237034
+ },
+ {
+  "image": "1_fs_BlendFace_0012.jpg",
+  "label": 1,
+  "p_fake": 0.0004512106243055314,
+  "landmark_conf": 15.691814422607422,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.14763308724084048,
+  "E_eyebrows": 0.4515871572232336,
+  "E_nose": -1.49463457528246,
+  "E_mouth": -0.1526536761929579,
+  "E_skin": 0.1199449175064437
+ },
+ {
+  "image": "1_fs_BlendFace_0015.jpg",
+  "label": 1,
+  "p_fake": 0.0008830458391457796,
+  "landmark_conf": 6.735657215118408,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.18693343166416015,
+  "E_eyebrows": 0.5909655019977049,
+  "E_nose": -0.7407863006477897,
+  "E_mouth": -1.6278674390273205,
+  "E_skin": 0.12895075785680474
+ },
+ {
+  "image": "1_fs_BlendFace_0018.jpg",
+  "label": 1,
+  "p_fake": 0.0015011822106316686,
+  "landmark_conf": 12.667947769165039,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.27478916436954964,
+  "E_eyebrows": -0.3986469683158889,
+  "E_nose": -0.5626080789066875,
+  "E_mouth": -1.4634334794435762,
+  "E_skin": 0.2563889539889989
+ },
+ {
+  "image": "1_fs_BlendFace_0020.jpg",
+  "label": 1,
+  "p_fake": 0.09739039838314056,
+  "landmark_conf": 3.332526445388794,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.10531032182292573,
+  "E_eyebrows": 0.7322844389843394,
+  "E_nose": 0.19797262997622972,
+  "E_mouth": -1.8186728790205025,
+  "E_skin": 0.018728236818481493
+ },
+ {
+  "image": "1_fs_BlendFace_0021.jpg",
+  "label": 1,
+  "p_fake": 0.8679338097572327,
+  "landmark_conf": 13.85171127319336,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.236334234607763,
+  "E_eyebrows": 0.5224307013280322,
+  "E_nose": -0.1622379472097933,
+  "E_mouth": -0.8475238171983066,
+  "E_skin": 0.10540398408433188
+ },
+ {
+  "image": "1_fs_BlendFace_0025.jpg",
+  "label": 1,
+  "p_fake": 0.8198933005332947,
+  "landmark_conf": 14.231322288513184,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.4380544208701962,
+  "E_eyebrows": 1.5615205732029593,
+  "E_nose": -1.1845326338632725,
+  "E_mouth": -0.9744139196944569,
+  "E_skin": 0.048013251252147504
+ },
+ {
+  "image": "1_fs_BlendFace_0028.jpg",
+  "label": 1,
+  "p_fake": 0.0029810331761837006,
+  "landmark_conf": 10.215899467468262,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 1.5028857571556844,
+  "E_eyebrows": -0.23080826154787865,
+  "E_nose": 0.7140859625003235,
+  "E_mouth": -1.507623230581535,
+  "E_skin": 0.0072372335464862565
+ },
+ {
+  "image": "1_fs_BlendFace_0029.jpg",
+  "label": 1,
+  "p_fake": 0.07807816565036774,
+  "landmark_conf": 12.35592269897461,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.0144242669254244,
+  "E_eyebrows": 0.22559214950027293,
+  "E_nose": -0.8835292252121727,
+  "E_mouth": -0.9853340060544303,
+  "E_skin": 0.18443421312747815
+ },
+ {
+  "image": "1_fs_BlendFace_0030.jpg",
+  "label": 1,
+  "p_fake": 0.003027835162356496,
+  "landmark_conf": 18.338932037353516,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.2924314240353196,
+  "E_eyebrows": 1.0774896470694255,
+  "E_nose": -0.3985436022509099,
+  "E_mouth": -2.0663533298665433,
+  "E_skin": 0.12708134543339764
+ },
+ {
+  "image": "1_fs_BlendFace_0031.jpg",
+  "label": 1,
+  "p_fake": 0.0991208553314209,
+  "landmark_conf": 18.029382705688477,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.1656646360346812,
+  "E_eyebrows": 0.8542488538827907,
+  "E_nose": -0.7156716976279025,
+  "E_mouth": -1.978020052107249,
+  "E_skin": 0.19142037968667044
+ },
+ {
+  "image": "1_fs_BlendFace_0033.jpg",
+  "label": 1,
+  "p_fake": 0.5052488446235657,
+  "landmark_conf": 13.089062690734863,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.3204035882583989,
+  "E_eyebrows": 0.6806748336937102,
+  "E_nose": 0.30919884516821156,
+  "E_mouth": -1.1700316289890025,
+  "E_skin": -0.024670154631135022
+ },
+ {
+  "image": "1_fs_BlendFace_0035.jpg",
+  "label": 1,
+  "p_fake": 0.957277774810791,
+  "landmark_conf": 9.359091758728027,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 1.0852061954285745,
+  "E_eyebrows": 1.288647514695592,
+  "E_nose": -0.3432675874574168,
+  "E_mouth": -1.383231714630298,
+  "E_skin": -0.015928387424079423
+ },
+ {
+  "image": "1_fs_BlendFace_0036.jpg",
+  "label": 1,
+  "p_fake": 0.04885777831077576,
+  "landmark_conf": 8.058150291442871,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.534449284866944,
+  "E_eyebrows": 0.08894219962134216,
+  "E_nose": -1.2315253951072638,
+  "E_mouth": 0.08652993937171244,
+  "E_skin": 0.1743729970257362
+ },
+ {
+  "image": "1_fs_BlendFace_0037.jpg",
+  "label": 1,
+  "p_fake": 0.5050657391548157,
+  "landmark_conf": 14.964622497558594,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.7748151485868285,
+  "E_eyebrows": 0.5007233003636724,
+  "E_nose": -1.2359571521200319,
+  "E_mouth": -1.3971768004866785,
+  "E_skin": 0.16040272166897102
+ },
+ {
+  "image": "1_fs_BlendFace_0038.jpg",
+  "label": 1,
+  "p_fake": 0.01590639166533947,
+  "landmark_conf": 12.824882507324219,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.11379607039843766,
+  "E_eyebrows": 1.0379271616205035,
+  "E_nose": -0.9937728713648236,
+  "E_mouth": -1.7877387002367515,
+  "E_skin": 0.12919832431197475
+ },
+ {
+  "image": "1_fs_BlendFace_0040.jpg",
+  "label": 1,
+  "p_fake": 0.28239405155181885,
+  "landmark_conf": 8.865201950073242,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.0985079295117224,
+  "E_eyebrows": 0.12387942380931327,
+  "E_nose": -0.048823801510289,
+  "E_mouth": -0.8773736298920334,
+  "E_skin": 0.09760030013814816
+ },
+ {
+  "image": "1_fs_BlendFace_0041.jpg",
+  "label": 1,
+  "p_fake": 0.012431650422513485,
+  "landmark_conf": 9.690844535827637,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.99436559448102,
+  "E_eyebrows": 0.32025797896685393,
+  "E_nose": -1.4053144858252176,
+  "E_mouth": -1.0134237184527284,
+  "E_skin": 0.2026833865719356
+ },
+ {
+  "image": "1_fs_BlendFace_0042.jpg",
+  "label": 1,
+  "p_fake": 0.9858275651931763,
+  "landmark_conf": 2.40822434425354,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2723872259028874,
+  "E_eyebrows": 0.6357474093974255,
+  "E_nose": 0.16101731662436305,
+  "E_mouth": -0.9026042430728944,
+  "E_skin": 0.002002284304007266
+ },
+ {
+  "image": "1_fs_BlendFace_0043.jpg",
+  "label": 1,
+  "p_fake": 0.04208773002028465,
+  "landmark_conf": 9.66942024230957,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.5258784460407151,
+  "E_eyebrows": 0.34036651484050656,
+  "E_nose": -0.3279064097757738,
+  "E_mouth": -1.8332691106321022,
+  "E_skin": 0.215616147437238
+ },
+ {
+  "image": "1_fs_BlendFace_0044.jpg",
+  "label": 1,
+  "p_fake": 0.031618766486644745,
+  "landmark_conf": 7.348254680633545,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.7496284604815283,
+  "E_eyebrows": 1.034512281407845,
+  "E_nose": -0.2144527487752782,
+  "E_mouth": -1.7724419566824654,
+  "E_skin": 0.10439524445585287
+ },
+ {
+  "image": "1_fs_BlendFace_0047.jpg",
+  "label": 1,
+  "p_fake": 0.6884684562683105,
+  "landmark_conf": 16.781206130981445,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.22401952297961894,
+  "E_eyebrows": 0.8503637187613516,
+  "E_nose": -1.0117667942160924,
+  "E_mouth": -2.0623797886867052,
+  "E_skin": 0.26109164908676336
+ },
+ {
+  "image": "1_fs_BlendFace_0048.jpg",
+  "label": 1,
+  "p_fake": 0.00014883847325108945,
+  "landmark_conf": 6.277642250061035,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2583641184112815,
+  "E_eyebrows": 0.28065291986817975,
+  "E_nose": -0.9734103384969668,
+  "E_mouth": -1.5740007322895955,
+  "E_skin": 0.3119257597972226
+ },
+ {
+  "image": "1_fs_BlendFace_0049.jpg",
+  "label": 1,
+  "p_fake": 0.0005614787223748863,
+  "landmark_conf": 9.784456253051758,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5107059274618269,
+  "E_eyebrows": 0.3118509836654599,
+  "E_nose": -0.9801981693947931,
+  "E_mouth": -1.3697752804181318,
+  "E_skin": 0.25737879731262087
+ },
+ {
+  "image": "1_fs_BlendFace_0051.jpg",
+  "label": 1,
+  "p_fake": 0.05108273774385452,
+  "landmark_conf": 16.596593856811523,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.10929234819395969,
+  "E_eyebrows": 0.29124705130512724,
+  "E_nose": -1.1396728781387337,
+  "E_mouth": -1.6697224833428201,
+  "E_skin": 0.29911358033643115
+ },
+ {
+  "image": "1_fs_BlendFace_0054.jpg",
+  "label": 1,
+  "p_fake": 0.06325052678585052,
+  "landmark_conf": 16.65412139892578,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8364110112595033,
+  "E_eyebrows": 0.3005998859632401,
+  "E_nose": -0.7090925888897922,
+  "E_mouth": -0.7969257619765717,
+  "E_skin": 0.17429044336882324
+ },
+ {
+  "image": "1_fs_BlendFace_0055.jpg",
+  "label": 1,
+  "p_fake": 0.4834045171737671,
+  "landmark_conf": 11.73442268371582,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5018968814255682,
+  "E_eyebrows": 0.8553703953849844,
+  "E_nose": -0.5322430647121565,
+  "E_mouth": -1.9771815390478018,
+  "E_skin": 0.16841399667196882
+ },
+ {
+  "image": "1_fs_BlendFace_0056.jpg",
+  "label": 1,
+  "p_fake": 0.0060035958886146545,
+  "landmark_conf": 15.759824752807617,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6930858276228534,
+  "E_eyebrows": 0.5579443780079797,
+  "E_nose": -1.0828367643336925,
+  "E_mouth": -1.358748664904759,
+  "E_skin": 0.26001984983534865
+ },
+ {
+  "image": "1_fs_BlendFace_0058.jpg",
+  "label": 1,
+  "p_fake": 0.46101677417755127,
+  "landmark_conf": 13.190763473510742,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.21187281233483868,
+  "E_eyebrows": 0.9801478117972396,
+  "E_nose": -0.9845751165161594,
+  "E_mouth": -1.5639428097018042,
+  "E_skin": 0.19007470397230988
+ },
+ {
+  "image": "1_fs_BlendFace_0059.jpg",
+  "label": 1,
+  "p_fake": 0.017309093847870827,
+  "landmark_conf": 17.075593948364258,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.39965620256319545,
+  "E_eyebrows": -0.0015286329868203139,
+  "E_nose": -0.9259690605147746,
+  "E_mouth": -1.5720144263073286,
+  "E_skin": 0.3380372702417057
+ },
+ {
+  "image": "1_fs_BlendFace_0061.jpg",
+  "label": 1,
+  "p_fake": 0.023870835080742836,
+  "landmark_conf": 5.024429798126221,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 1.1036759925735558,
+  "E_eyebrows": 0.33731897786838644,
+  "E_nose": -0.5623112570052375,
+  "E_mouth": -1.6042220960492446,
+  "E_skin": 0.1404582111902716
+ },
+ {
+  "image": "1_fs_BlendFace_0062.jpg",
+  "label": 1,
+  "p_fake": 0.8474634885787964,
+  "landmark_conf": 12.169628143310547,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.2910562491866403,
+  "E_eyebrows": 1.0878898383130369,
+  "E_nose": -0.5425365941596209,
+  "E_mouth": -1.8259301040110212,
+  "E_skin": 0.1526187616578743
+ },
+ {
+  "image": "1_fs_BlendFace_0064.jpg",
+  "label": 1,
+  "p_fake": 0.7300974726676941,
+  "landmark_conf": 7.29090690612793,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.39691637815269665,
+  "E_eyebrows": 0.5236212618859426,
+  "E_nose": -1.10505195682629,
+  "E_mouth": -1.002048515013429,
+  "E_skin": 0.133309844723547
+ },
+ {
+  "image": "1_fs_BlendFace_0065.jpg",
+  "label": 1,
+  "p_fake": 0.21766994893550873,
+  "landmark_conf": 15.71922492980957,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.1816140384610339,
+  "E_eyebrows": -1.4625137187290678,
+  "E_nose": -0.44602317547060405,
+  "E_mouth": 0.09123866408821563,
+  "E_skin": 0.1754563282716456
+ },
+ {
+  "image": "1_fs_BlendFace_0066.jpg",
+  "label": 1,
+  "p_fake": 0.07585818320512772,
+  "landmark_conf": 15.758200645446777,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7213522999463736,
+  "E_eyebrows": 0.2704377967429415,
+  "E_nose": -1.1293647505920232,
+  "E_mouth": -0.6984347793844004,
+  "E_skin": 0.20060762516855646
+ },
+ {
+  "image": "1_fs_BlendFace_0067.jpg",
+  "label": 1,
+  "p_fake": 0.4668456017971039,
+  "landmark_conf": 3.8099863529205322,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.3014976665205512,
+  "E_eyebrows": 0.8090881912541791,
+  "E_nose": -1.4074521370386615,
+  "E_mouth": -0.9331639966871085,
+  "E_skin": 0.14054328237859356
+ },
+ {
+  "image": "1_fs_BlendFace_0068.jpg",
+  "label": 1,
+  "p_fake": 0.7478001117706299,
+  "landmark_conf": 5.1802191734313965,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.36818124762891846,
+  "E_eyebrows": -0.8974920309292407,
+  "E_nose": -0.15171750636365405,
+  "E_mouth": -0.41066148517213746,
+  "E_skin": 0.1310170326063569
+ },
+ {
+  "image": "1_fs_BlendFace_0070.jpg",
+  "label": 1,
+  "p_fake": 0.14366760849952698,
+  "landmark_conf": 11.555168151855469,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.0772749734023629,
+  "E_eyebrows": 0.25408255801065804,
+  "E_nose": -0.8418690118385657,
+  "E_mouth": -1.4773890483045546,
+  "E_skin": 0.24134629892199724
+ },
+ {
+  "image": "1_fs_BlendFace_0072.jpg",
+  "label": 1,
+  "p_fake": 0.4946291148662567,
+  "landmark_conf": 3.1561338901519775,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.10919089065595497,
+  "E_eyebrows": -0.26529330411962476,
+  "E_nose": -0.7064704129617575,
+  "E_mouth": -0.013899626512333844,
+  "E_skin": 0.0949896490627616
+ },
+ {
+  "image": "1_fs_BlendFace_0073.jpg",
+  "label": 1,
+  "p_fake": 0.010818448849022388,
+  "landmark_conf": 14.113304138183594,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.4332173208653525,
+  "E_eyebrows": -0.7476219559873871,
+  "E_nose": -1.0304791705181837,
+  "E_mouth": -0.0789120464771688,
+  "E_skin": 0.2233056655415799
+ },
+ {
+  "image": "1_fs_BlendFace_0076.jpg",
+  "label": 1,
+  "p_fake": 0.30115649104118347,
+  "landmark_conf": 4.33506441116333,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.466316548292833,
+  "E_eyebrows": 0.309816066183086,
+  "E_nose": -0.9414176654418617,
+  "E_mouth": -0.2567640506089939,
+  "E_skin": 0.14854604987609954
+ },
+ {
+  "image": "1_fs_BlendFace_0084.jpg",
+  "label": 1,
+  "p_fake": 0.004133968148380518,
+  "landmark_conf": 10.61189079284668,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.13168883732631453,
+  "E_eyebrows": 0.18107226243279437,
+  "E_nose": -0.7106790270408472,
+  "E_mouth": -1.2662258682823175,
+  "E_skin": 0.2501087739879104
+ },
+ {
+  "image": "1_fs_BlendFace_0087.jpg",
+  "label": 1,
+  "p_fake": 0.46019792556762695,
+  "landmark_conf": 18.37313461303711,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.1392095861203457,
+  "E_eyebrows": -0.2124170693918534,
+  "E_nose": -1.0298606366199186,
+  "E_mouth": -0.1250041858365218,
+  "E_skin": 0.15375941631548382
+ },
+ {
+  "image": "1_fs_CSCS_0004.jpg",
+  "label": 1,
+  "p_fake": 0.057918086647987366,
+  "landmark_conf": 9.4164457321167,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.5740787053609366,
+  "E_eyebrows": -1.2048412314157078,
+  "E_nose": -0.25742872057296373,
+  "E_mouth": 0.2848507422392781,
+  "E_skin": 0.15139916012119575
+ },
+ {
+  "image": "1_fs_CSCS_0006.jpg",
+  "label": 1,
+  "p_fake": 0.06187598779797554,
+  "landmark_conf": 9.80299186706543,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8063322902409136,
+  "E_eyebrows": -0.33732173616096717,
+  "E_nose": -0.45774224829178056,
+  "E_mouth": -1.0650854939512042,
+  "E_skin": 0.2039448606694135
+ },
+ {
+  "image": "1_fs_CSCS_0011.jpg",
+  "label": 1,
+  "p_fake": 0.029760094359517097,
+  "landmark_conf": 14.416851043701172,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5533247441951209,
+  "E_eyebrows": -0.3684622729748574,
+  "E_nose": 0.267131169471607,
+  "E_mouth": -1.2143013055671834,
+  "E_skin": 0.12614717716613563
+ },
+ {
+  "image": "1_fs_CSCS_0015.jpg",
+  "label": 1,
+  "p_fake": 0.2349328100681305,
+  "landmark_conf": 13.466508865356445,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.019403470424710446,
+  "E_eyebrows": 1.1769019944252372,
+  "E_nose": -0.6841837459911393,
+  "E_mouth": -1.8650158976710773,
+  "E_skin": 0.1660491406726013
+ },
+ {
+  "image": "1_fs_CSCS_0021.jpg",
+  "label": 1,
+  "p_fake": 0.2716379463672638,
+  "landmark_conf": 17.16278076171875,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7633955246327455,
+  "E_eyebrows": -0.26896059673701267,
+  "E_nose": -0.44078313212931297,
+  "E_mouth": -1.022504594474182,
+  "E_skin": 0.1764191219553938
+ },
+ {
+  "image": "1_fs_CSCS_0033.jpg",
+  "label": 1,
+  "p_fake": 0.0427221953868866,
+  "landmark_conf": 15.90623950958252,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.041313365707417816,
+  "E_eyebrows": 0.9148957609060712,
+  "E_nose": -0.7024804887617261,
+  "E_mouth": -2.028390766939683,
+  "E_skin": 0.14989938749659715
+ },
+ {
+  "image": "1_fs_CSCS_0034.jpg",
+  "label": 1,
+  "p_fake": 0.5754687786102295,
+  "landmark_conf": 15.488031387329102,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.9006496065719822,
+  "E_eyebrows": -0.07739454939712834,
+  "E_nose": -0.8061624316034118,
+  "E_mouth": -1.6426455311536,
+  "E_skin": 0.3226150437603631
+ },
+ {
+  "image": "1_fs_CSCS_0039.jpg",
+  "label": 1,
+  "p_fake": 0.04689926281571388,
+  "landmark_conf": 11.555408477783203,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.6841263577860537,
+  "E_eyebrows": 0.3387633045057642,
+  "E_nose": -0.8073250175276371,
+  "E_mouth": -1.6555037979109757,
+  "E_skin": 0.22630702634087627
+ },
+ {
+  "image": "1_fs_CSCS_0042.jpg",
+  "label": 1,
+  "p_fake": 0.0004442183708306402,
+  "landmark_conf": 12.013020515441895,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.5772921498244032,
+  "E_eyebrows": 0.4840170206993281,
+  "E_nose": -1.0824173321134354,
+  "E_mouth": -0.3533782056028785,
+  "E_skin": 0.08641588142108127
+ },
+ {
+  "image": "1_fs_CSCS_0044.jpg",
+  "label": 1,
+  "p_fake": 0.018264278769493103,
+  "landmark_conf": 15.593146324157715,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.12059377183422164,
+  "E_eyebrows": 0.7729811591006848,
+  "E_nose": -0.8047668037431954,
+  "E_mouth": -1.6051748384190458,
+  "E_skin": 0.21041485086773126
+ },
+ {
+  "image": "1_fs_CSCS_0045.jpg",
+  "label": 1,
+  "p_fake": 0.0541987270116806,
+  "landmark_conf": 14.823010444641113,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -1.0176580951606287,
+  "E_eyebrows": -0.46693641675129255,
+  "E_nose": -0.3046307106223932,
+  "E_mouth": -1.1231364897701779,
+  "E_skin": 0.2165667508652562
+ },
+ {
+  "image": "1_fs_CSCS_0049.jpg",
+  "label": 1,
+  "p_fake": 0.25091278553009033,
+  "landmark_conf": 8.017838478088379,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5756941333469582,
+  "E_eyebrows": 0.9584382570461601,
+  "E_nose": -1.17458763753192,
+  "E_mouth": -1.227811859794255,
+  "E_skin": 0.18898628166603976
+ },
+ {
+  "image": "1_fs_CSCS_0051.jpg",
+  "label": 1,
+  "p_fake": 0.008315778337419033,
+  "landmark_conf": 10.93152904510498,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.02714493134203253,
+  "E_eyebrows": 0.9399828625463378,
+  "E_nose": -0.3725944884621839,
+  "E_mouth": -2.1644391072841125,
+  "E_skin": 0.16789293063100794
+ },
+ {
+  "image": "1_fs_CSCS_0052.jpg",
+  "label": 1,
+  "p_fake": 0.0064882696606218815,
+  "landmark_conf": 16.904644012451172,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.6413963611323864,
+  "E_eyebrows": 0.7957755349794484,
+  "E_nose": -0.8787826967715513,
+  "E_mouth": -2.0516442226910168,
+  "E_skin": 0.20541071152648535
+ },
+ {
+  "image": "1_fs_CSCS_0053.jpg",
+  "label": 1,
+  "p_fake": 0.014957086183130741,
+  "landmark_conf": 15.451093673706055,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.5058665356618993,
+  "E_eyebrows": 0.42029300388044255,
+  "E_nose": -0.9846675456110142,
+  "E_mouth": -1.005201558301643,
+  "E_skin": 0.14525751696816877
+ },
+ {
+  "image": "1_fs_CSCS_0056.jpg",
+  "label": 1,
+  "p_fake": 0.1155608743429184,
+  "landmark_conf": 14.016997337341309,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.2203806650168794,
+  "E_eyebrows": 0.5436051272643796,
+  "E_nose": -0.9095555221293793,
+  "E_mouth": -1.8127096322064793,
+  "E_skin": 0.2848378708978015
+ },
+ {
+  "image": "1_fs_CSCS_0058.jpg",
+  "label": 1,
+  "p_fake": 0.19436781108379364,
+  "landmark_conf": 10.245966911315918,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.020546410164253615,
+  "E_eyebrows": 0.5818458272910978,
+  "E_nose": 0.3050883732837778,
+  "E_mouth": -1.6033114279222918,
+  "E_skin": 0.02575953213268493
+ },
+ {
+  "image": "1_fs_CSCS_0060.jpg",
+  "label": 1,
+  "p_fake": 0.9842154383659363,
+  "landmark_conf": 13.41037368774414,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.20937289848781812,
+  "E_eyebrows": 0.4291977655518275,
+  "E_nose": -0.008238140254016361,
+  "E_mouth": -0.9048946504576538,
+  "E_skin": 0.021777621953614365
+ },
+ {
+  "image": "1_fs_CSCS_0061.jpg",
+  "label": 1,
+  "p_fake": 0.09807932376861572,
+  "landmark_conf": 13.82901382446289,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.7599072624162859,
+  "E_eyebrows": -0.3716036394027686,
+  "E_nose": 0.18044362884307863,
+  "E_mouth": 0.1632395321269673,
+  "E_skin": 0.04455238377040229
+ },
+ {
+  "image": "1_fs_CSCS_0062.jpg",
+  "label": 1,
+  "p_fake": 0.9246877431869507,
+  "landmark_conf": 9.32543659210205,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.23057637138480952,
+  "E_eyebrows": 0.507563390800455,
+  "E_nose": -0.8822309795733702,
+  "E_mouth": -1.421793873310383,
+  "E_skin": 0.16293428918790315
+ },
+ {
+  "image": "1_fs_CSCS_0065.jpg",
+  "label": 1,
+  "p_fake": 0.0016484829830005765,
+  "landmark_conf": 6.025794506072998,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6500107630015927,
+  "E_eyebrows": 0.2576931486134923,
+  "E_nose": -0.6651333704053534,
+  "E_mouth": -1.0290202630432392,
+  "E_skin": 0.18367659207100778
+ },
+ {
+  "image": "1_fs_CSCS_0067.jpg",
+  "label": 1,
+  "p_fake": 0.17272929847240448,
+  "landmark_conf": 17.921096801757812,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.33217888410185287,
+  "E_eyebrows": -0.28206591183042523,
+  "E_nose": -0.7319629099522238,
+  "E_mouth": -1.0924123986834868,
+  "E_skin": 0.20757926822088904
+ },
+ {
+  "image": "1_fs_CSCS_0071.jpg",
+  "label": 1,
+  "p_fake": 0.00031503866193816066,
+  "landmark_conf": 17.32437515258789,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.32378863301515004,
+  "E_eyebrows": -0.2626703650488786,
+  "E_nose": -0.5642951978724318,
+  "E_mouth": -1.6084728891932907,
+  "E_skin": 0.3665558290758951
+ },
+ {
+  "image": "1_fs_CSCS_0074.jpg",
+  "label": 1,
+  "p_fake": 0.006289901677519083,
+  "landmark_conf": 9.810033798217773,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8220851850790832,
+  "E_eyebrows": -0.8456458758900219,
+  "E_nose": -0.13307250167166576,
+  "E_mouth": 0.36817603112503133,
+  "E_skin": 0.1060776430571186
+ },
+ {
+  "image": "1_fs_CSCS_0075.jpg",
+  "label": 1,
+  "p_fake": 0.8987665772438049,
+  "landmark_conf": 1.963312029838562,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5776656941156071,
+  "E_eyebrows": 0.45845089299031666,
+  "E_nose": -0.41317111782207844,
+  "E_mouth": -1.0902801251387826,
+  "E_skin": 0.10617775110427281
+ },
+ {
+  "image": "1_fs_CSCS_0077.jpg",
+  "label": 1,
+  "p_fake": 0.0010005044750869274,
+  "landmark_conf": 11.553862571716309,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2334892320444104,
+  "E_eyebrows": 0.13159171319455187,
+  "E_nose": -0.592232075900492,
+  "E_mouth": -1.2807578614401205,
+  "E_skin": 0.2979285571701776
+ },
+ {
+  "image": "1_fs_CSCS_0081.jpg",
+  "label": 1,
+  "p_fake": 0.0006771942134946585,
+  "landmark_conf": 11.364694595336914,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.6952722769869651,
+  "E_eyebrows": 0.23703987124933779,
+  "E_nose": -1.0548707715613397,
+  "E_mouth": -1.2219140738144214,
+  "E_skin": 0.2815786346041748
+ },
+ {
+  "image": "1_fs_CSCS_0085.jpg",
+  "label": 1,
+  "p_fake": 0.00019716944370884448,
+  "landmark_conf": 12.713395118713379,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.29752125065821705,
+  "E_eyebrows": 0.6607182611365905,
+  "E_nose": -0.6691916639058193,
+  "E_mouth": -1.4501995838327768,
+  "E_skin": 0.2499169472109627
+ },
+ {
+  "image": "1_fs_CSCS_0090.jpg",
+  "label": 1,
+  "p_fake": 0.004007288720458746,
+  "landmark_conf": 17.689817428588867,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5911753393082676,
+  "E_eyebrows": 0.050278989944961223,
+  "E_nose": -0.7711946101659367,
+  "E_mouth": -1.8099478504512152,
+  "E_skin": 0.28092371488307244
+ },
+ {
+  "image": "1_fs_CSCS_0099.jpg",
+  "label": 1,
+  "p_fake": 0.25091278553009033,
+  "landmark_conf": 14.536036491394043,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.11430595845077943,
+  "E_eyebrows": 0.6316886777834744,
+  "E_nose": -1.1034660323247736,
+  "E_mouth": -1.183216644556828,
+  "E_skin": 0.17866793965431543
+ },
+ {
+  "image": "1_fs_CSCS_0106.jpg",
+  "label": 1,
+  "p_fake": 0.4909678101539612,
+  "landmark_conf": 8.774819374084473,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.26559297912277363,
+  "E_eyebrows": -0.4092129618797036,
+  "E_nose": -0.13007381683700864,
+  "E_mouth": -1.019728309773652,
+  "E_skin": 0.15116278749587084
+ },
+ {
+  "image": "1_fs_CSCS_0107.jpg",
+  "label": 1,
+  "p_fake": 0.017442483454942703,
+  "landmark_conf": 14.723668098449707,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.33376582334519656,
+  "E_eyebrows": 0.7591411133737944,
+  "E_nose": -0.7013206905347796,
+  "E_mouth": -1.9744134504505264,
+  "E_skin": 0.23050878396891986
+ },
+ {
+  "image": "1_fs_CSCS_0108.jpg",
+  "label": 1,
+  "p_fake": 0.003649987280368805,
+  "landmark_conf": 6.850908279418945,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.22491602849924738,
+  "E_eyebrows": 0.5217729082772102,
+  "E_nose": -0.9719865769341454,
+  "E_mouth": -1.5119429611607347,
+  "E_skin": 0.286679308516703
+ },
+ {
+  "image": "1_fs_CSCS_0109.jpg",
+  "label": 1,
+  "p_fake": 0.09704755246639252,
+  "landmark_conf": 12.590323448181152,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.3074549266122566,
+  "E_eyebrows": 0.7595964687563729,
+  "E_nose": -0.812632172962373,
+  "E_mouth": -2.0095636479282075,
+  "E_skin": 0.2581866289281449
+ },
+ {
+  "image": "1_fs_CSCS_0111.jpg",
+  "label": 1,
+  "p_fake": 0.08240149915218353,
+  "landmark_conf": 17.001476287841797,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.5735613636984686,
+  "E_eyebrows": 0.6099651312492261,
+  "E_nose": -1.037628084895699,
+  "E_mouth": -0.2186341849793777,
+  "E_skin": 0.10082266868111353
+ },
+ {
+  "image": "1_fs_CSCS_0114.jpg",
+  "label": 1,
+  "p_fake": 0.00172745855525136,
+  "landmark_conf": 2.890709161758423,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.36205140611229764,
+  "E_eyebrows": 0.8124793363208012,
+  "E_nose": -0.7299371218210285,
+  "E_mouth": -1.322854182507997,
+  "E_skin": 0.19957883767241924
+ },
+ {
+  "image": "1_fs_CSCS_0117.jpg",
+  "label": 1,
+  "p_fake": 0.07369626313447952,
+  "landmark_conf": 12.340977668762207,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.005520350978948983,
+  "E_eyebrows": 0.5219894554980303,
+  "E_nose": -1.0234137746200236,
+  "E_mouth": -1.832976254688577,
+  "E_skin": 0.19413800130638595
+ },
+ {
+  "image": "1_fs_CSCS_0118.jpg",
+  "label": 1,
+  "p_fake": 0.42679932713508606,
+  "landmark_conf": 14.419323921203613,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.2746074791945873,
+  "E_eyebrows": 0.5436653117658423,
+  "E_nose": -0.7972064139334294,
+  "E_mouth": -1.4061878881771281,
+  "E_skin": 0.22701816665569796
+ },
+ {
+  "image": "1_fs_CSCS_0123.jpg",
+  "label": 1,
+  "p_fake": 0.929951012134552,
+  "landmark_conf": 9.916540145874023,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.3691424603057536,
+  "E_eyebrows": 0.9748524632354096,
+  "E_nose": -0.9096048161472211,
+  "E_mouth": -1.4310736452393138,
+  "E_skin": 0.20752101564264877
+ },
+ {
+  "image": "1_fs_CSCS_0125.jpg",
+  "label": 1,
+  "p_fake": 0.020177319645881653,
+  "landmark_conf": 13.310136795043945,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.3313032929360106,
+  "E_eyebrows": -0.829896386580954,
+  "E_nose": -0.6613245036742312,
+  "E_mouth": -1.3038806636447189,
+  "E_skin": 0.28701092274556006
+ },
+ {
+  "image": "1_fs_CSCS_0126.jpg",
+  "label": 1,
+  "p_fake": 0.7872777581214905,
+  "landmark_conf": 10.626209259033203,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.012296301757586905,
+  "E_eyebrows": 0.1180788700259046,
+  "E_nose": -0.8610224870045684,
+  "E_mouth": -0.8123980726507065,
+  "E_skin": 0.17163402856924445
+ },
+ {
+  "image": "1_fs_CSCS_0127.jpg",
+  "label": 1,
+  "p_fake": 0.8474634885787964,
+  "landmark_conf": 17.187849044799805,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.312810815972812,
+  "E_eyebrows": 0.5422123308113357,
+  "E_nose": -0.5572705776621785,
+  "E_mouth": -0.8998493572640666,
+  "E_skin": 0.1537490647500474
+ },
+ {
+  "image": "1_fs_CSCS_0132.jpg",
+  "label": 1,
+  "p_fake": 0.971563994884491,
+  "landmark_conf": 4.5738396644592285,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.4026762547172427,
+  "E_eyebrows": 0.14816168672605975,
+  "E_nose": -0.955524336969268,
+  "E_mouth": -1.4727139682586732,
+  "E_skin": 0.20441372307149813
+ },
+ {
+  "image": "1_fs_CSCS_0142.jpg",
+  "label": 1,
+  "p_fake": 0.8244618773460388,
+  "landmark_conf": 12.933696746826172,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.8770386784393172,
+  "E_eyebrows": -0.7321455560218377,
+  "E_nose": -0.9114054065338906,
+  "E_mouth": 0.17705520412880052,
+  "E_skin": 0.1623034262112601
+ },
+ {
+  "image": "1_fs_CSCS_0146.jpg",
+  "label": 1,
+  "p_fake": 0.6045740246772766,
+  "landmark_conf": 8.196577072143555,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.19435224485521604,
+  "E_eyebrows": -0.19614169061874043,
+  "E_nose": -0.9850605715866625,
+  "E_mouth": -0.3676145927894622,
+  "E_skin": 0.17841237044047525
+ },
+ {
+  "image": "1_fs_CSCS_0147.jpg",
+  "label": 1,
+  "p_fake": 0.4717099070549011,
+  "landmark_conf": 14.961835861206055,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.5394173681042188,
+  "E_eyebrows": 0.7169267641152065,
+  "E_nose": -1.5182989147912411,
+  "E_mouth": -0.22525239560974014,
+  "E_skin": 0.09224751810747418
+ },
+ {
+  "image": "1_fs_CSCS_0155.jpg",
+  "label": 1,
+  "p_fake": 0.9170058369636536,
+  "landmark_conf": 16.16871452331543,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.4838345741326319,
+  "E_eyebrows": 0.8745945627715981,
+  "E_nose": -1.6702301223914595,
+  "E_mouth": -1.1375792695474216,
+  "E_skin": 0.18883305682621787
+ },
+ {
+  "image": "1_fs_DiffSwap_0001.jpg",
+  "label": 1,
+  "p_fake": 0.9235922694206238,
+  "landmark_conf": 10.945100784301758,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.18568566748729898,
+  "E_eyebrows": -0.3384186843010126,
+  "E_nose": 0.6665519551042731,
+  "E_mouth": -1.0460608002139749,
+  "E_skin": 0.024637333167570757
+ },
+ {
+  "image": "1_fs_DiffSwap_0002.jpg",
+  "label": 1,
+  "p_fake": 0.9376689791679382,
+  "landmark_conf": 9.389191627502441,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 1.2013269990549644,
+  "E_eyebrows": 0.4552454803975354,
+  "E_nose": -1.454912998330321,
+  "E_mouth": -0.9410983010202948,
+  "E_skin": 0.08213801427132687
+ },
+ {
+  "image": "1_fs_DiffSwap_0003.jpg",
+  "label": 1,
+  "p_fake": 0.2351083904504776,
+  "landmark_conf": 14.362367630004883,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.26802339030365036,
+  "E_eyebrows": -0.3090790222938113,
+  "E_nose": -0.06916661185031191,
+  "E_mouth": -0.5591012969426689,
+  "E_skin": 0.06052140912174033
+ },
+ {
+  "image": "1_fs_DiffSwap_0004.jpg",
+  "label": 1,
+  "p_fake": 0.9990149736404419,
+  "landmark_conf": 15.001816749572754,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.040522470280038726,
+  "E_eyebrows": -0.1786823570984744,
+  "E_nose": 1.7630194167033417,
+  "E_mouth": -0.23391411182585262,
+  "E_skin": -0.1616365882525567
+ },
+ {
+  "image": "1_fs_DiffSwap_0005.jpg",
+  "label": 1,
+  "p_fake": 0.9815951585769653,
+  "landmark_conf": 19.287456512451172,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": 0.6678376993250065,
+  "E_eyebrows": 0.07749488321771694,
+  "E_nose": 0.24574065813857662,
+  "E_mouth": -0.7398883575984609,
+  "E_skin": 0.03155494402005596
+ },
+ {
+  "image": "1_fs_DiffSwap_0007.jpg",
+  "label": 1,
+  "p_fake": 0.9998977184295654,
+  "landmark_conf": 15.532115936279297,
+  "annotated": [
+   "eyebrows",
+   "eyes",
+   "mouth",
+   "nose",
+   "skin"
+  ],
+  "E_eyes": -0.04885518133507928,
+  "E_eyebrows": -0.4405735153822189,
+  "E_nose": -0.2608869616864934,
+  "E_mouth": -0.5615603368803712,
+  "E_skin": 0.1166815593433544
+ },
+ {
+  "image": "5_fa_0002.jpg",
+  "label": 0,
+  "p_fake": 0.00037998449988663197,
+  "landmark_conf": 11.378386497497559,
+  "annotated": [],
+  "E_eyes": -0.20200367564243016,
+  "E_eyebrows": 0.25458839508888687,
+  "E_nose": -0.5641685043725307,
+  "E_mouth": -1.5176266350792893,
+  "E_skin": 0.272583682268772
+ },
+ {
+  "image": "5_fa_0003.jpg",
+  "label": 0,
+  "p_fake": 0.00020342698553577065,
+  "landmark_conf": 20.35744285583496,
+  "annotated": [],
+  "E_eyes": -0.9783489418101703,
+  "E_eyebrows": 0.13704820915083576,
+  "E_nose": -1.0015046078787517,
+  "E_mouth": -0.9505748598378719,
+  "E_skin": 0.19902026483162452
+ },
+ {
+  "image": "5_fa_0008.jpg",
+  "label": 0,
+  "p_fake": 0.01784873940050602,
+  "landmark_conf": 7.542171001434326,
+  "annotated": [],
+  "E_eyes": -0.3111492345004577,
+  "E_eyebrows": 1.0624343541193417,
+  "E_nose": -0.7993121050630285,
+  "E_mouth": -1.2535006149350212,
+  "E_skin": 0.11115291190106519
+ },
+ {
+  "image": "5_fa_0009.jpg",
+  "label": 0,
+  "p_fake": 0.11476478725671768,
+  "landmark_conf": 10.14209270477295,
+  "annotated": [],
+  "E_eyes": -0.5497343467443543,
+  "E_eyebrows": 0.7691826342187779,
+  "E_nose": -1.3134917641958228,
+  "E_mouth": -1.328302905776531,
+  "E_skin": 0.1689799988473814
+ },
+ {
+  "image": "5_fa_0010.jpg",
+  "label": 0,
+  "p_fake": 0.0005614787223748863,
+  "landmark_conf": 8.13066291809082,
+  "annotated": [],
+  "E_eyes": -0.39245085615771363,
+  "E_eyebrows": 0.27136767992766875,
+  "E_nose": -0.9166370899604441,
+  "E_mouth": -1.6931274081415961,
+  "E_skin": 0.3247691677726353
+ },
+ {
+  "image": "5_fa_0011.jpg",
+  "label": 0,
+  "p_fake": 0.00029137005913071334,
+  "landmark_conf": 16.332521438598633,
+  "annotated": [],
+  "E_eyes": -0.2070819119462541,
+  "E_eyebrows": -0.010081931739519897,
+  "E_nose": -0.9041939313001414,
+  "E_mouth": -1.2800485839585376,
+  "E_skin": 0.28484914719837984
+ },
+ {
+  "image": "5_fa_0012.jpg",
+  "label": 0,
+  "p_fake": 0.0008830458391457796,
+  "landmark_conf": 15.407292366027832,
+  "annotated": [],
+  "E_eyes": -0.37029485473315826,
+  "E_eyebrows": -0.30924042206672997,
+  "E_nose": -0.20602299107717145,
+  "E_mouth": -1.948773269180942,
+  "E_skin": 0.3074262341149072
+ },
+ {
+  "image": "5_fa_0013.jpg",
+  "label": 0,
+  "p_fake": 3.120191104244441e-05,
+  "landmark_conf": 17.01129150390625,
+  "annotated": [],
+  "E_eyes": 0.009557071210347845,
+  "E_eyebrows": 0.16255193296381898,
+  "E_nose": -0.500662356275146,
+  "E_mouth": -1.7599153961965202,
+  "E_skin": 0.26520421210617046
+ },
+ {
+  "image": "5_fa_0019.jpg",
+  "label": 0,
+  "p_fake": 0.018264278769493103,
+  "landmark_conf": 10.591047286987305,
+  "annotated": [],
+  "E_eyes": -1.2127972213631422,
+  "E_eyebrows": 0.084370182990678,
+  "E_nose": -0.4842148083009924,
+  "E_mouth": 0.17999710861987253,
+  "E_skin": 0.14219723831737652
+ },
+ {
+  "image": "5_fa_0020.jpg",
+  "label": 0,
+  "p_fake": 0.00047285447362810373,
+  "landmark_conf": 3.3323659896850586,
+  "annotated": [],
+  "E_eyes": 0.733056584994302,
+  "E_eyebrows": 0.7466589877845136,
+  "E_nose": -0.9194928729119477,
+  "E_mouth": -1.2593391932804439,
+  "E_skin": 0.20857656416437334
+ },
+ {
+  "image": "5_fa_0022.jpg",
+  "label": 0,
+  "p_fake": 0.07369626313447952,
+  "landmark_conf": 5.643773555755615,
+  "annotated": [],
+  "E_eyes": -0.27636032186641757,
+  "E_eyebrows": 0.017876814449927,
+  "E_nose": -1.190292339957516,
+  "E_mouth": -0.8495044665936968,
+  "E_skin": 0.18145333029947203
+ },
+ {
+  "image": "5_fa_0024.jpg",
+  "label": 0,
+  "p_fake": 0.028007522225379944,
+  "landmark_conf": 10.008459091186523,
+  "annotated": [],
+  "E_eyes": -0.7990874041666527,
+  "E_eyebrows": 0.1720864678344671,
+  "E_nose": -0.01746924478288945,
+  "E_mouth": -2.004796879342498,
+  "E_skin": 0.23877666796138405
+ },
+ {
+  "image": "5_fa_0025.jpg",
+  "label": 0,
+  "p_fake": 0.5853381752967834,
+  "landmark_conf": 9.003604888916016,
+  "annotated": [],
+  "E_eyes": -1.014887259071452,
+  "E_eyebrows": 0.22108012102744143,
+  "E_nose": -0.8884340324652465,
+  "E_mouth": -0.54767979590781,
+  "E_skin": 0.15199168817890424
+ },
+ {
+  "image": "5_fa_0026.jpg",
+  "label": 0,
+  "p_fake": 0.00014883847325108945,
+  "landmark_conf": 6.586732387542725,
+  "annotated": [],
+  "E_eyes": -0.009478153323743145,
+  "E_eyebrows": 0.42810277439199484,
+  "E_nose": -1.322425612279292,
+  "E_mouth": -0.42525349107616583,
+  "E_skin": 0.17217592521632338
+ },
+ {
+  "image": "5_fa_0028.jpg",
+  "label": 0,
+  "p_fake": 0.46447643637657166,
+  "landmark_conf": 0.8551580905914307,
+  "annotated": [],
+  "E_eyes": 0.04772313665634773,
+  "E_eyebrows": 1.0321416687633298,
+  "E_nose": -1.0486522526575384,
+  "E_mouth": -1.642700245435948,
+  "E_skin": 0.13305660170739017
+ },
+ {
+  "image": "5_fa_0029.jpg",
+  "label": 0,
+  "p_fake": 0.006692850962281227,
+  "landmark_conf": 5.3856024742126465,
+  "annotated": [],
+  "E_eyes": 0.44822158343822216,
+  "E_eyebrows": 0.25925451093913116,
+  "E_nose": -1.5830999536874906,
+  "E_mouth": 0.8693936128713959,
+  "E_skin": 0.08171187471453042
+ },
+ {
+  "image": "5_fa_0030.jpg",
+  "label": 0,
+  "p_fake": 0.013636834919452667,
+  "landmark_conf": 4.620601177215576,
+  "annotated": [],
+  "E_eyes": 0.0020439872268471827,
+  "E_eyebrows": 0.44056728726834127,
+  "E_nose": -0.8029868519177111,
+  "E_mouth": -1.8393161801191136,
+  "E_skin": 0.16483456631472532
+ },
+ {
+  "image": "5_fa_0032.jpg",
+  "label": 0,
+  "p_fake": 0.00013135180051904172,
+  "landmark_conf": 5.086093425750732,
+  "annotated": [],
+  "E_eyes": -0.7368672067727199,
+  "E_eyebrows": -0.05085146923565802,
+  "E_nose": -1.269011470825701,
+  "E_mouth": -0.6462075766587939,
+  "E_skin": 0.16722737275681457
+ },
+ {
+  "image": "5_fa_0034.jpg",
+  "label": 0,
+  "p_fake": 0.00042388474685139954,
+  "landmark_conf": 10.032465934753418,
+  "annotated": [],
+  "E_eyes": -0.17631769335525208,
+  "E_eyebrows": 0.3406754749843409,
+  "E_nose": -1.3281438334984252,
+  "E_mouth": 0.3906772097824119,
+  "E_skin": 0.15984257499209448
+ },
+ {
+  "image": "5_fa_0036.jpg",
+  "label": 0,
+  "p_fake": 0.008711383678019047,
+  "landmark_conf": 9.056023597717285,
+  "annotated": [],
+  "E_eyes": 0.25092191289480026,
+  "E_eyebrows": 0.46018157628535705,
+  "E_nose": -1.3297532460463488,
+  "E_mouth": -1.2782631412877925,
+  "E_skin": 0.1858499680131953
+ },
+ {
+  "image": "5_fa_0038.jpg",
+  "label": 0,
+  "p_fake": 0.010818448849022388,
+  "landmark_conf": 13.116775512695312,
+  "annotated": [],
+  "E_eyes": -0.5908272902890832,
+  "E_eyebrows": -0.008162754231420299,
+  "E_nose": -0.2431026984369361,
+  "E_mouth": -1.5733268026354281,
+  "E_skin": 0.17705886075420174
+ },
+ {
+  "image": "5_fa_0039.jpg",
+  "label": 0,
+  "p_fake": 0.003649987280368805,
+  "landmark_conf": 5.243085861206055,
+  "annotated": [],
+  "E_eyes": -1.1394071583587362,
+  "E_eyebrows": -0.17005258243160837,
+  "E_nose": -1.0041955459562026,
+  "E_mouth": 0.6830586715855118,
+  "E_skin": 0.12180696264020771
+ },
+ {
+  "image": "5_fa_0042.jpg",
+  "label": 0,
+  "p_fake": 0.00011959858238697052,
+  "landmark_conf": 6.065991401672363,
+  "annotated": [],
+  "E_eyes": -1.2739956380893163,
+  "E_eyebrows": -0.46168643601833237,
+  "E_nose": -0.26083722334849385,
+  "E_mouth": -0.2814757285727733,
+  "E_skin": 0.15050023626047318
+ },
+ {
+  "image": "5_fa_0046.jpg",
+  "label": 0,
+  "p_fake": 0.00039821307291276753,
+  "landmark_conf": 16.118389129638672,
+  "annotated": [],
+  "E_eyes": -0.18496854019009137,
+  "E_eyebrows": 0.2427719813506036,
+  "E_nose": -0.5502092838272031,
+  "E_mouth": -1.39928886490628,
+  "E_skin": 0.18535967284486823
+ },
+ {
+  "image": "5_fa_0048.jpg",
+  "label": 0,
+  "p_fake": 0.0003406293399166316,
+  "landmark_conf": 17.640928268432617,
+  "annotated": [],
+  "E_eyes": -0.044030171476882034,
+  "E_eyebrows": 0.3098788699012628,
+  "E_nose": -0.9028103256998029,
+  "E_mouth": -1.7916904488214036,
+  "E_skin": 0.2639654364645636
+ },
+ {
+  "image": "5_fa_0049.jpg",
+  "label": 0,
+  "p_fake": 0.0038244836032390594,
+  "landmark_conf": 20.164348602294922,
+  "annotated": [],
+  "E_eyes": -0.17665733064606876,
+  "E_eyebrows": 0.42926171106300337,
+  "E_nose": -1.117213859958999,
+  "E_mouth": -1.8344919817752914,
+  "E_skin": 0.2662919158181669
+ },
+ {
+  "image": "5_fa_0050.jpg",
+  "label": 0,
+  "p_fake": 0.0002824080584105104,
+  "landmark_conf": 14.804101943969727,
+  "annotated": [],
+  "E_eyes": -0.5189110220397067,
+  "E_eyebrows": 0.03597856531657387,
+  "E_nose": -0.34750877906331407,
+  "E_mouth": -1.0347992941333057,
+  "E_skin": 0.21029477312866499
+ },
+ {
+  "image": "5_fa_0051.jpg",
+  "label": 0,
+  "p_fake": 0.00039821307291276753,
+  "landmark_conf": 13.939286231994629,
+  "annotated": [],
+  "E_eyes": -1.3565555334804615,
+  "E_eyebrows": 0.25130693841171065,
+  "E_nose": -0.38381390507559293,
+  "E_mouth": -0.8233797713274197,
+  "E_skin": 0.19282100635439317
+ },
+ {
+  "image": "5_fa_0054.jpg",
+  "label": 0,
+  "p_fake": 0.0042646341025829315,
+  "landmark_conf": 14.566720008850098,
+  "annotated": [],
+  "E_eyes": -0.039612330274083486,
+  "E_eyebrows": 0.6267712200019289,
+  "E_nose": -0.9342437138767032,
+  "E_mouth": -1.3196300482534262,
+  "E_skin": 0.19860470953185713
+ },
+ {
+  "image": "5_fa_0055.jpg",
+  "label": 0,
+  "p_fake": 0.004609571769833565,
+  "landmark_conf": 6.257741451263428,
+  "annotated": [],
+  "E_eyes": -0.5999658621252663,
+  "E_eyebrows": 0.4217248107279948,
+  "E_nose": -1.1533586000024596,
+  "E_mouth": -1.3783677690788674,
+  "E_skin": 0.31945169823076336
+ },
+ {
+  "image": "5_fa_0056.jpg",
+  "label": 0,
+  "p_fake": 0.0006263342220336199,
+  "landmark_conf": 6.803617000579834,
+  "annotated": [],
+  "E_eyes": 0.40308947245560245,
+  "E_eyebrows": 1.073466140313989,
+  "E_nose": -0.4141331263648041,
+  "E_mouth": -1.7974996877991969,
+  "E_skin": 0.23220632126554788
+ },
+ {
+  "image": "5_fa_0058.jpg",
+  "label": 0,
+  "p_fake": 1.8925147742265835e-05,
+  "landmark_conf": 14.169496536254883,
+  "annotated": [],
+  "E_eyes": -0.371413662252102,
+  "E_eyebrows": -0.0027895669012020677,
+  "E_nose": -1.0228282307348018,
+  "E_mouth": -1.4920328062189019,
+  "E_skin": 0.294222641803011
+ },
+ {
+  "image": "5_fa_0062.jpg",
+  "label": 0,
+  "p_fake": 0.0001398220774717629,
+  "landmark_conf": 17.182537078857422,
+  "annotated": [],
+  "E_eyes": 0.11921268871636898,
+  "E_eyebrows": 0.5641900592672734,
+  "E_nose": -0.9206684615556496,
+  "E_mouth": -1.5603358456979575,
+  "E_skin": 0.2490189465846133
+ },
+ {
+  "image": "5_fa_0063.jpg",
+  "label": 0,
+  "p_fake": 0.000656372809316963,
+  "landmark_conf": 3.725032329559326,
+  "annotated": [],
+  "E_eyes": -0.28835229397074064,
+  "E_eyebrows": 0.9433990408941022,
+  "E_nose": -0.6172851168667179,
+  "E_mouth": -2.003507801191645,
+  "E_skin": 0.18890878090603594
+ },
+ {
+  "image": "5_fa_0067.jpg",
+  "label": 0,
+  "p_fake": 0.002396730938926339,
+  "landmark_conf": 9.120050430297852,
+  "annotated": [],
+  "E_eyes": -0.7811858462569196,
+  "E_eyebrows": 0.1593623361800406,
+  "E_nose": -0.11104400681044688,
+  "E_mouth": -1.6743150183093942,
+  "E_skin": 0.30218670984364565
+ },
+ {
+  "image": "5_fa_0070.jpg",
+  "label": 0,
+  "p_fake": 0.004755199886858463,
+  "landmark_conf": 7.772744655609131,
+  "annotated": [],
+  "E_eyes": -0.9600953193856296,
+  "E_eyebrows": 0.06729918238609495,
+  "E_nose": -1.0414397327639275,
+  "E_mouth": 0.8842566752576556,
+  "E_skin": 0.12206152675880497
+ },
+ {
+  "image": "5_fa_0072.jpg",
+  "label": 0,
+  "p_fake": 0.007121428847312927,
+  "landmark_conf": 4.311661243438721,
+  "annotated": [],
+  "E_eyes": -0.4083255178837046,
+  "E_eyebrows": 0.18595416259839562,
+  "E_nose": -1.4129780402122454,
+  "E_mouth": -0.770838013199804,
+  "E_skin": 0.17930713610597218
+ },
+ {
+  "image": "5_fa_0073.jpg",
+  "label": 0,
+  "p_fake": 2.9311537218745798e-05,
+  "landmark_conf": 0.9974075555801392,
+  "annotated": [],
+  "E_eyes": 0.6402484808508268,
+  "E_eyebrows": 0.9777075169805748,
+  "E_nose": -0.38182131780112083,
+  "E_mouth": -1.5779129538252437,
+  "E_skin": 0.23140553467477232
+ },
+ {
+  "image": "5_fa_0075.jpg",
+  "label": 0,
+  "p_fake": 0.018833130598068237,
+  "landmark_conf": 14.574990272521973,
+  "annotated": [],
+  "E_eyes": -1.1984530875697963,
+  "E_eyebrows": -0.5549920401827543,
+  "E_nose": -0.8476128892706413,
+  "E_mouth": -0.49285917982449345,
+  "E_skin": 0.28681187072041475
+ },
+ {
+  "image": "5_fa_0076.jpg",
+  "label": 0,
+  "p_fake": 0.0004305570910219103,
+  "landmark_conf": 13.050705909729004,
+  "annotated": [],
+  "E_eyes": -0.07333594917740933,
+  "E_eyebrows": -0.18292739639328354,
+  "E_nose": -0.654343591323314,
+  "E_mouth": 0.09362234541418853,
+  "E_skin": 0.09966428902234964
+ },
+ {
+  "image": "5_fa_0077.jpg",
+  "label": 0,
+  "p_fake": 0.06008664891123772,
+  "landmark_conf": 13.889134407043457,
+  "annotated": [],
+  "E_eyes": -1.1936295600454279,
+  "E_eyebrows": 0.38084757002100506,
+  "E_nose": -1.0341858598641545,
+  "E_mouth": -0.9767776385653434,
+  "E_skin": 0.18493131915675745
+ },
+ {
+  "image": "5_fa_0078.jpg",
+  "label": 0,
+  "p_fake": 0.0009697519708424807,
+  "landmark_conf": 9.49363899230957,
+  "annotated": [],
+  "E_eyes": -0.23761243038639288,
+  "E_eyebrows": 0.9829071275053244,
+  "E_nose": -0.49055108532011255,
+  "E_mouth": -1.8567724657245321,
+  "E_skin": 0.16982942156549227
+ },
+ {
+  "image": "5_fa_0079.jpg",
+  "label": 0,
+  "p_fake": 8.481104305246845e-05,
+  "landmark_conf": 14.254267692565918,
+  "annotated": [],
+  "E_eyes": -0.3523623501624004,
+  "E_eyebrows": 0.30845811099709936,
+  "E_nose": -1.0015875336254245,
+  "E_mouth": -1.4681121463359639,
+  "E_skin": 0.42276393785631833
+ },
+ {
+  "image": "5_fa_0081.jpg",
+  "label": 0,
+  "p_fake": 0.0004955359036102891,
+  "landmark_conf": 11.600685119628906,
+  "annotated": [],
+  "E_eyes": -0.7195385108668274,
+  "E_eyebrows": 0.3792182196800223,
+  "E_nose": -1.0157217506075384,
+  "E_mouth": -1.4355803132654175,
+  "E_skin": 0.2617200775111046
+ },
+ {
+  "image": "5_fa_0082.jpg",
+  "label": 0,
+  "p_fake": 0.039048291742801666,
+  "landmark_conf": 8.773252487182617,
+  "annotated": [],
+  "E_eyes": -1.248430990301005,
+  "E_eyebrows": -0.019043819582178042,
+  "E_nose": -0.35837775973334235,
+  "E_mouth": -0.9235080457410755,
+  "E_skin": 0.16324636784530733
+ },
+ {
+  "image": "5_fa_0085.jpg",
+  "label": 0,
+  "p_fake": 0.6208515167236328,
+  "landmark_conf": 14.104809761047363,
+  "annotated": [],
+  "E_eyes": -0.4707900070974701,
+  "E_eyebrows": 1.0539923864352825,
+  "E_nose": -0.7924040540771545,
+  "E_mouth": -1.8223910332739097,
+  "E_skin": 0.12348539818512588
+ },
+ {
+  "image": "5_fa_0086.jpg",
+  "label": 0,
+  "p_fake": 0.0010484692174941301,
+  "landmark_conf": 5.494831085205078,
+  "annotated": [],
+  "E_eyes": -0.18920352308992458,
+  "E_eyebrows": 0.7230746493146128,
+  "E_nose": -0.5608689802650008,
+  "E_mouth": -1.813334501142005,
+  "E_skin": 0.22837865986321973
+ },
+ {
+  "image": "5_fa_0087.jpg",
+  "label": 0,
+  "p_fake": 0.0008830458391457796,
+  "landmark_conf": 4.8525495529174805,
+  "annotated": [],
+  "E_eyes": -0.5952632782084882,
+  "E_eyebrows": 0.3538978327577735,
+  "E_nose": -1.101210844080182,
+  "E_mouth": -1.006844547818124,
+  "E_skin": 0.22546160234306387
+ },
+ {
+  "image": "5_fa_0088.jpg",
+  "label": 0,
+  "p_fake": 0.0005976693355478346,
+  "landmark_conf": 7.89379358291626,
+  "annotated": [],
+  "E_eyes": -0.491030216262338,
+  "E_eyebrows": 0.4482155584464628,
+  "E_nose": -0.5174446631077378,
+  "E_mouth": -1.7600558730258118,
+  "E_skin": 0.2841345088572298
+ },
+ {
+  "image": "5_fa_0092.jpg",
+  "label": 0,
+  "p_fake": 0.016657041385769844,
+  "landmark_conf": 13.24820613861084,
+  "annotated": [],
+  "E_eyes": -1.4276589559896764,
+  "E_eyebrows": -0.5145554429805873,
+  "E_nose": -0.7714001012479021,
+  "E_mouth": -0.27163673836406416,
+  "E_skin": 0.2513620131436101
+ },
+ {
+  "image": "5_fa_0093.jpg",
+  "label": 0,
+  "p_fake": 0.05223086103796959,
+  "landmark_conf": 16.688566207885742,
+  "annotated": [],
+  "E_eyes": -1.6772817625681367,
+  "E_eyebrows": -0.20237317119643985,
+  "E_nose": -0.7733616980725111,
+  "E_mouth": 0.08579264965935199,
+  "E_skin": 0.19106318404006803
+ },
+ {
+  "image": "5_fa_0095.jpg",
+  "label": 0,
+  "p_fake": 0.0204885546118021,
+  "landmark_conf": 10.271428108215332,
+  "annotated": [],
+  "E_eyes": -0.41735603859668613,
+  "E_eyebrows": 0.7148333470062836,
+  "E_nose": -1.3756339709690601,
+  "E_mouth": -0.9790782740798789,
+  "E_skin": 0.13109182092986663
+ },
+ {
+  "image": "5_fa_0096.jpg",
+  "label": 0,
+  "p_fake": 0.0120537793263793,
+  "landmark_conf": 7.899137496948242,
+  "annotated": [],
+  "E_eyes": 0.23381387662831976,
+  "E_eyebrows": 0.7217686713978819,
+  "E_nose": -0.5247550988287829,
+  "E_mouth": -1.6920486524598564,
+  "E_skin": 0.16641865934938932
+ },
+ {
+  "image": "5_fa_0097.jpg",
+  "label": 0,
+  "p_fake": 0.10781263560056686,
+  "landmark_conf": 16.896038055419922,
+  "annotated": [],
+  "E_eyes": -0.39968824972991784,
+  "E_eyebrows": -0.19369159416223458,
+  "E_nose": -1.1213386918334145,
+  "E_mouth": -0.9943383372927967,
+  "E_skin": 0.20038122377852474
+ },
+ {
+  "image": "5_fa_0099.jpg",
+  "label": 0,
+  "p_fake": 0.004133968148380518,
+  "landmark_conf": 11.040942192077637,
+  "annotated": [],
+  "E_eyes": -0.48327787119296606,
+  "E_eyebrows": 0.38072472602120866,
+  "E_nose": -0.9315952093893386,
+  "E_mouth": -1.2946183391717554,
+  "E_skin": 0.23187372706186307
+ },
+ {
+  "image": "5_fa_0102.jpg",
+  "label": 0,
+  "p_fake": 0.002800926798954606,
+  "landmark_conf": 13.989744186401367,
+  "annotated": [],
+  "E_eyes": -0.9324520432945018,
+  "E_eyebrows": -0.20399830232388866,
+  "E_nose": -0.6647985733683633,
+  "E_mouth": -0.9023503883088506,
+  "E_skin": 0.2149529809289562
+ },
+ {
+  "image": "5_fa_0104.jpg",
+  "label": 0,
+  "p_fake": 0.0013670255430042744,
+  "landmark_conf": 8.02987003326416,
+  "annotated": [],
+  "E_eyes": -0.06850740783129164,
+  "E_eyebrows": 0.7369980212151611,
+  "E_nose": -1.6133041392733873,
+  "E_mouth": -1.411323928863895,
+  "E_skin": 0.23905018781682513
+ },
+ {
+  "image": "5_fa_0107.jpg",
+  "label": 0,
+  "p_fake": 0.03594832122325897,
+  "landmark_conf": 7.426689147949219,
+  "annotated": [],
+  "E_eyes": -0.7934961246558344,
+  "E_eyebrows": 0.016603433128780567,
+  "E_nose": -1.3790091633279813,
+  "E_mouth": -1.077601417123539,
+  "E_skin": 0.30486976430988766
+ },
+ {
+  "image": "5_fa_0110.jpg",
+  "label": 0,
+  "p_fake": 0.0002780309587251395,
+  "landmark_conf": 15.793231010437012,
+  "annotated": [],
+  "E_eyes": -1.4737255369283326,
+  "E_eyebrows": -0.43029931088429507,
+  "E_nose": -1.2167553229018324,
+  "E_mouth": -0.4245916764945559,
+  "E_skin": 0.23166305650665364
+ },
+ {
+  "image": "5_fa_0112.jpg",
+  "label": 0,
+  "p_fake": 0.05379964038729668,
+  "landmark_conf": 14.792206764221191,
+  "annotated": [],
+  "E_eyes": 0.08153943338450917,
+  "E_eyebrows": 0.04118807293469576,
+  "E_nose": -1.0992278427467852,
+  "E_mouth": -0.6168414198726451,
+  "E_skin": 0.16046178689812896
+ },
+ {
+  "image": "5_fa_0113.jpg",
+  "label": 0,
+  "p_fake": 0.431045264005661,
+  "landmark_conf": 6.190875053405762,
+  "annotated": [],
+  "E_eyes": -0.7284305292858801,
+  "E_eyebrows": 0.5499498168516951,
+  "E_nose": -0.348193575946823,
+  "E_mouth": -1.0626605272575773,
+  "E_skin": 0.08362322612835774
+ },
+ {
+  "image": "5_fa_0115.jpg",
+  "label": 0,
+  "p_fake": 0.00011959858238697052,
+  "landmark_conf": 17.75029754638672,
+  "annotated": [],
+  "E_eyes": -0.6197152355888925,
+  "E_eyebrows": -0.4601400222838265,
+  "E_nose": -0.8951387293062114,
+  "E_mouth": -0.41891887394989585,
+  "E_skin": 0.22730074505050865
+ },
+ {
+  "image": "5_fa_0118.jpg",
+  "label": 0,
+  "p_fake": 0.010408314876258373,
+  "landmark_conf": 11.28908634185791,
+  "annotated": [],
+  "E_eyes": -0.314850011504979,
+  "E_eyebrows": 0.6080112019694113,
+  "E_nose": -0.9716831334633265,
+  "E_mouth": -1.440986708204757,
+  "E_skin": 0.16764707717045463
+ },
+ {
+  "image": "5_fa_0122.jpg",
+  "label": 0,
+  "p_fake": 0.03676946461200714,
+  "landmark_conf": 13.492945671081543,
+  "annotated": [],
+  "E_eyes": 1.0596553624929859,
+  "E_eyebrows": 0.649620034135167,
+  "E_nose": -1.2327141054998951,
+  "E_mouth": -0.20938477774057793,
+  "E_skin": 0.07809233332368276
+ },
+ {
+  "image": "5_fa_0123.jpg",
+  "label": 0,
+  "p_fake": 0.07369626313447952,
+  "landmark_conf": 9.571717262268066,
+  "annotated": [],
+  "E_eyes": -1.777508019886549,
+  "E_eyebrows": -0.5235470912892742,
+  "E_nose": -0.4786946332692889,
+  "E_mouth": -0.43692327609969495,
+  "E_skin": 0.17737495967641992
+ },
+ {
+  "image": "5_fa_0124.jpg",
+  "label": 0,
+  "p_fake": 0.019870715215802193,
+  "landmark_conf": 10.806756973266602,
+  "annotated": [],
+  "E_eyes": -1.3979164831305584,
+  "E_eyebrows": 0.051307445938514454,
+  "E_nose": -0.15963965468652286,
+  "E_mouth": -0.032637984834459295,
+  "E_skin": 0.1268357360486086
+ },
+ {
+  "image": "5_fa_0128.jpg",
+  "label": 0,
+  "p_fake": 0.009412589482963085,
+  "landmark_conf": 13.383544921875,
+  "annotated": [],
+  "E_eyes": -1.0245191966792624,
+  "E_eyebrows": -0.4662224041172333,
+  "E_nose": -0.7433151458517571,
+  "E_mouth": 0.7276612664283396,
+  "E_skin": 0.12680294819143875
+ },
+ {
+  "image": "5_fa_0131.jpg",
+  "label": 0,
+  "p_fake": 0.011687259189784527,
+  "landmark_conf": 0.8455469012260437,
+  "annotated": [],
+  "E_eyes": -0.18681844071230674,
+  "E_eyebrows": 0.9309524998405296,
+  "E_nose": -1.457411358340847,
+  "E_mouth": -1.3925751633981802,
+  "E_skin": 0.22989349908973344
+ },
+ {
+  "image": "5_fa_0134.jpg",
+  "label": 0,
+  "p_fake": 3.120191104244441e-05,
+  "landmark_conf": 4.718103408813477,
+  "annotated": [],
+  "E_eyes": -0.3225178011962261,
+  "E_eyebrows": 0.7103091531169602,
+  "E_nose": -1.1920947570826903,
+  "E_mouth": -1.4299996084879425,
+  "E_skin": 0.2398032962622629
+ },
+ {
+  "image": "5_fa_0136.jpg",
+  "label": 0,
+  "p_fake": 0.00014425987319555134,
+  "landmark_conf": 5.352105617523193,
+  "annotated": [],
+  "E_eyes": 0.34744919884691433,
+  "E_eyebrows": 1.1084871833229133,
+  "E_nose": -1.0057662561255853,
+  "E_mouth": -1.5032423788523324,
+  "E_skin": 0.24087853878964663
+ },
+ {
+  "image": "5_fa_0137.jpg",
+  "label": 0,
+  "p_fake": 0.0015011822106316686,
+  "landmark_conf": 3.7408077716827393,
+  "annotated": [],
+  "E_eyes": 0.01339668042504204,
+  "E_eyebrows": 0.7210576610513367,
+  "E_nose": -0.7535258029094406,
+  "E_mouth": -0.4920760843963227,
+  "E_skin": 0.1084120073919018
+ },
+ {
+  "image": "5_fa_0138.jpg",
+  "label": 0,
+  "p_fake": 0.0027576221618801355,
+  "landmark_conf": 2.986772060394287,
+  "annotated": [],
+  "E_eyes": 0.6709722702213907,
+  "E_eyebrows": 1.138225310066209,
+  "E_nose": -0.3635311915591197,
+  "E_mouth": -1.471460867632712,
+  "E_skin": 0.14884197080901967
+ },
+ {
+  "image": "5_fa_0140.jpg",
+  "label": 0,
+  "p_fake": 7.484622619813308e-05,
+  "landmark_conf": 3.9801242351531982,
+  "annotated": [],
+  "E_eyes": -0.8730891982392746,
+  "E_eyebrows": -0.4072411539472474,
+  "E_nose": -1.0382518640560745,
+  "E_mouth": 0.15124087226917082,
+  "E_skin": 0.20763522942785081
+ },
+ {
+  "image": "5_fa_0141.jpg",
+  "label": 0,
+  "p_fake": 5.829126530443318e-05,
+  "landmark_conf": 5.731996059417725,
+  "annotated": [],
+  "E_eyes": -0.41082416910518427,
+  "E_eyebrows": 0.4217532002219459,
+  "E_nose": -0.9227892943698751,
+  "E_mouth": -1.345595163582834,
+  "E_skin": 0.25028018716062056
+ },
+ {
+  "image": "5_fa_0145.jpg",
+  "label": 0,
+  "p_fake": 0.002714985515922308,
+  "landmark_conf": 6.639237403869629,
+  "annotated": [],
+  "E_eyes": -0.17962348650264393,
+  "E_eyebrows": 0.21522519590730674,
+  "E_nose": -1.3082546752383475,
+  "E_mouth": -1.083089250762643,
+  "E_skin": 0.27769360608419524
+ },
+ {
+  "image": "5_fa_0146.jpg",
+  "label": 0,
+  "p_fake": 0.007460643537342548,
+  "landmark_conf": 8.910117149353027,
+  "annotated": [],
+  "E_eyes": 0.1973940124888987,
+  "E_eyebrows": -0.44633607300204725,
+  "E_nose": -0.3301844375121338,
+  "E_mouth": -0.458142090180285,
+  "E_skin": 0.1579609318680471
+ },
+ {
+  "image": "5_fa_0148.jpg",
+  "label": 0,
+  "p_fake": 0.001782196224667132,
+  "landmark_conf": 1.4019908905029297,
+  "annotated": [],
+  "E_eyes": 0.37856442518345473,
+  "E_eyebrows": 0.46076216803575243,
+  "E_nose": -0.695804528699141,
+  "E_mouth": -1.7501637332092208,
+  "E_skin": 0.23145890666090388
+ },
+ {
+  "image": "5_fa_0149.jpg",
+  "label": 0,
+  "p_fake": 0.1550784707069397,
+  "landmark_conf": -3.055842638015747,
+  "annotated": [],
+  "E_eyes": -0.9461464448540964,
+  "E_eyebrows": -0.174734024604427,
+  "E_nose": -0.71259303998025,
+  "E_mouth": 1.000693104238544,
+  "E_skin": 0.06927187886774093
+ },
+ {
+  "image": "5_fa_0150.jpg",
+  "label": 0,
+  "p_fake": 0.002714985515922308,
+  "landmark_conf": 8.143247604370117,
+  "annotated": [],
+  "E_eyes": -0.48375104896759535,
+  "E_eyebrows": -0.3195559382122648,
+  "E_nose": -1.0417613652444586,
+  "E_mouth": -0.5084834006984524,
+  "E_skin": 0.218851302226876
+ },
+ {
+  "image": "5_fa_0151.jpg",
+  "label": 0,
+  "p_fake": 0.0006263342220336199,
+  "landmark_conf": -1.32431960105896,
+  "annotated": [],
+  "E_eyes": -0.9328849300372362,
+  "E_eyebrows": -0.38735755984889575,
+  "E_nose": -1.1562950093727526,
+  "E_mouth": -0.21500612621439977,
+  "E_skin": 0.19574334822574094
+ },
+ {
+  "image": "5_fa_0153.jpg",
+  "label": 0,
+  "p_fake": 0.003945406526327133,
+  "landmark_conf": -1.0645867586135864,
+  "annotated": [],
+  "E_eyes": 0.48331220766229843,
+  "E_eyebrows": 0.9269917219097751,
+  "E_nose": -1.127950626710157,
+  "E_mouth": -1.5614042648924829,
+  "E_skin": 0.23969219417062793
+ },
+ {
+  "image": "5_fa_0154.jpg",
+  "label": 0,
+  "p_fake": 0.00037409563083201647,
+  "landmark_conf": 2.650350570678711,
+  "annotated": [],
+  "E_eyes": -0.03980068311748697,
+  "E_eyebrows": 0.6679741735930038,
+  "E_nose": -1.4200893319781889,
+  "E_mouth": -1.2615606974461882,
+  "E_skin": 0.2605974628888655
+ },
+ {
+  "image": "5_fa_0156.jpg",
+  "label": 0,
+  "p_fake": 0.004198795184493065,
+  "landmark_conf": -2.078187942504883,
+  "annotated": [],
+  "E_eyes": 0.7492752988741814,
+  "E_eyebrows": 0.761829601168229,
+  "E_nose": -0.821685381722283,
+  "E_mouth": -1.82943124242628,
+  "E_skin": 0.2643799211682498
+ },
+ {
+  "image": "5_fa_0157.jpg",
+  "label": 0,
+  "p_fake": 0.03185885772109032,
+  "landmark_conf": -0.8181271553039551,
+  "annotated": [],
+  "E_eyes": -0.2309128606405103,
+  "E_eyebrows": 0.7445634840013816,
+  "E_nose": -1.0558066451075556,
+  "E_mouth": -1.015952977165981,
+  "E_skin": 0.16537072529077304
+ },
+ {
+  "image": "5_fa_0159.jpg",
+  "label": 0,
+  "p_fake": 0.0013250223128125072,
+  "landmark_conf": 3.322628974914551,
+  "annotated": [],
+  "E_eyes": 0.2323723725415318,
+  "E_eyebrows": 1.1150222890681425,
+  "E_nose": -0.7637001040375738,
+  "E_mouth": -1.5238291420343473,
+  "E_skin": 0.2744901850591133
+ },
+ {
+  "image": "5_fa_0160.jpg",
+  "label": 0,
+  "p_fake": 0.0006166296661831439,
+  "landmark_conf": 3.419156551361084,
+  "annotated": [],
+  "E_eyes": -0.4802562033237606,
+  "E_eyebrows": 0.3346027704183194,
+  "E_nose": -1.0677787236219212,
+  "E_mouth": -0.6766183702068143,
+  "E_skin": 0.1770341905906507
+ },
+ {
+  "image": "5_fa_0164.jpg",
+  "label": 0,
+  "p_fake": 0.005469274241477251,
+  "landmark_conf": 0.6844854950904846,
+  "annotated": [],
+  "E_eyes": 0.9529541452940358,
+  "E_eyebrows": 0.7742148921512055,
+  "E_nose": -0.5243404124806562,
+  "E_mouth": -2.05872491500309,
+  "E_skin": 0.1894169591363579
+ },
+ {
+  "image": "5_fa_0165.jpg",
+  "label": 0,
+  "p_fake": 0.0037072529084980488,
+  "landmark_conf": 8.843496322631836,
+  "annotated": [],
+  "E_eyes": -0.4650345873080325,
+  "E_eyebrows": 0.2389913278920519,
+  "E_nose": -0.8667596585617198,
+  "E_mouth": -0.6496275414728776,
+  "E_skin": 0.18157470377800863
+ },
+ {
+  "image": "5_fa_0166.jpg",
+  "label": 0,
+  "p_fake": 0.19132767617702484,
+  "landmark_conf": 10.832382202148438,
+  "annotated": [],
+  "E_eyes": -1.40613323067021,
+  "E_eyebrows": -0.4291680491252845,
+  "E_nose": -0.328934301499655,
+  "E_mouth": -0.45533678077284817,
+  "E_skin": 0.17754528640249612
+ },
+ {
+  "image": "5_fa_0168.jpg",
+  "label": 0,
+  "p_fake": 0.0023596605751663446,
+  "landmark_conf": -2.457124710083008,
+  "annotated": [],
+  "E_eyes": -1.019589500254366,
+  "E_eyebrows": 0.3693021626067772,
+  "E_nose": -1.3421549469490146,
+  "E_mouth": 0.5057970410676965,
+  "E_skin": 0.1221109672532942
+ },
+ {
+  "image": "5_fa_0170.jpg",
+  "label": 0,
+  "p_fake": 0.07004895806312561,
+  "landmark_conf": -3.885610818862915,
+  "annotated": [],
+  "E_eyes": -0.7419133684058243,
+  "E_eyebrows": -0.4280531644548193,
+  "E_nose": -0.47044091742676686,
+  "E_mouth": 0.3853813989015572,
+  "E_skin": 0.08371549327698674
+ },
+ {
+  "image": "5_fa_0171.jpg",
+  "label": 0,
+  "p_fake": 0.003027835162356496,
+  "landmark_conf": 0.07434120774269104,
+  "annotated": [],
+  "E_eyes": 0.5506869641557626,
+  "E_eyebrows": 0.8694397211533524,
+  "E_nose": -0.14402061398705185,
+  "E_mouth": -1.8226222928691904,
+  "E_skin": 0.10805398397086687
+ },
+ {
+  "image": "5_fa_0172.jpg",
+  "label": 0,
+  "p_fake": 0.00013135180051904172,
+  "landmark_conf": 5.696925640106201,
+  "annotated": [],
+  "E_eyes": 0.1104910845491383,
+  "E_eyebrows": 0.37464436015870123,
+  "E_nose": -0.3133840104213146,
+  "E_mouth": -0.6481522309330335,
+  "E_skin": 0.135094109547614
+ },
+ {
+  "image": "5_fa_0173.jpg",
+  "label": 0,
+  "p_fake": 0.02228618785738945,
+  "landmark_conf": 7.451161861419678,
+  "annotated": [],
+  "E_eyes": -1.4767623151298424,
+  "E_eyebrows": -0.6121746408817182,
+  "E_nose": -0.5419086339543895,
+  "E_mouth": 0.391550980837575,
+  "E_skin": 0.13052273000036818
+ },
+ {
+  "image": "5_fa_0174.jpg",
+  "label": 0,
+  "p_fake": 0.0018386653391644359,
+  "landmark_conf": -1.918625831604004,
+  "annotated": [],
+  "E_eyes": 0.06154278268392539,
+  "E_eyebrows": 0.8482652744119996,
+  "E_nose": -1.212794727197052,
+  "E_mouth": -0.9006727970149127,
+  "E_skin": 0.1839137111446323
+ },
+ {
+  "image": "5_fa_0177.jpg",
+  "label": 0,
+  "p_fake": 8.220189192797989e-05,
+  "landmark_conf": -4.010714530944824,
+  "annotated": [],
+  "E_eyes": -0.45957159127356617,
+  "E_eyebrows": 0.5115059676925676,
+  "E_nose": -1.3986105576012229,
+  "E_mouth": 0.15276902392812253,
+  "E_skin": 0.09477352695248648
+ },
+ {
+  "image": "5_fa_0178.jpg",
+  "label": 0,
+  "p_fake": 0.0015011822106316686,
+  "landmark_conf": -3.495460271835327,
+  "annotated": [],
+  "E_eyes": -0.6909300246712995,
+  "E_eyebrows": -0.1441312027065389,
+  "E_nose": -1.5598003385898875,
+  "E_mouth": 0.7253302781252945,
+  "E_skin": 0.1351939617885931
+ },
+ {
+  "image": "5_fa_0181.jpg",
+  "label": 0,
+  "p_fake": 0.0008969393675215542,
+  "landmark_conf": 19.827362060546875,
+  "annotated": [],
+  "E_eyes": -0.38629103658261976,
+  "E_eyebrows": -0.15424402710930626,
+  "E_nose": -0.5576866462943053,
+  "E_mouth": -0.11955738948140462,
+  "E_skin": 0.09341395949523983
+ },
+ {
+  "image": "5_fa_0182.jpg",
+  "label": 0,
+  "p_fake": 0.0015487611526623368,
+  "landmark_conf": 9.918710708618164,
+  "annotated": [],
+  "E_eyes": -0.5666481909247134,
+  "E_eyebrows": -1.153129624452122,
+  "E_nose": -0.8795659628368515,
+  "E_mouth": 1.1250558720702724,
+  "E_skin": 0.16855306221850502
+ },
+ {
+  "image": "5_fa_0183.jpg",
+  "label": 0,
+  "p_fake": 0.008847354911267757,
+  "landmark_conf": 5.9300312995910645,
+  "annotated": [],
+  "E_eyes": -1.44106473870855,
+  "E_eyebrows": -0.7475558516847647,
+  "E_nose": -1.0371140376238106,
+  "E_mouth": 0.4638452716636732,
+  "E_skin": 0.2028671259019571
+ },
+ {
+  "image": "5_fs_0144.jpg",
+  "label": 0,
+  "p_fake": 0.36921557784080505,
+  "landmark_conf": 6.452223777770996,
+  "annotated": [],
+  "E_eyes": -0.4231898325863088,
+  "E_eyebrows": 0.5557051387088904,
+  "E_nose": -1.1670952820110219,
+  "E_mouth": -1.1913868717836746,
+  "E_skin": 0.13687882115560018
+ },
+ {
+  "image": "5_fs_0147.jpg",
+  "label": 0,
+  "p_fake": 1.7778551409719512e-05,
+  "landmark_conf": 9.61571979522705,
+  "annotated": [],
+  "E_eyes": -0.22455480994843363,
+  "E_eyebrows": 0.20559065471636395,
+  "E_nose": -0.8233777115774815,
+  "E_mouth": -1.5100353060706397,
+  "E_skin": 0.3293445196891719
+ },
+ {
+  "image": "5_fs_0148.jpg",
+  "label": 0,
+  "p_fake": 0.004755199886858463,
+  "landmark_conf": 12.351534843444824,
+  "annotated": [],
+  "E_eyes": -0.1117237441510831,
+  "E_eyebrows": 0.5955077383057418,
+  "E_nose": -0.863623533700909,
+  "E_mouth": -1.7150819179493848,
+  "E_skin": 0.24290579003581655
+ },
+ {
+  "image": "5_fs_0152.jpg",
+  "label": 0,
+  "p_fake": 0.0006263342220336199,
+  "landmark_conf": 16.498638153076172,
+  "annotated": [],
+  "E_eyes": 0.09300797785963913,
+  "E_eyebrows": 0.36595752983756014,
+  "E_nose": -0.8396322465817434,
+  "E_mouth": -1.7676417637698922,
+  "E_skin": 0.18067714601177215
+ },
+ {
+  "image": "5_fs_0154.jpg",
+  "label": 0,
+  "p_fake": 0.039048291742801666,
+  "landmark_conf": 11.189420700073242,
+  "annotated": [],
+  "E_eyes": -0.6623499129889805,
+  "E_eyebrows": -0.30780397952020877,
+  "E_nose": -0.3226403085651131,
+  "E_mouth": 0.9661450676159992,
+  "E_skin": 0.011757702813828394
+ },
+ {
+  "image": "5_fs_0155.jpg",
+  "label": 0,
+  "p_fake": 0.016657041385769844,
+  "landmark_conf": 12.856451988220215,
+  "annotated": [],
+  "E_eyes": 0.5559763867723875,
+  "E_eyebrows": 0.7834935863882988,
+  "E_nose": -0.748601086663633,
+  "E_mouth": -1.9921069439173984,
+  "E_skin": 0.22387460193307815
+ },
+ {
+  "image": "5_fs_0159.jpg",
+  "label": 0,
+  "p_fake": 0.0002780309587251395,
+  "landmark_conf": 10.421415328979492,
+  "annotated": [],
+  "E_eyes": -0.44300703833109084,
+  "E_eyebrows": 0.08629729001142761,
+  "E_nose": -1.0435896980028128,
+  "E_mouth": -1.3006140474076044,
+  "E_skin": 0.30687944460603317
+ },
+ {
+  "image": "5_fs_0160.jpg",
+  "label": 0,
+  "p_fake": 0.0010322310263291001,
+  "landmark_conf": 14.307170867919922,
+  "annotated": [],
+  "E_eyes": -0.4731495267119941,
+  "E_eyebrows": 0.19474273684120488,
+  "E_nose": -1.3063951159906422,
+  "E_mouth": -1.363842790819685,
+  "E_skin": 0.29541173866205234
+ },
+ {
+  "image": "5_fs_0162.jpg",
+  "label": 0,
+  "p_fake": 0.0002694791473913938,
+  "landmark_conf": 17.663410186767578,
+  "annotated": [],
+  "E_eyes": -0.7491901991855354,
+  "E_eyebrows": 0.25395135023895604,
+  "E_nose": -0.5544395583790726,
+  "E_mouth": -1.5551705980903008,
+  "E_skin": 0.2889370893929244
+ },
+ {
+  "image": "5_fs_0163.jpg",
+  "label": 0,
+  "p_fake": 0.14463144540786743,
+  "landmark_conf": 11.829304695129395,
+  "annotated": [],
+  "E_eyes": -1.045435547722114,
+  "E_eyebrows": 0.2546936877479431,
+  "E_nose": -0.4530795082285773,
+  "E_mouth": -1.661998323535614,
+  "E_skin": 0.23611780744940977
+ },
+ {
+  "image": "5_fs_0164.jpg",
+  "label": 0,
+  "p_fake": 0.043042849749326706,
+  "landmark_conf": 17.22869873046875,
+  "annotated": [],
+  "E_eyes": -1.3617665047988303,
+  "E_eyebrows": -0.8912978099950212,
+  "E_nose": -0.8387933976038329,
+  "E_mouth": 0.14412956796964893,
+  "E_skin": 0.24883690959126276
+ },
+ {
+  "image": "5_fs_0167.jpg",
+  "label": 0,
+  "p_fake": 0.00020342698553577065,
+  "landmark_conf": 13.008528709411621,
+  "annotated": [],
+  "E_eyes": -0.6888382142282942,
+  "E_eyebrows": 0.1503659149371813,
+  "E_nose": -1.067014691764517,
+  "E_mouth": -1.132608105098521,
+  "E_skin": 0.2892187067524892
+ },
+ {
+  "image": "5_fs_0168.jpg",
+  "label": 0,
+  "p_fake": 0.00030061634606681764,
+  "landmark_conf": 7.1602463722229,
+  "annotated": [],
+  "E_eyes": -0.8336007765645813,
+  "E_eyebrows": 0.04807444265966231,
+  "E_nose": -0.5990261712565935,
+  "E_mouth": -1.4181910132877513,
+  "E_skin": 0.3023646803949291
+ },
+ {
+  "image": "5_fs_0169.jpg",
+  "label": 0,
+  "p_fake": 0.024798160418868065,
+  "landmark_conf": 3.5102477073669434,
+  "annotated": [],
+  "E_eyes": 0.39491433191751674,
+  "E_eyebrows": -0.22782379638079747,
+  "E_nose": 0.009554723668626886,
+  "E_mouth": -1.3491489798044778,
+  "E_skin": 0.09294230722902384
+ },
+ {
+  "image": "5_fs_0171.jpg",
+  "label": 0,
+  "p_fake": 0.008315778337419033,
+  "landmark_conf": 2.6465959548950195,
+  "annotated": [],
+  "E_eyes": 0.22915966989384468,
+  "E_eyebrows": -0.015020704785510569,
+  "E_nose": -0.9318392831518151,
+  "E_mouth": -1.262954641455916,
+  "E_skin": 0.18976694116782428
+ },
+ {
+  "image": "5_fs_0175.jpg",
+  "label": 0,
+  "p_fake": 0.0011695101857185364,
+  "landmark_conf": 12.015843391418457,
+  "annotated": [],
+  "E_eyes": -0.9812788807669292,
+  "E_eyebrows": 0.17093714292030918,
+  "E_nose": -0.8217413186559483,
+  "E_mouth": -1.3794137402353852,
+  "E_skin": 0.3058643692211479
+ },
+ {
+  "image": "5_fs_0177.jpg",
+  "label": 0,
+  "p_fake": 0.0006166296661831439,
+  "landmark_conf": 4.580751895904541,
+  "annotated": [],
+  "E_eyes": -0.22704826107209727,
+  "E_eyebrows": 0.8113477986301566,
+  "E_nose": -1.2505691036406745,
+  "E_mouth": -1.0848210999884136,
+  "E_skin": 0.1244198771749234
+ },
+ {
+  "image": "5_fs_0179.jpg",
+  "label": 0,
+  "p_fake": 0.0025909794494509697,
+  "landmark_conf": 17.785324096679688,
+  "annotated": [],
+  "E_eyes": -0.018025986298789144,
+  "E_eyebrows": 0.5353452683290938,
+  "E_nose": -1.006765824760095,
+  "E_mouth": -1.2610046965204533,
+  "E_skin": 0.1590473992843041
+ },
+ {
+  "image": "5_fs_0180.jpg",
+  "label": 0,
+  "p_fake": 4.133539550821297e-05,
+  "landmark_conf": 14.114496231079102,
+  "annotated": [],
+  "E_eyes": -0.5101309381558411,
+  "E_eyebrows": 0.500539226855525,
+  "E_nose": -0.3192459127526184,
+  "E_mouth": -0.9296191838689398,
+  "E_skin": 0.1382949820811415
+ },
+ {
+  "image": "5_fs_0181.jpg",
+  "label": 0,
+  "p_fake": 6.814871449023485e-05,
+  "landmark_conf": 15.14460277557373,
+  "annotated": [],
+  "E_eyes": 0.034853000051611294,
+  "E_eyebrows": 0.29632703236861474,
+  "E_nose": -0.8170208676498729,
+  "E_mouth": -0.9717572914031876,
+  "E_skin": 0.15545303780636635
+ },
+ {
+  "image": "5_fs_0191.jpg",
+  "label": 0,
+  "p_fake": 0.017442483454942703,
+  "landmark_conf": 10.578210830688477,
+  "annotated": [],
+  "E_eyes": -0.6266363991353813,
+  "E_eyebrows": -0.6768837508826011,
+  "E_nose": -1.0831478558364536,
+  "E_mouth": -0.11142759589308118,
+  "E_skin": 0.23423118358122505
+ },
+ {
+  "image": "5_fs_0192.jpg",
+  "label": 0,
+  "p_fake": 0.018404891714453697,
+  "landmark_conf": 14.82629680633545,
+  "annotated": [],
+  "E_eyes": -0.8834077057687528,
+  "E_eyebrows": -0.5613801357643408,
+  "E_nose": -0.6567978092120975,
+  "E_mouth": -1.2664424164481711,
+  "E_skin": 0.27198123489318493
+ },
+ {
+  "image": "5_fs_0196.jpg",
+  "label": 0,
+  "p_fake": 0.8543993234634399,
+  "landmark_conf": 12.725561141967773,
+  "annotated": [],
+  "E_eyes": -0.23374981903905173,
+  "E_eyebrows": 0.7979819440624384,
+  "E_nose": -0.3340377828658029,
+  "E_mouth": -2.0607516004471873,
+  "E_skin": 0.1310108131048531
+ },
+ {
+  "image": "5_fs_0199.jpg",
+  "label": 0,
+  "p_fake": 0.005730246659368277,
+  "landmark_conf": 11.693184852600098,
+  "annotated": [],
+  "E_eyes": -0.8486645547210263,
+  "E_eyebrows": -0.016894758318693505,
+  "E_nose": -1.0631202814430358,
+  "E_mouth": -1.649240389362644,
+  "E_skin": 0.3081161832185839
+ },
+ {
+  "image": "5_fs_0200.jpg",
+  "label": 0,
+  "p_fake": 0.00020342698553577065,
+  "landmark_conf": 10.716395378112793,
+  "annotated": [],
+  "E_eyes": 0.6678293708533265,
+  "E_eyebrows": 1.0990680841975677,
+  "E_nose": -0.6239706453747135,
+  "E_mouth": -1.6121962545529833,
+  "E_skin": 0.22379882015735983
+ },
+ {
+  "image": "5_fs_0204.jpg",
+  "label": 0,
+  "p_fake": 2.0785171727766283e-05,
+  "landmark_conf": 17.82267951965332,
+  "annotated": [],
+  "E_eyes": -0.011182359522453632,
+  "E_eyebrows": 0.09728388536668121,
+  "E_nose": -0.9964249347150956,
+  "E_mouth": -1.5784726006207457,
+  "E_skin": 0.18892492288103108
+ },
+ {
+  "image": "5_fs_0205.jpg",
+  "label": 0,
+  "p_fake": 0.007232763804495335,
+  "landmark_conf": 9.968925476074219,
+  "annotated": [],
+  "E_eyes": -0.6824190569895225,
+  "E_eyebrows": 0.03127765599032564,
+  "E_nose": -0.3116885890278265,
+  "E_mouth": -0.8908892621661674,
+  "E_skin": 0.15391937786025067
+ },
+ {
+  "image": "5_fs_0206.jpg",
+  "label": 0,
+  "p_fake": 0.014392334967851639,
+  "landmark_conf": 7.921835899353027,
+  "annotated": [],
+  "E_eyes": -1.1169735211925593,
+  "E_eyebrows": 0.09992290183531363,
+  "E_nose": -1.1017243197709343,
+  "E_mouth": -0.529351865936643,
+  "E_skin": 0.1911523750251604
+ },
+ {
+  "image": "5_fs_0208.jpg",
+  "label": 0,
+  "p_fake": 0.007937993854284286,
+  "landmark_conf": 11.576508522033691,
+  "annotated": [],
+  "E_eyes": -0.6881202416482572,
+  "E_eyebrows": -0.2691005973286709,
+  "E_nose": -0.8451808504445312,
+  "E_mouth": -1.2972161676416496,
+  "E_skin": 0.24352853326211002
+ },
+ {
+  "image": "5_fs_0210.jpg",
+  "label": 0,
+  "p_fake": 0.0009850081987679005,
+  "landmark_conf": 11.88278579711914,
+  "annotated": [],
+  "E_eyes": -0.16865408758768083,
+  "E_eyebrows": 0.60230547337752,
+  "E_nose": -0.911791119302992,
+  "E_mouth": -1.4953313470923741,
+  "E_skin": 0.2401181455207911
+ },
+ {
+  "image": "5_fs_0216.jpg",
+  "label": 0,
+  "p_fake": 0.0031236486975103617,
+  "landmark_conf": 8.40603256225586,
+  "annotated": [],
+  "E_eyes": 0.8917262992722274,
+  "E_eyebrows": -0.10445644588171228,
+  "E_nose": 0.3937669438313294,
+  "E_mouth": -1.9042171995256705,
+  "E_skin": 0.24101198732897616
+ },
+ {
+  "image": "5_fs_0217.jpg",
+  "label": 0,
+  "p_fake": 0.003429603762924671,
+  "landmark_conf": 9.393805503845215,
+  "annotated": [],
+  "E_eyes": -0.3591653985707613,
+  "E_eyebrows": -0.007254144847912432,
+  "E_nose": -0.19728698268282663,
+  "E_mouth": -1.0774360994800698,
+  "E_skin": 0.19314672629398044
+ },
+ {
+  "image": "5_fs_0218.jpg",
+  "label": 0,
+  "p_fake": 0.12168575078248978,
+  "landmark_conf": 9.692765235900879,
+  "annotated": [],
+  "E_eyes": 0.21381463266768494,
+  "E_eyebrows": 0.2558882373119704,
+  "E_nose": -0.17125183110779396,
+  "E_mouth": -1.488377220734387,
+  "E_skin": 0.07367676272443191
+ },
+ {
+  "image": "5_fs_0221.jpg",
+  "label": 0,
+  "p_fake": 0.001098731067031622,
+  "landmark_conf": 14.274184226989746,
+  "annotated": [],
+  "E_eyes": -0.48509184355727064,
+  "E_eyebrows": 0.44489491444382584,
+  "E_nose": -0.7966344449034187,
+  "E_mouth": -1.1374173269637573,
+  "E_skin": 0.22909379709340089
+ },
+ {
+  "image": "5_fs_0222.jpg",
+  "label": 0,
+  "p_fake": 0.029986506327986717,
+  "landmark_conf": 4.400090217590332,
+  "annotated": [],
+  "E_eyes": -0.21948008819139445,
+  "E_eyebrows": -0.05896615374227059,
+  "E_nose": -1.0857909687854643,
+  "E_mouth": -0.1944673344813404,
+  "E_skin": 0.14695995662302114
+ },
+ {
+  "image": "5_fs_0223.jpg",
+  "label": 0,
+  "p_fake": 0.0007437028689309955,
+  "landmark_conf": 9.42779541015625,
+  "annotated": [],
+  "E_eyes": 0.2760677611456622,
+  "E_eyebrows": 1.0072594258167602,
+  "E_nose": -0.774508866101858,
+  "E_mouth": -1.5279603608375518,
+  "E_skin": 0.20850959943624367
+ },
+ {
+  "image": "5_fs_0224.jpg",
+  "label": 0,
+  "p_fake": 0.034618839621543884,
+  "landmark_conf": 9.068373680114746,
+  "annotated": [],
+  "E_eyes": 0.3526597606596166,
+  "E_eyebrows": 0.7885357163594572,
+  "E_nose": -0.8607750820488892,
+  "E_mouth": -1.3174911308826562,
+  "E_skin": 0.10391798954542873
+ },
+ {
+  "image": "5_fs_0225.jpg",
+  "label": 0,
+  "p_fake": 0.0008693674462847412,
+  "landmark_conf": 14.890511512756348,
+  "annotated": [],
+  "E_eyes": -0.33805308068862294,
+  "E_eyebrows": 0.13275732996486714,
+  "E_nose": -0.9195630623795865,
+  "E_mouth": -1.433457735829221,
+  "E_skin": 0.195238541301188
+ },
+ {
+  "image": "5_fs_0227.jpg",
+  "label": 0,
+  "p_fake": 0.0010005044750869274,
+  "landmark_conf": 5.93826961517334,
+  "annotated": [],
+  "E_eyes": 0.5135032602708082,
+  "E_eyebrows": 0.9962126294276987,
+  "E_nose": -0.46099061509031203,
+  "E_mouth": -1.6983407842300144,
+  "E_skin": 0.17525829289321956
+ },
+ {
+  "image": "5_fs_0228.jpg",
+  "label": 0,
+  "p_fake": 0.07921033352613449,
+  "landmark_conf": 6.255470275878906,
+  "annotated": [],
+  "E_eyes": -0.8827307316608004,
+  "E_eyebrows": 1.3656511169701435,
+  "E_nose": -1.024758639883436,
+  "E_mouth": -0.93757024859748,
+  "E_skin": 0.09413204995193589
+ },
+ {
+  "image": "5_fs_0229.jpg",
+  "label": 0,
+  "p_fake": 0.0009850081987679005,
+  "landmark_conf": 5.913053512573242,
+  "annotated": [],
+  "E_eyes": -1.050337454770825,
+  "E_eyebrows": 0.2710020220637763,
+  "E_nose": 0.37355830204363166,
+  "E_mouth": -1.4570029757518095,
+  "E_skin": 0.1131533844268339
+ },
+ {
+  "image": "5_fs_0230.jpg",
+  "label": 0,
+  "p_fake": 0.024798160418868065,
+  "landmark_conf": 11.98989486694336,
+  "annotated": [],
+  "E_eyes": -0.7338557547414329,
+  "E_eyebrows": 0.19062394785761624,
+  "E_nose": -1.2168206260006185,
+  "E_mouth": -1.0267093207197884,
+  "E_skin": 0.24855465994923773
+ },
+ {
+  "image": "5_fs_0234.jpg",
+  "label": 0,
+  "p_fake": 0.0003199982747901231,
+  "landmark_conf": 10.720528602600098,
+  "annotated": [],
+  "E_eyes": -0.4014699970770115,
+  "E_eyebrows": -0.4351469738842647,
+  "E_nose": -1.326234038622305,
+  "E_mouth": 1.0909139138328459,
+  "E_skin": 0.14069418882999715
+ },
+ {
+  "image": "5_fs_0235.jpg",
+  "label": 0,
+  "p_fake": 7.254361116793007e-05,
+  "landmark_conf": 13.196599006652832,
+  "annotated": [],
+  "E_eyes": -0.004600665603055896,
+  "E_eyebrows": 0.2316740834176487,
+  "E_nose": -0.9773593801996254,
+  "E_mouth": -1.5240244986226017,
+  "E_skin": 0.24703767827178635
+ },
+ {
+  "image": "5_fs_0240.jpg",
+  "label": 0,
+  "p_fake": 0.0002611903182696551,
+  "landmark_conf": 10.232857704162598,
+  "annotated": [],
+  "E_eyes": -0.03506301566346108,
+  "E_eyebrows": 1.0574460486315307,
+  "E_nose": -0.8824453381970594,
+  "E_mouth": -1.5491635958748111,
+  "E_skin": 0.17657973849868902
+ },
+ {
+  "image": "5_fs_0242.jpg",
+  "label": 0,
+  "p_fake": 0.0014550628839060664,
+  "landmark_conf": 3.399585247039795,
+  "annotated": [],
+  "E_eyes": -0.5467284694623799,
+  "E_eyebrows": 0.2554084943115693,
+  "E_nose": -1.418859126490276,
+  "E_mouth": -0.6987964177113545,
+  "E_skin": 0.2520635009219311
+ },
+ {
+  "image": "5_fs_0246.jpg",
+  "label": 0,
+  "p_fake": 0.6395109295845032,
+  "landmark_conf": 13.801620483398438,
+  "annotated": [],
+  "E_eyes": -0.850501547888897,
+  "E_eyebrows": 0.5191679448520194,
+  "E_nose": -0.7250723517323567,
+  "E_mouth": -0.51000396549503,
+  "E_skin": 0.14393890410455237
+ },
+ {
+  "image": "5_fs_0247.jpg",
+  "label": 0,
+  "p_fake": 0.0005976693355478346,
+  "landmark_conf": 14.63964557647705,
+  "annotated": [],
+  "E_eyes": -0.3556932005108157,
+  "E_eyebrows": -0.008443819732648539,
+  "E_nose": -0.8134120474449245,
+  "E_mouth": -1.58125691737832,
+  "E_skin": 0.32188545459179885
+ },
+ {
+  "image": "5_fs_0251.jpg",
+  "label": 0,
+  "p_fake": 0.23757591843605042,
+  "landmark_conf": 4.7874650955200195,
+  "annotated": [],
+  "E_eyes": -0.6478670095591829,
+  "E_eyebrows": 0.0609107872911787,
+  "E_nose": -0.9843303767332595,
+  "E_mouth": -1.544248928923514,
+  "E_skin": 0.23424763648732988
+ },
+ {
+  "image": "5_fs_0255.jpg",
+  "label": 0,
+  "p_fake": 0.0015487611526623368,
+  "landmark_conf": 5.3294291496276855,
+  "annotated": [],
+  "E_eyes": 0.6203659596685892,
+  "E_eyebrows": 1.1544186196201112,
+  "E_nose": -0.7239907202358803,
+  "E_mouth": -1.585632947562798,
+  "E_skin": 0.1427472464656835
+ },
+ {
+  "image": "5_fs_0256.jpg",
+  "label": 0,
+  "p_fake": 0.005819960031658411,
+  "landmark_conf": 7.93721866607666,
+  "annotated": [],
+  "E_eyes": -1.2895125825501665,
+  "E_eyebrows": -0.04378782733438993,
+  "E_nose": -0.2777423644806286,
+  "E_mouth": -0.27525343721148693,
+  "E_skin": 0.09619360703158597
+ },
+ {
+  "image": "5_fs_0257.jpg",
+  "label": 0,
+  "p_fake": 0.6781138181686401,
+  "landmark_conf": 6.6134033203125,
+  "annotated": [],
+  "E_eyes": 0.08967363245730735,
+  "E_eyebrows": 0.10230669399733949,
+  "E_nose": -0.7847678607216071,
+  "E_mouth": -0.6151515980892884,
+  "E_skin": 0.10063112123118002
+ },
+ {
+  "image": "5_fs_0258.jpg",
+  "label": 0,
+  "p_fake": 0.0005357805639505386,
+  "landmark_conf": 18.986312866210938,
+  "annotated": [],
+  "E_eyes": -0.12634702054932018,
+  "E_eyebrows": 0.5623073236857744,
+  "E_nose": -1.2944875611959132,
+  "E_mouth": -1.792993590999986,
+  "E_skin": 0.27616084964348425
+ },
+ {
+  "image": "5_fs_0264.jpg",
+  "label": 0,
+  "p_fake": 0.07055959850549698,
+  "landmark_conf": 7.933976173400879,
+  "annotated": [],
+  "E_eyes": -0.4623940915398913,
+  "E_eyebrows": 0.24836301211542197,
+  "E_nose": -0.7597228817878592,
+  "E_mouth": -1.0131255124247927,
+  "E_skin": 0.16674534589997175
+ },
+ {
+  "image": "5_fs_0266.jpg",
+  "label": 0,
+  "p_fake": 0.00016865275392774493,
+  "landmark_conf": 8.613436698913574,
+  "annotated": [],
+  "E_eyes": 0.12587330925079152,
+  "E_eyebrows": 0.10978468613218977,
+  "E_nose": -1.0814936298354445,
+  "E_mouth": -1.0134298779964945,
+  "E_skin": 0.22365772967382466
+ },
+ {
+  "image": "5_fs_0268.jpg",
+  "label": 0,
+  "p_fake": 0.005220125894993544,
+  "landmark_conf": 14.797483444213867,
+  "annotated": [],
+  "E_eyes": -0.02513987789219412,
+  "E_eyebrows": 0.07416066492959335,
+  "E_nose": -1.379480373083249,
+  "E_mouth": 0.7442999379041062,
+  "E_skin": 0.09399380540531327
+ },
+ {
+  "image": "5_fs_0269.jpg",
+  "label": 0,
+  "p_fake": 0.002396730938926339,
+  "landmark_conf": 15.431588172912598,
+  "annotated": [],
+  "E_eyes": -1.1301728650880325,
+  "E_eyebrows": -0.6886470939738802,
+  "E_nose": 0.4740924221470953,
+  "E_mouth": -1.5216212112703487,
+  "E_skin": 0.2339536168955413
+ },
+ {
+  "image": "5_fs_0270.jpg",
+  "label": 0,
+  "p_fake": 0.0013250223128125072,
+  "landmark_conf": 14.098424911499023,
+  "annotated": [],
+  "E_eyes": -0.5557547515801272,
+  "E_eyebrows": 1.2641037861866118,
+  "E_nose": -1.0606124665653867,
+  "E_mouth": -0.9193971534824479,
+  "E_skin": 0.1404207603958955
+ },
+ {
+  "image": "5_fs_0273.jpg",
+  "label": 0,
+  "p_fake": 0.0006771942134946585,
+  "landmark_conf": 15.344316482543945,
+  "annotated": [],
+  "E_eyes": 0.153973220509234,
+  "E_eyebrows": 0.6554779553458668,
+  "E_nose": -0.6830608565362362,
+  "E_mouth": -1.7393073799049805,
+  "E_skin": 0.22244932868555536
+ },
+ {
+  "image": "5_fs_0274.jpg",
+  "label": 0,
+  "p_fake": 0.0008559006382711232,
+  "landmark_conf": 2.923488140106201,
+  "annotated": [],
+  "E_eyes": -1.2951579310450743,
+  "E_eyebrows": -0.0658572852294942,
+  "E_nose": -0.44515508247165875,
+  "E_mouth": -0.8188031650430493,
+  "E_skin": 0.1662596248374321
+ },
+ {
+  "image": "5_fs_0277.jpg",
+  "label": 0,
+  "p_fake": 0.0005976693355478346,
+  "landmark_conf": 12.342008590698242,
+  "annotated": [],
+  "E_eyes": 0.3288459760092183,
+  "E_eyebrows": 0.5012776261442293,
+  "E_nose": -1.4406888906863011,
+  "E_mouth": 0.22313785840901088,
+  "E_skin": 0.09147931227085494
+ },
+ {
+  "image": "5_fs_0280.jpg",
+  "label": 0,
+  "p_fake": 0.011508149094879627,
+  "landmark_conf": 7.022167682647705,
+  "annotated": [],
+  "E_eyes": -0.3777861904480558,
+  "E_eyebrows": 0.5038698734209244,
+  "E_nose": -0.8970915956379952,
+  "E_mouth": -1.1474152419461012,
+  "E_skin": 0.22135402529720874
+ },
+ {
+  "image": "5_fs_0283.jpg",
+  "label": 0,
+  "p_fake": 0.23440663516521454,
+  "landmark_conf": 11.88780689239502,
+  "annotated": [],
+  "E_eyes": 0.0012864769467387026,
+  "E_eyebrows": 0.5317295361229674,
+  "E_nose": -0.8492285430235709,
+  "E_mouth": -1.1581667397570343,
+  "E_skin": 0.15580880086492077
+ },
+ {
+  "image": "5_fs_0284.jpg",
+  "label": 0,
+  "p_fake": 0.0038244836032390594,
+  "landmark_conf": 11.569905281066895,
+  "annotated": [],
+  "E_eyes": -0.7843698819710657,
+  "E_eyebrows": -0.8904825627272757,
+  "E_nose": 0.7654420595237937,
+  "E_mouth": 0.34073822585144914,
+  "E_skin": 0.05097119174941141
+ },
+ {
+  "image": "5_fs_0285.jpg",
+  "label": 0,
+  "p_fake": 0.005469274241477251,
+  "landmark_conf": 14.276552200317383,
+  "annotated": [],
+  "E_eyes": -1.949738217044137,
+  "E_eyebrows": -0.5283654128009242,
+  "E_nose": -0.38107750287388226,
+  "E_mouth": 0.6641414962319188,
+  "E_skin": 0.10892256307319119
+ },
+ {
+  "image": "5_fs_0287.jpg",
+  "label": 0,
+  "p_fake": 0.010986942797899246,
+  "landmark_conf": 2.3393354415893555,
+  "annotated": [],
+  "E_eyes": -0.35023256962604216,
+  "E_eyebrows": 0.3194310842292381,
+  "E_nose": -1.4053992299307376,
+  "E_mouth": -1.0595535236532787,
+  "E_skin": 0.2702735037505701
+ },
+ {
+  "image": "5_fs_0289.jpg",
+  "label": 0,
+  "p_fake": 0.4172714352607727,
+  "landmark_conf": 11.781476020812988,
+  "annotated": [],
+  "E_eyes": -0.6294929515819475,
+  "E_eyebrows": 0.12820511692152015,
+  "E_nose": -0.5550397847346911,
+  "E_mouth": -1.5216097540673568,
+  "E_skin": 0.2012566094098261
+ },
+ {
+  "image": "5_fs_0291.jpg",
+  "label": 0,
+  "p_fake": 0.052618954330682755,
+  "landmark_conf": 11.462358474731445,
+  "annotated": [],
+  "E_eyes": -0.030031182637950883,
+  "E_eyebrows": 0.08806570365443403,
+  "E_nose": -0.27222276054954553,
+  "E_mouth": -1.9318466653143995,
+  "E_skin": 0.20793726030807047
+ },
+ {
+  "image": "5_fs_0293.jpg",
+  "label": 0,
+  "p_fake": 0.06052938848733902,
+  "landmark_conf": 12.817585945129395,
+  "annotated": [],
+  "E_eyes": -0.9485996675414938,
+  "E_eyebrows": 0.3443209087036557,
+  "E_nose": -0.7612685918901922,
+  "E_mouth": -0.28437438937542453,
+  "E_skin": 0.11824915938809322
+ },
+ {
+  "image": "5_fs_0295.jpg",
+  "label": 0,
+  "p_fake": 0.0061929901130497456,
+  "landmark_conf": 10.303178787231445,
+  "annotated": [],
+  "E_eyes": -1.35830139773068,
+  "E_eyebrows": -0.32485433064519764,
+  "E_nose": 0.08763117625700043,
+  "E_mouth": -0.6296326591691623,
+  "E_skin": 0.12154673095440346
+ },
+ {
+  "image": "5_fs_0297.jpg",
+  "label": 0,
+  "p_fake": 0.027169231325387955,
+  "landmark_conf": 11.04160213470459,
+  "annotated": [],
+  "E_eyes": -1.1567803702766688,
+  "E_eyebrows": -0.146327130789753,
+  "E_nose": -1.1334275580682254,
+  "E_mouth": 0.27837601819103214,
+  "E_skin": 0.21041252606445965
+ },
+ {
+  "image": "5_fs_0298.jpg",
+  "label": 0,
+  "p_fake": 0.05749328434467316,
+  "landmark_conf": 15.107611656188965,
+  "annotated": [],
+  "E_eyes": -1.0815003053476,
+  "E_eyebrows": -0.8791582888633884,
+  "E_nose": 0.7569010112558526,
+  "E_mouth": -0.4169332872171386,
+  "E_skin": 0.047438765096105937
+ },
+ {
+  "image": "5_fs_0299.jpg",
+  "label": 0,
+  "p_fake": 0.10894505679607391,
+  "landmark_conf": 4.928784370422363,
+  "annotated": [],
+  "E_eyes": 1.100475235390801,
+  "E_eyebrows": 0.6911524422586415,
+  "E_nose": -0.6422473271870323,
+  "E_mouth": -1.8580739226239757,
+  "E_skin": 0.11499853093748183
+ },
+ {
+  "image": "5_fs_0300.jpg",
+  "label": 0,
+  "p_fake": 0.5655387043952942,
+  "landmark_conf": 16.43975830078125,
+  "annotated": [],
+  "E_eyes": -1.3510617366748559,
+  "E_eyebrows": -0.043960791697792885,
+  "E_nose": -0.1296199187004177,
+  "E_mouth": -0.9956780067806726,
+  "E_skin": 0.19960988128546372
+ },
+ {
+  "image": "5_fs_0302.jpg",
+  "label": 0,
+  "p_fake": 0.33589524030685425,
+  "landmark_conf": 14.906413078308105,
+  "annotated": [],
+  "E_eyes": -0.22452909548819333,
+  "E_eyebrows": -0.32638674570399273,
+  "E_nose": -0.7197372239324761,
+  "E_mouth": -0.2518530815174553,
+  "E_skin": 0.165954619010395
+ },
+ {
+  "image": "5_fs_0303.jpg",
+  "label": 0,
+  "p_fake": 0.35042136907577515,
+  "landmark_conf": 14.831398010253906,
+  "annotated": [],
+  "E_eyes": -0.9194965280921588,
+  "E_eyebrows": 1.185255274523503,
+  "E_nose": -0.9281937198639288,
+  "E_mouth": -1.2447915885208791,
+  "E_skin": 0.18561462291619857
+ },
+ {
+  "image": "5_fs_0304.jpg",
+  "label": 0,
+  "p_fake": 0.14854057133197784,
+  "landmark_conf": 11.38467788696289,
+  "annotated": [],
+  "E_eyes": -1.1876839854671133,
+  "E_eyebrows": -0.46070143816676346,
+  "E_nose": -1.429373531098801,
+  "E_mouth": -0.49873231361296133,
+  "E_skin": 0.2757891760632098
+ },
+ {
+  "image": "5_fs_0307.jpg",
+  "label": 0,
+  "p_fake": 0.1937568634748459,
+  "landmark_conf": 11.327754974365234,
+  "annotated": [],
+  "E_eyes": -0.6201619495382381,
+  "E_eyebrows": -0.6213002100673317,
+  "E_nose": -1.135655900726459,
+  "E_mouth": -0.05920298993077568,
+  "E_skin": 0.2102474235057282
+ },
+ {
+  "image": "5_fs_0308.jpg",
+  "label": 0,
+  "p_fake": 0.021125193685293198,
+  "landmark_conf": 18.373571395874023,
+  "annotated": [],
+  "E_eyes": 0.00700830112073253,
+  "E_eyebrows": 0.746035185196308,
+  "E_nose": -1.4886875337563639,
+  "E_mouth": -0.9246300152295958,
+  "E_skin": 0.16468626611418627
+ },
+ {
+  "image": "5_fs_0310.jpg",
+  "label": 0,
+  "p_fake": 0.6557770371437073,
+  "landmark_conf": 5.849006652832031,
+  "annotated": [],
+  "E_eyes": -0.21687711309733326,
+  "E_eyebrows": 0.771544406511203,
+  "E_nose": -0.9443612276507589,
+  "E_mouth": -1.3638685553842183,
+  "E_skin": 0.24278422174383718
+ },
+ {
+  "image": "5_fs_0314.jpg",
+  "label": 0,
+  "p_fake": 0.0028449094388633966,
+  "landmark_conf": 12.128275871276855,
+  "annotated": [],
+  "E_eyes": 0.2747937427793985,
+  "E_eyebrows": 1.080168089225537,
+  "E_nose": -1.0926882517022156,
+  "E_mouth": -1.6315630959693297,
+  "E_skin": 0.18150487936994444
+ },
+ {
+  "image": "5_fs_0317.jpg",
+  "label": 0,
+  "p_fake": 0.014281935058534145,
+  "landmark_conf": 11.449346542358398,
+  "annotated": [],
+  "E_eyes": -0.05462833801263792,
+  "E_eyebrows": 1.2172870908860125,
+  "E_nose": -0.9195229807353549,
+  "E_mouth": -1.5460491751731695,
+  "E_skin": 0.11595835875599557
+ },
+ {
+  "image": "5_fs_0319.jpg",
+  "label": 0,
+  "p_fake": 0.7655933499336243,
+  "landmark_conf": 18.653162002563477,
+  "annotated": [],
+  "E_eyes": 0.483810294398615,
+  "E_eyebrows": 1.1146791326315433,
+  "E_nose": -1.0309908476937268,
+  "E_mouth": -1.6819907004693915,
+  "E_skin": 0.13365487774339746
+ },
+ {
+  "image": "5_fs_0324.jpg",
+  "label": 0,
+  "p_fake": 0.020964240655303,
+  "landmark_conf": 8.751731872558594,
+  "annotated": [],
+  "E_eyes": -0.6729597327906057,
+  "E_eyebrows": -0.2455906847690073,
+  "E_nose": -0.13286436472878319,
+  "E_mouth": -0.8776677229101617,
+  "E_skin": 0.15132471075983503
+ },
+ {
+  "image": "5_fs_0326.jpg",
+  "label": 0,
+  "p_fake": 0.001151399570517242,
+  "landmark_conf": 10.354463577270508,
+  "annotated": [],
+  "E_eyes": -0.3951076458549524,
+  "E_eyebrows": 0.05204633098739432,
+  "E_nose": -1.4469654610347635,
+  "E_mouth": -0.8584224684756712,
+  "E_skin": 0.25021667008889725
+ },
+ {
+  "image": "5_fs_0327.jpg",
+  "label": 0,
+  "p_fake": 0.007937993854284286,
+  "landmark_conf": 16.57006072998047,
+  "annotated": [],
+  "E_eyes": 0.6436917789347228,
+  "E_eyebrows": 0.26679903545525757,
+  "E_nose": -1.1304102688673474,
+  "E_mouth": -0.8636105413132433,
+  "E_skin": 0.2559482301921118
+ },
+ {
+  "image": "5_fs_0329.jpg",
+  "label": 0,
+  "p_fake": 0.11124120652675629,
+  "landmark_conf": 10.395282745361328,
+  "annotated": [],
+  "E_eyes": -0.5660688310445641,
+  "E_eyebrows": 1.1582295595896357,
+  "E_nose": -0.4849670020649954,
+  "E_mouth": -1.1899213394807684,
+  "E_skin": 0.046957480241601714
+ },
+ {
+  "image": "5_fs_0332.jpg",
+  "label": 0,
+  "p_fake": 0.957912266254425,
+  "landmark_conf": 13.383048057556152,
+  "annotated": [],
+  "E_eyes": 0.541063834651563,
+  "E_eyebrows": 0.5494604886219228,
+  "E_nose": -1.149683627769933,
+  "E_mouth": -1.586761036600251,
+  "E_skin": 0.2401960997885987
+ },
+ {
+  "image": "5_fs_0336.jpg",
+  "label": 0,
+  "p_fake": 0.9492946267127991,
+  "landmark_conf": 6.527575492858887,
+  "annotated": [],
+  "E_eyes": -0.4117718454113089,
+  "E_eyebrows": 0.09759626654761183,
+  "E_nose": 0.3218757525348,
+  "E_mouth": -1.2607905575697969,
+  "E_skin": 0.05240005545648486
+ },
+ {
+  "image": "5_fs_0337.jpg",
+  "label": 0,
+  "p_fake": 0.0427221953868866,
+  "landmark_conf": 14.326125144958496,
+  "annotated": [],
+  "E_eyes": 0.49379387232004607,
+  "E_eyebrows": 0.3779516835204412,
+  "E_nose": -1.2797836945224008,
+  "E_mouth": -1.487907120420734,
+  "E_skin": 0.22233364694938926
+ },
+ {
+  "image": "5_fs_0338.jpg",
+  "label": 0,
+  "p_fake": 0.0009697519708424807,
+  "landmark_conf": 5.987619400024414,
+  "annotated": [],
+  "E_eyes": 0.41956160624834904,
+  "E_eyebrows": -0.8690788982696248,
+  "E_nose": -0.1302581123703813,
+  "E_mouth": -0.571301514413965,
+  "E_skin": 0.11622838267106786
+ },
+ {
+  "image": "5_fs_0341.jpg",
+  "label": 0,
+  "p_fake": 0.9669140577316284,
+  "landmark_conf": 8.482232093811035,
+  "annotated": [],
+  "E_eyes": 0.7460674376529701,
+  "E_eyebrows": 0.3806181518180322,
+  "E_nose": -0.8705711492896222,
+  "E_mouth": -1.6887058235495056,
+  "E_skin": 0.10291197682016451
+ },
+ {
+  "image": "5_fs_0342.jpg",
+  "label": 0,
+  "p_fake": 0.03210070729255676,
+  "landmark_conf": 10.720871925354004,
+  "annotated": [],
+  "E_eyes": -0.028009145376072294,
+  "E_eyebrows": -0.12890660148745503,
+  "E_nose": -0.7210285140439479,
+  "E_mouth": 0.15654500981715327,
+  "E_skin": 0.09119826447351846
+ },
+ {
+  "image": "5_fs_0344.jpg",
+  "label": 0,
+  "p_fake": 0.006388320587575436,
+  "landmark_conf": 8.266509056091309,
+  "annotated": [],
+  "E_eyes": -1.9137142362585244,
+  "E_eyebrows": -0.9732673171657521,
+  "E_nose": -0.12616958830422098,
+  "E_mouth": 0.26266603145169826,
+  "E_skin": 0.1626635082956394
+ },
+ {
+  "image": "5_fs_0346.jpg",
+  "label": 0,
+  "p_fake": 0.42250463366508484,
+  "landmark_conf": 12.603568077087402,
+  "annotated": [],
+  "E_eyes": -0.5680555118667515,
+  "E_eyebrows": 0.28586595019836436,
+  "E_nose": -0.9170271823419095,
+  "E_mouth": -0.7335361816855541,
+  "E_skin": 0.18683846932340684
+ },
+ {
+  "image": "5_fs_0347.jpg",
+  "label": 0,
+  "p_fake": 0.0443485826253891,
+  "landmark_conf": 14.415968894958496,
+  "annotated": [],
+  "E_eyes": -0.6991128864506027,
+  "E_eyebrows": -0.17675098443236653,
+  "E_nose": -0.7656041654569522,
+  "E_mouth": 0.1713449494520916,
+  "E_skin": 0.08891075302225253
+ },
+ {
+  "image": "5_fs_0351.jpg",
+  "label": 0,
+  "p_fake": 0.06705628335475922,
+  "landmark_conf": 14.33203411102295,
+  "annotated": [],
+  "E_eyes": -0.38737093931689276,
+  "E_eyebrows": -0.1762684005127861,
+  "E_nose": 0.027747108464431815,
+  "E_mouth": -0.7989943383010735,
+  "E_skin": 0.093763279853178
+ },
+ {
+  "image": "5_fs_0352.jpg",
+  "label": 0,
+  "p_fake": 7.889262633398175e-06,
+  "landmark_conf": 13.83737850189209,
+  "annotated": [],
+  "E_eyes": -0.6618620482062932,
+  "E_eyebrows": -0.09275506226478145,
+  "E_nose": -1.4714711472265851,
+  "E_mouth": -0.754187400250485,
+  "E_skin": 0.28895006274954604
+ },
+ {
+  "image": "5_fs_0354.jpg",
+  "label": 0,
+  "p_fake": 0.003027835162356496,
+  "landmark_conf": 17.119766235351562,
+  "annotated": [],
+  "E_eyes": -0.8853491883439513,
+  "E_eyebrows": 0.5665267593439404,
+  "E_nose": -0.479362144316054,
+  "E_mouth": -0.8340724781584156,
+  "E_skin": 0.09453500088371161
+ },
+ {
+  "image": "5_fs_0356.jpg",
+  "label": 0,
+  "p_fake": 0.1795305609703064,
+  "landmark_conf": 9.39995288848877,
+  "annotated": [],
+  "E_eyes": -0.17662079985533433,
+  "E_eyebrows": 0.09278564793229427,
+  "E_nose": -1.0615809809408425,
+  "E_mouth": 0.4561357663744309,
+  "E_skin": 0.10282929450744897
+ }
+]

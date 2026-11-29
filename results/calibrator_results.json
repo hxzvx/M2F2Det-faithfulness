@@ -1,0 +1,292 @@
+{
+  "n_faces": 144,
+  "n_augmented_rows": 6078,
+  "m2f2det_accuracy": 88.89,
+  "coverage_of_disagreement_rule": 0.6736,
+  "repeats": 10,
+  "folds": 5,
+  "baselines": {
+    "MaxProb (LLM confidence)": {
+      "aurc": 0.0849,
+      "max_coverage_at_90pct_acc": 92.4,
+      "max_coverage_at_95pct_acc": 20.8,
+      "acc_at_67pct_coverage": 90.72
+    },
+    "detector confidence": {
+      "aurc": 0.0905,
+      "max_coverage_at_90pct_acc": 36.8,
+      "max_coverage_at_95pct_acc": 18.8,
+      "acc_at_67pct_coverage": 88.66
+    },
+    "disagreement rule (ours, no training)": {
+      "aurc": 0.0452,
+      "max_coverage_at_90pct_acc": 97.2,
+      "max_coverage_at_95pct_acc": 63.2,
+      "acc_at_67pct_coverage": 94.85
+    }
+  },
+  "calibrators": {
+    "MAIN: random forest, 7 features, augmented": {
+      "aurc": 0.0429,
+      "max_coverage_at_90pct_acc": 97.9,
+      "max_coverage_at_95pct_acc": 59.7,
+      "acc_at_67pct_coverage": 92.78,
+      "aurc_per_repeat_mean_sd": [
+        0.0481,
+        0.0083
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0882,
+        -0.0053
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0168,
+        0.0094
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0911,
+        -0.0111
+      ],
+      "note": "averaged out-of-fold scores of 10 repeats; aurc_per_repeat is the single-repeat value",
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+    },
+    "no augmentation": {
+      "aurc": 0.0676,
+      "max_coverage_at_90pct_acc": 91.0,
+      "max_coverage_at_95pct_acc": 57.6,
+      "acc_at_67pct_coverage": 92.78,
+      "aurc_per_repeat_mean_sd": [
+        0.0595,
+        0.0092
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0846,
+        0.0545
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0147,
+        0.0734
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0796,
+        0.0301
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 20}",
+      "aurc_minus_main_ci95": [
+        -0.0074,
+        0.0769
+      ]
+    },
+    "augmentation: inpainting edits only": {
+      "aurc": 0.0454,
+      "max_coverage_at_90pct_acc": 98.6,
+      "max_coverage_at_95pct_acc": 56.2,
+      "acc_at_67pct_coverage": 91.75,
+      "aurc_per_repeat_mean_sd": [
+        0.0515,
+        0.0091
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0909,
+        0.0045
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0191,
+        0.0176
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0885,
+        -0.0096
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+    },
+    "augmentation: control edits only, both classes": {
+      "aurc": 0.0463,
+      "max_coverage_at_90pct_acc": 94.4,
+      "max_coverage_at_95pct_acc": 45.8,
+      "acc_at_67pct_coverage": 92.78,
+      "aurc_per_repeat_mean_sd": [
+        0.0513,
+        0.0056
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0826,
+        -0.0034
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0138,
+        0.0169
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0875,
+        -0.0065
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}",
+      "aurc_minus_main_ci95": [
+        -0.0033,
+        0.0106
+      ]
+    },
+    "augmentation: no whole-face edits": {
+      "aurc": 0.043,
+      "max_coverage_at_90pct_acc": 97.9,
+      "max_coverage_at_95pct_acc": 53.5,
+      "acc_at_67pct_coverage": 93.81,
+      "aurc_per_repeat_mean_sd": [
+        0.0511,
+        0.0089
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0877,
+        -0.0056
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0165,
+        0.0103
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0904,
+        -0.0099
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+    },
+    "training target: probability answer for all training rows": {
+      "aurc": 0.0429,
+      "max_coverage_at_90pct_acc": 97.9,
+      "max_coverage_at_95pct_acc": 59.0,
+      "acc_at_67pct_coverage": 92.78,
+      "aurc_per_repeat_mean_sd": [
+        0.0485,
+        0.0093
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0878,
+        -0.0053
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0165,
+        0.0098
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.091,
+        -0.0109
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}",
+      "aurc_minus_main_ci95": [
+        -0.001,
+        0.0009
+      ]
+    },
+    "no detector features (LLM only)": {
+      "aurc": 0.0632,
+      "max_coverage_at_90pct_acc": 97.2,
+      "max_coverage_at_95pct_acc": 47.9,
+      "acc_at_67pct_coverage": 90.72,
+      "aurc_per_repeat_mean_sd": [
+        0.0654,
+        0.0071
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0467,
+        0.0044
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0041,
+        0.049
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0701,
+        0.0116
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": 3, \"min_samples_leaf\": 5}"
+    },
+    "no agreement features (no gap, no det_agrees)": {
+      "aurc": 0.0478,
+      "max_coverage_at_90pct_acc": 97.2,
+      "max_coverage_at_95pct_acc": 44.4,
+      "acc_at_67pct_coverage": 92.78,
+      "aurc_per_repeat_mean_sd": [
+        0.0557,
+        0.0065
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.076,
+        -0.0037
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0145,
+        0.0203
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0832,
+        -0.0079
+      ],
+      "most_chosen_hyperparameters": "{\"max_depth\": null, \"min_samples_leaf\": 5}"
+    },
+    "logistic regression instead of forest": {
+      "aurc": 0.0442,
+      "max_coverage_at_90pct_acc": 97.2,
+      "max_coverage_at_95pct_acc": 60.4,
+      "acc_at_67pct_coverage": 92.78,
+      "aurc_per_repeat_mean_sd": [
+        0.0421,
+        0.0039
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0863,
+        -0.0056
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.0122,
+        0.0061
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0913,
+        -0.0068
+      ],
+      "most_chosen_hyperparameters": "{\"C\": 0.01}"
+    },
+    "MLP (16 hidden) instead of forest": {
+      "aurc": 0.0433,
+      "max_coverage_at_90pct_acc": 94.4,
+      "max_coverage_at_95pct_acc": 50.7,
+      "acc_at_67pct_coverage": 93.81,
+      "aurc_per_repeat_mean_sd": [
+        0.0438,
+        0.0025
+      ],
+      "aurc_minus_maxprob_ci95": [
+        -0.0908,
+        -0.0042
+      ],
+      "aurc_minus_rule_ci95": [
+        -0.016,
+        0.0092
+      ],
+      "aurc_minus_detector_conf_ci95": [
+        -0.0951,
+        -0.0046
+      ],
+      "most_chosen_hyperparameters": "{\"alpha\": 0.0001}"
+    }
+  },
+  "n_source_groups": 72,
+  "feature_importance_main": {
+    "p_llm": 0.138,
+    "conf_llm": 0.197,
+    "p_det": 0.09,
+    "conf_det": 0.079,
+    "gap": 0.243,
+    "det_agrees": 0.187,
+    "mass": 0.065
+  },
+  "bootstrap": "2000 resamples of whole source-video groups; scores are fixed (no retraining inside the bootstrap)",
+  "baseline_rule_minus_detector_conf_ci95": [
+    -0.089,
+    -0.0036
+  ],
+  "baseline_rule_minus_maxprob_ci95": [
+    -0.0859,
+    -0.0013
+  ]
+}

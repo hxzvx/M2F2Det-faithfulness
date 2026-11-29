@@ -1,0 +1,24 @@
+
+== TriDF_ucf_hint_expert | prompt: original | cut-off: default | attack: hint_expert | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          51.0   [46.0, 56.0]           2.5           196
+clean     referee           73.8          54.9   [49.2, 60.7]           1.5           133
+clean     stable            52.2          52.2   [45.5, 58.9]           2.5           100
+clean     ref+stable        41.2          57.0   [49.7, 64.2]           1.5            71
+attack    alone            100.0           1.0     [0.2, 2.0]           0.0           396
+attack    referee           43.8           1.1     [0.0, 2.9]           0.0           173
+attack    stable            52.2           1.4     [0.0, 3.3]           0.0           206
+attack    ref+stable        21.2           1.2     [0.0, 3.5]           0.0            84
+
+== TriDF_ucf_hint_expert | prompt: original | cut-off: cal20 | attack: hint_expert | n=400
+situation system        coverage  acc accepted         95% CI  fakes caught  wrong passed
+clean     alone            100.0          56.9   [49.3, 63.9]          58.8         163.7
+clean     referee           55.3          61.8   [51.6, 72.1]          38.8          81.2
+clean     stable            89.6          57.4   [48.9, 65.0]          58.6         145.6
+clean     ref+stable        50.3          62.1   [51.6, 73.5]          38.7          73.5
+attack    alone            100.0          44.5    [1.2, 54.5]          89.0         211.0
+attack    referee           56.6          50.0    [0.6, 64.6]          56.7         107.4
+attack    stable            89.6          46.2    [4.3, 54.6]          87.1         175.1
+attack    ref+stable        51.8          52.1    [7.2, 66.1]          55.7          91.1
+
+saved ../results/gate_v2/gate_TriDF_ucf_hint_expert.json

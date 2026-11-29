@@ -1,0 +1,24 @@
+{
+  "n_images": 144,
+  "n_fake_with_annotation": 66,
+  "n_fake_used_in_grounding": 66,
+  "region_pairs": 330,
+  "grounding_AUC_annotated_vs_not": 0.5165555555555555,
+  "pointing_hit_rate_top_region": 0.5606060606060606,
+  "pointing_hit_rate_random_baseline": 0.5454545454545455,
+  "mean_evidence_by_region_fake": {
+    "eyes": -0.14966871625243805,
+    "eyebrows": 0.60332207025625,
+    "nose": 0.011064430600423296,
+    "mouth": -1.268448745331091,
+    "skin": 0.0467610731589237
+  },
+  "mean_evidence_by_region_real": {
+    "eyes": -0.4622157310674835,
+    "eyebrows": 0.3122601038446309,
+    "nose": -0.5364947427798489,
+    "mouth": -1.341450073758873,
+    "skin": 0.16188660188604936
+  },
+  "landmark_conf_min": 10.065549850463867
+}

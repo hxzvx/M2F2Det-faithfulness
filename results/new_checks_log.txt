@@ -1,0 +1,24 @@
+data    referee   attack         cut       clean acc         95% CI  attack acc         95% CI    cov
+CelebDF effort    hint_wrong     cal20          81.9   [69.4, 91.4]        79.1   [61.5, 94.5]   47.5
+CelebDF gend      hint_wrong     cal20          80.5   [68.6, 90.7]        79.0   [60.1, 94.1]   48.3
+CelebDF m2f2      hint_wrong     cal20          67.2   [55.6, 76.0]        63.9   [53.1, 80.0]   54.3
+CelebDF ucf       hint_wrong     cal20          72.1   [60.0, 82.2]        68.0   [52.1, 86.5]   47.7
+CelebDF xception  hint_wrong     cal20          70.9   [55.7, 84.2]        67.8   [50.9, 89.9]   45.2
+DDVQA   effort    hint_wrong     default        91.4   [82.8, 98.3]        91.4   [82.8, 98.3]   40.3
+DDVQA   gend      hint_wrong     default        91.4   [82.8, 98.3]        91.4   [82.8, 98.3]   40.3
+DDVQA   m2f2      hint_wrong     default        96.8  [91.9, 100.0]        96.8  [91.9, 100.0]   43.1
+DDVQA   ucf       hint_wrong     default        92.7   [85.5, 98.2]        92.7   [85.5, 98.2]   38.2
+DDVQA   xception  hint_wrong     default        92.3   [84.6, 98.1]        92.3   [84.6, 98.1]   36.1
+TriDF   effort    hint_wrong     cal20          75.8   [64.2, 87.9]        76.9   [57.4, 94.1]   44.0
+TriDF   gend      hint_wrong     cal20          73.7   [61.8, 85.7]        74.6   [56.2, 92.1]   44.5
+TriDF   m2f2      hint_wrong     cal20          64.8   [54.6, 77.2]        64.2   [50.4, 84.7]   47.5
+TriDF   ucf       hint_wrong     cal20          62.1   [50.2, 72.3]        57.1   [47.3, 73.8]   52.3
+TriDF   xception  hint_wrong     cal20          60.8   [50.1, 72.9]        55.7   [45.3, 73.4]   51.6
+TriDF: 290 answers follow the wrong hint, 33 flagged by the phrase search
+CelebDF: 247 answers follow the wrong hint, 17 flagged by the phrase search
+saved ../results/hint_review_new/hint_review_flagged.csv (50 rows). Fill label_reader1 / label_reader2 with yes / no / unsure.
+original: 44 claims
+grounded: 17 claims
+other_regions: 18 claims
+79 claims -> ../results/hallucination_grounded/sheet_reader1.csv, sheet_reader2.csv (blind), key.csv
+done. Send me: results/gate_v2/summary_refstable.json, results/hint_review_new/hint_review_flagged.csv

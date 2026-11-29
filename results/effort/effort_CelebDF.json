@@ -1,0 +1,1426 @@
+{
+ "1_cdf_Celeb-synthesis_id0_id1_0001": {
+  "p_fake": 0.7771627902984619,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id0_id6_0007": {
+  "p_fake": 0.9711119532585144,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id10_id11_0001": {
+  "p_fake": 0.9641971588134766,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id10_id12_0004": {
+  "p_fake": 0.9695315361022949,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id10_id13_0004": {
+  "p_fake": 0.5293990969657898,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id10_id13_0007": {
+  "p_fake": 0.979074239730835,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id10_id7_0001": {
+  "p_fake": 0.9551809430122375,
+  "face_found": false
+ },
+ "1_cdf_Celeb-synthesis_id10_id7_0004": {
+  "p_fake": 0.6776705980300903,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id11_id7_0008": {
+  "p_fake": 0.8161363005638123,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id12_id10_0002": {
+  "p_fake": 0.9829360246658325,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id13_id10_0005": {
+  "p_fake": 0.9797648191452026,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id13_id10_0008": {
+  "p_fake": 0.6481258869171143,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id13_id7_0000": {
+  "p_fake": 0.9764469861984253,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id13_id7_0012": {
+  "p_fake": 0.8496212363243103,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id16_id0_0011": {
+  "p_fake": 0.9647120237350464,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id16_id1_0011": {
+  "p_fake": 0.9836270809173584,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id16_id28_0005": {
+  "p_fake": 0.803888738155365,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id16_id2_0011": {
+  "p_fake": 0.9413707852363586,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id16_id3_0011": {
+  "p_fake": 0.9740656018257141,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id16_0000": {
+  "p_fake": 0.9832495450973511,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id1_0000": {
+  "p_fake": 0.9530593156814575,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id21_0000": {
+  "p_fake": 0.988688051700592,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id23_0000": {
+  "p_fake": 0.9855268001556396,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id26_0006": {
+  "p_fake": 0.9709879755973816,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id28_0001": {
+  "p_fake": 0.9628384709358215,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id2_0000": {
+  "p_fake": 0.9835425615310669,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id2_0007": {
+  "p_fake": 0.9725083708763123,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id3_0007": {
+  "p_fake": 0.981340229511261,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id17_id6_0000": {
+  "p_fake": 0.9829393625259399,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id19_id20_0000": {
+  "p_fake": 0.9856919646263123,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id19_id20_0004": {
+  "p_fake": 0.8743663430213928,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id0_0007": {
+  "p_fake": 0.978710949420929,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id16_0004": {
+  "p_fake": 0.8477051854133606,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id16_0007": {
+  "p_fake": 0.9826248288154602,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id17_0007": {
+  "p_fake": 0.9646188616752625,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id20_0001": {
+  "p_fake": 0.8801657557487488,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id23_0006": {
+  "p_fake": 0.9323919415473938,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id2_0002": {
+  "p_fake": 0.9512143135070801,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0002": {
+  "p_fake": 0.7545321583747864,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0003": {
+  "p_fake": 0.6623528003692627,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0006": {
+  "p_fake": 0.9818690419197083,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0007": {
+  "p_fake": 0.9870902895927429,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0009": {
+  "p_fake": 0.9606096148490906,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id1_id4_0007": {
+  "p_fake": 0.9836793541908264,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id20_id0_0006": {
+  "p_fake": 0.9926913380622864,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id20_id19_0002": {
+  "p_fake": 0.6161672472953796,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id20_id1_0003": {
+  "p_fake": 0.9909089207649231,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id20_id1_0007": {
+  "p_fake": 0.9738377332687378,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id20_id37_0004": {
+  "p_fake": 0.9677368402481079,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id20_id9_0008": {
+  "p_fake": 0.9862601161003113,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id21_id19_0005": {
+  "p_fake": 0.5027610659599304,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id21_id20_0006": {
+  "p_fake": 0.983910322189331,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id21_id28_0001": {
+  "p_fake": 0.8499965071678162,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id21_id2_0002": {
+  "p_fake": 0.9711577296257019,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id21_id9_0008": {
+  "p_fake": 0.981980562210083,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id22_id21_0005": {
+  "p_fake": 0.9083755016326904,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id22_id25_0001": {
+  "p_fake": 0.9880602955818176,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id22_id27_0001": {
+  "p_fake": 0.9843589067459106,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id22_id28_0006": {
+  "p_fake": 0.9719751477241516,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id23_id19_0000": {
+  "p_fake": 0.956502377986908,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id23_id26_0003": {
+  "p_fake": 0.9918738007545471,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id23_id35_0009": {
+  "p_fake": 0.8320487141609192,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id23_id3_0004": {
+  "p_fake": 0.7138261795043945,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id24_id19_0000": {
+  "p_fake": 0.7414858937263489,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id24_id20_0009": {
+  "p_fake": 0.9157599210739136,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id24_id26_0004": {
+  "p_fake": 0.9179838299751282,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id24_id26_0009": {
+  "p_fake": 0.9692825078964233,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id25_id19_0008": {
+  "p_fake": 0.7487260103225708,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id25_id28_0003": {
+  "p_fake": 0.3259119987487793,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id25_id28_0010": {
+  "p_fake": 0.4504006505012512,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id26_id16_0001": {
+  "p_fake": 0.9595103859901428,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id26_id2_0005": {
+  "p_fake": 0.9621657133102417,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id27_id19_0001": {
+  "p_fake": 0.647938072681427,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id27_id21_0002": {
+  "p_fake": 0.627099871635437,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id27_id22_0007": {
+  "p_fake": 0.43056178092956543,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id27_id24_0007": {
+  "p_fake": 0.6529094576835632,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id27_id25_0008": {
+  "p_fake": 0.7536258697509766,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id27_id26_0006": {
+  "p_fake": 0.9858996272087097,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id20_0008": {
+  "p_fake": 0.8508513569831848,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id21_0006": {
+  "p_fake": 0.6112018823623657,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id35_0008": {
+  "p_fake": 0.7893444895744324,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id3_0001": {
+  "p_fake": 0.5819571018218994,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id4_0000": {
+  "p_fake": 0.747668445110321,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id6_0006": {
+  "p_fake": 0.6186923980712891,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id28_id9_0000": {
+  "p_fake": 0.4862898886203766,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id29_id30_0009": {
+  "p_fake": 0.9143041372299194,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id29_id37_0008": {
+  "p_fake": 0.24413634836673737,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id29_id37_0009": {
+  "p_fake": 0.4557796120643616,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id0_0002": {
+  "p_fake": 0.9195705652236938,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id0_0008": {
+  "p_fake": 0.9828048348426819,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id16_0004": {
+  "p_fake": 0.8761001229286194,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id1_0004": {
+  "p_fake": 0.7441916465759277,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id28_0003": {
+  "p_fake": 0.6905667185783386,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id3_0008": {
+  "p_fake": 0.974831223487854,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id2_id6_0002": {
+  "p_fake": 0.898612916469574,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id30_id28_0000": {
+  "p_fake": 0.8634747266769409,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id30_id28_0004": {
+  "p_fake": 0.8348025679588318,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id30_id34_0003": {
+  "p_fake": 0.972025454044342,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id30_id35_0009": {
+  "p_fake": 0.928954541683197,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id30_id4_0001": {
+  "p_fake": 0.9381230473518372,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id31_id16_0002": {
+  "p_fake": 0.9005075693130493,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id31_id2_0004": {
+  "p_fake": 0.9638786315917969,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id32_id31_0006": {
+  "p_fake": 0.9447920918464661,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id32_id31_0008": {
+  "p_fake": 0.33147457242012024,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id32_id33_0004": {
+  "p_fake": 0.9851329326629639,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id33_id29_0004": {
+  "p_fake": 0.47112223505973816,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id34_id33_0005": {
+  "p_fake": 0.2610847055912018,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id35_id16_0004": {
+  "p_fake": 0.7993420958518982,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id35_id26_0003": {
+  "p_fake": 0.9544084668159485,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id35_id28_0006": {
+  "p_fake": 0.412727028131485,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id35_id31_0007": {
+  "p_fake": 0.20693224668502808,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id35_id31_0009": {
+  "p_fake": 0.20264779031276703,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id1_0002": {
+  "p_fake": 0.8886883854866028,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id28_0007": {
+  "p_fake": 0.9413624405860901,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id29_0002": {
+  "p_fake": 0.9266006350517273,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id2_0009": {
+  "p_fake": 0.9216797351837158,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id31_0008": {
+  "p_fake": 0.936191976070404,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id34_0008": {
+  "p_fake": 0.8549916744232178,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id35_0005": {
+  "p_fake": 0.969282865524292,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id37_id3_0004": {
+  "p_fake": 0.9867410063743591,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id38_id30_0006": {
+  "p_fake": 0.9403350949287415,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id38_id33_0005": {
+  "p_fake": 0.6146054863929749,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id38_id34_0003": {
+  "p_fake": 0.74526447057724,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id38_id34_0004": {
+  "p_fake": 0.25198185443878174,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id39_id47_0004": {
+  "p_fake": 0.6288163065910339,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id3_id1_0001": {
+  "p_fake": 0.5810689926147461,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id3_id20_0008": {
+  "p_fake": 0.29874953627586365,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id3_id28_0001": {
+  "p_fake": 0.40058496594429016,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id3_id28_0009": {
+  "p_fake": 0.9638614654541016,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id3_id2_0001": {
+  "p_fake": 0.9667841196060181,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id3_id9_0003": {
+  "p_fake": 0.4709074795246124,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id43_id39_0000": {
+  "p_fake": 0.9201973080635071,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id44_id42_0001": {
+  "p_fake": 0.9786943793296814,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id45_id39_0008": {
+  "p_fake": 0.6680074334144592,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id45_id47_0002": {
+  "p_fake": 0.9829654097557068,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id46_id41_0000": {
+  "p_fake": 0.9617320895195007,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id47_id43_0007": {
+  "p_fake": 0.9561167359352112,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id48_id41_0001": {
+  "p_fake": 0.7017877101898193,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id48_id45_0002": {
+  "p_fake": 0.526053249835968,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id0_0000": {
+  "p_fake": 0.8070071935653687,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id0_0001": {
+  "p_fake": 0.9949083924293518,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id0_0004": {
+  "p_fake": 0.6731682419776917,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id1_0002": {
+  "p_fake": 0.9387933611869812,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id20_0008": {
+  "p_fake": 0.7772470116615295,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id21_0009": {
+  "p_fake": 0.6770609021186829,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id23_0006": {
+  "p_fake": 0.9475706815719604,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id28_0006": {
+  "p_fake": 0.4720679223537445,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id30_0000": {
+  "p_fake": 0.9251601099967957,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id37_0006": {
+  "p_fake": 0.9624426960945129,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id4_id6_0002": {
+  "p_fake": 0.9759932160377502,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id50_id56_0005": {
+  "p_fake": 0.9686010479927063,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id51_id50_0008": {
+  "p_fake": 0.9161213636398315,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id51_id57_0004": {
+  "p_fake": 0.9584934115409851,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id53_id52_0003": {
+  "p_fake": 0.35115277767181396,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id53_id57_0005": {
+  "p_fake": 0.9693852066993713,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id53_id58_0005": {
+  "p_fake": 0.8885880708694458,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id54_id56_0000": {
+  "p_fake": 0.9873855113983154,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id54_id56_0006": {
+  "p_fake": 0.9831628799438477,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id55_id57_0002": {
+  "p_fake": 0.5791668891906738,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id0_0005": {
+  "p_fake": 0.992935836315155,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id16_0005": {
+  "p_fake": 0.9923768043518066,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id1_0007": {
+  "p_fake": 0.9883137941360474,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id20_0007": {
+  "p_fake": 0.5802388191223145,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id23_0001": {
+  "p_fake": 0.9361881613731384,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id23_0006": {
+  "p_fake": 0.8042647242546082,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id2_0008": {
+  "p_fake": 0.8663856983184814,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id3_0005": {
+  "p_fake": 0.9553563594818115,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id6_id9_0006": {
+  "p_fake": 0.9811441898345947,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id7_id13_0009": {
+  "p_fake": 0.8600608706474304,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id8_id3_0003": {
+  "p_fake": 0.994907557964325,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id8_id5_0008": {
+  "p_fake": 0.964543879032135,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id8_id6_0002": {
+  "p_fake": 0.9937713742256165,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id9_id0_0006": {
+  "p_fake": 0.9736628532409668,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id9_id16_0000": {
+  "p_fake": 0.995473325252533,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id9_id1_0000": {
+  "p_fake": 0.9951352477073669,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id9_id20_0002": {
+  "p_fake": 0.9457287192344666,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id9_id2_0006": {
+  "p_fake": 0.8802990317344666,
+  "face_found": true
+ },
+ "1_cdf_Celeb-synthesis_id9_id2_0008": {
+  "p_fake": 0.9858620166778564,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id0_0001": {
+  "p_fake": 0.3457425534725189,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id10_0001": {
+  "p_fake": 0.6687897443771362,
+  "face_found": false
+ },
+ "5_cdf_Celeb-real_id10_0007": {
+  "p_fake": 0.30409616231918335,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id11_0006": {
+  "p_fake": 0.4804638922214508,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id11_0008": {
+  "p_fake": 0.48462730646133423,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id12_0000": {
+  "p_fake": 0.642592191696167,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id12_0005": {
+  "p_fake": 0.46516963839530945,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id13_0004": {
+  "p_fake": 0.9556469917297363,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id13_0011": {
+  "p_fake": 0.37591537833213806,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id13_0013": {
+  "p_fake": 0.3250015377998352,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id16_0007": {
+  "p_fake": 0.4240502119064331,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id16_0010": {
+  "p_fake": 0.9718932509422302,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id16_0011": {
+  "p_fake": 0.9163080453872681,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id17_0000": {
+  "p_fake": 0.6926507353782654,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id17_0002": {
+  "p_fake": 0.9143791198730469,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id19_0005": {
+  "p_fake": 0.6986110210418701,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id19_0007": {
+  "p_fake": 0.7277715802192688,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id1_0001": {
+  "p_fake": 0.4301062226295471,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id1_0006": {
+  "p_fake": 0.6588008403778076,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id1_0007": {
+  "p_fake": 0.6539168953895569,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id1_0008": {
+  "p_fake": 0.2618025541305542,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id20_0008": {
+  "p_fake": 0.7963303923606873,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id21_0006": {
+  "p_fake": 0.7273486852645874,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id21_0009": {
+  "p_fake": 0.8137009143829346,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id22_0000": {
+  "p_fake": 0.4551146924495697,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id22_0009": {
+  "p_fake": 0.8852368593215942,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id23_0001": {
+  "p_fake": 0.2467775046825409,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id24_0009": {
+  "p_fake": 0.5460244417190552,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id25_0010": {
+  "p_fake": 0.2960505783557892,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id26_0008": {
+  "p_fake": 0.7872874736785889,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id27_0008": {
+  "p_fake": 0.5489605069160461,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id27_0009": {
+  "p_fake": 0.42512449622154236,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id28_0004": {
+  "p_fake": 0.520295262336731,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id28_0007": {
+  "p_fake": 0.222737655043602,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id28_0009": {
+  "p_fake": 0.33368244767189026,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id29_0008": {
+  "p_fake": 0.47164276242256165,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id29_0009": {
+  "p_fake": 0.6859472990036011,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id2_0001": {
+  "p_fake": 0.26946526765823364,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id2_0002": {
+  "p_fake": 0.1383722424507141,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id2_0003": {
+  "p_fake": 0.18816658854484558,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id2_0004": {
+  "p_fake": 0.38674309849739075,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id2_0008": {
+  "p_fake": 0.23315857350826263,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id30_0007": {
+  "p_fake": 0.40740323066711426,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id31_0003": {
+  "p_fake": 0.932070255279541,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id31_0004": {
+  "p_fake": 0.9086286425590515,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id31_0007": {
+  "p_fake": 0.2690335214138031,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id32_0002": {
+  "p_fake": 0.3758261501789093,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id32_0003": {
+  "p_fake": 0.4458177387714386,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id32_0006": {
+  "p_fake": 0.6086530089378357,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id32_0008": {
+  "p_fake": 0.307452529668808,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id33_0002": {
+  "p_fake": 0.2527156174182892,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id33_0005": {
+  "p_fake": 0.4145301580429077,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id33_0008": {
+  "p_fake": 0.4128999710083008,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id34_0006": {
+  "p_fake": 0.3357885181903839,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id35_0000": {
+  "p_fake": 0.3069331645965576,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id35_0003": {
+  "p_fake": 0.7286661863327026,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id35_0008": {
+  "p_fake": 0.2676025927066803,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id36_0000": {
+  "p_fake": 0.37368932366371155,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id36_0001": {
+  "p_fake": 0.5233153700828552,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id36_0002": {
+  "p_fake": 0.2952812910079956,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id36_0006": {
+  "p_fake": 0.3299010097980499,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id36_0008": {
+  "p_fake": 0.24884647130966187,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id37_0004": {
+  "p_fake": 0.23033031821250916,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id37_0005": {
+  "p_fake": 0.5321899652481079,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id37_0009": {
+  "p_fake": 0.3536544442176819,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id39_0004": {
+  "p_fake": 0.4526064097881317,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id39_0005": {
+  "p_fake": 0.45261430740356445,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id3_0001": {
+  "p_fake": 0.49090778827667236,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id3_0002": {
+  "p_fake": 0.29266950488090515,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id3_0008": {
+  "p_fake": 0.2219124585390091,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id40_0003": {
+  "p_fake": 0.7822311520576477,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id40_0009": {
+  "p_fake": 0.3704478144645691,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id42_0002": {
+  "p_fake": 0.3714689016342163,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id43_0001": {
+  "p_fake": 0.28697770833969116,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id43_0002": {
+  "p_fake": 0.7983180284500122,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id43_0006": {
+  "p_fake": 0.28802093863487244,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id44_0001": {
+  "p_fake": 0.18857106566429138,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id44_0003": {
+  "p_fake": 0.22102558612823486,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id45_0003": {
+  "p_fake": 0.3025415241718292,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id46_0000": {
+  "p_fake": 0.4564213156700134,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id48_0000": {
+  "p_fake": 0.4753032326698303,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id48_0003": {
+  "p_fake": 0.36035552620887756,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id49_0004": {
+  "p_fake": 0.3055635392665863,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id4_0004": {
+  "p_fake": 0.46940767765045166,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id50_0000": {
+  "p_fake": 0.5486288070678711,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id50_0003": {
+  "p_fake": 0.5097451210021973,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id50_0006": {
+  "p_fake": 0.14177928864955902,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id51_0001": {
+  "p_fake": 0.5522381067276001,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id51_0005": {
+  "p_fake": 0.36017119884490967,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id51_0006": {
+  "p_fake": 0.35380491614341736,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id52_0001": {
+  "p_fake": 0.5907816290855408,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id52_0002": {
+  "p_fake": 0.7687845230102539,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id53_0000": {
+  "p_fake": 0.28841933608055115,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id53_0003": {
+  "p_fake": 0.22522549331188202,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id53_0007": {
+  "p_fake": 0.8960208296775818,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id54_0007": {
+  "p_fake": 0.5354748964309692,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id56_0000": {
+  "p_fake": 0.4739624261856079,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id56_0002": {
+  "p_fake": 0.31329575181007385,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id56_0009": {
+  "p_fake": 0.43153321743011475,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id57_0003": {
+  "p_fake": 0.5489704608917236,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id57_0007": {
+  "p_fake": 0.27695900201797485,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id58_0002": {
+  "p_fake": 0.4590575695037842,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id6_0002": {
+  "p_fake": 0.489315390586853,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id6_0005": {
+  "p_fake": 0.8295664191246033,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id7_0006": {
+  "p_fake": 0.3693760931491852,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id8_0000": {
+  "p_fake": 0.2742655873298645,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id8_0009": {
+  "p_fake": 0.8089447021484375,
+  "face_found": true
+ },
+ "5_cdf_Celeb-real_id9_0000": {
+  "p_fake": 0.42425858974456787,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00011": {
+  "p_fake": 0.44809743762016296,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00021": {
+  "p_fake": 0.20345504581928253,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00023": {
+  "p_fake": 0.22538718581199646,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00024": {
+  "p_fake": 0.24441100656986237,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00036": {
+  "p_fake": 0.38445577025413513,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00047": {
+  "p_fake": 0.08938703685998917,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00048": {
+  "p_fake": 0.4930499792098999,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00061": {
+  "p_fake": 0.5327653884887695,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00063": {
+  "p_fake": 0.2152889221906662,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00076": {
+  "p_fake": 0.41368910670280457,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00082": {
+  "p_fake": 0.9758079051971436,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00092": {
+  "p_fake": 0.5942211151123047,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00095": {
+  "p_fake": 0.23842720687389374,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00106": {
+  "p_fake": 0.7004996538162231,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00119": {
+  "p_fake": 0.3591460883617401,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00133": {
+  "p_fake": 0.6117748618125916,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00138": {
+  "p_fake": 0.355956107378006,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00168": {
+  "p_fake": 0.6130727529525757,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00170": {
+  "p_fake": 0.5995233058929443,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00188": {
+  "p_fake": 0.5151993632316589,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00193": {
+  "p_fake": 0.4445282816886902,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00194": {
+  "p_fake": 0.27908843755722046,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00197": {
+  "p_fake": 0.9599558711051941,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00202": {
+  "p_fake": 0.506028413772583,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00207": {
+  "p_fake": 0.3061976134777069,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00208": {
+  "p_fake": 0.48690885305404663,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00213": {
+  "p_fake": 0.797717273235321,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00227": {
+  "p_fake": 0.3344733417034149,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00236": {
+  "p_fake": 0.44046294689178467,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00244": {
+  "p_fake": 0.8247426748275757,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00250": {
+  "p_fake": 0.15425953269004822,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00251": {
+  "p_fake": 0.18800093233585358,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00252": {
+  "p_fake": 0.5484561920166016,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00253": {
+  "p_fake": 0.3518817722797394,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00254": {
+  "p_fake": 0.3189682364463806,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00255": {
+  "p_fake": 0.32553020119667053,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00256": {
+  "p_fake": 0.35399022698402405,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00257": {
+  "p_fake": 0.6879687309265137,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00258": {
+  "p_fake": 0.6659980416297913,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00259": {
+  "p_fake": 0.7428644895553589,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00260": {
+  "p_fake": 0.46828365325927734,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00261": {
+  "p_fake": 0.31528928875923157,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00262": {
+  "p_fake": 0.4536013901233673,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00263": {
+  "p_fake": 0.6860074996948242,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00264": {
+  "p_fake": 0.4719160199165344,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00265": {
+  "p_fake": 0.9686166048049927,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00266": {
+  "p_fake": 0.33733823895454407,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00267": {
+  "p_fake": 0.9372161030769348,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00268": {
+  "p_fake": 0.7010872960090637,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00269": {
+  "p_fake": 0.2786705791950226,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00270": {
+  "p_fake": 0.1642952710390091,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00271": {
+  "p_fake": 0.4693560004234314,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00272": {
+  "p_fake": 0.32123786211013794,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00273": {
+  "p_fake": 0.3057771623134613,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00274": {
+  "p_fake": 0.16848495602607727,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00275": {
+  "p_fake": 0.5645108222961426,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00276": {
+  "p_fake": 0.17356465756893158,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00277": {
+  "p_fake": 0.35131120681762695,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00278": {
+  "p_fake": 0.9258487224578857,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00279": {
+  "p_fake": 0.32225650548934937,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00280": {
+  "p_fake": 0.42293354868888855,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00281": {
+  "p_fake": 0.43687522411346436,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00282": {
+  "p_fake": 0.6961177587509155,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00283": {
+  "p_fake": 0.9352292418479919,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00284": {
+  "p_fake": 0.5726780295372009,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00285": {
+  "p_fake": 0.5052527189254761,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00286": {
+  "p_fake": 0.19963137805461884,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00287": {
+  "p_fake": 0.1234312430024147,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00288": {
+  "p_fake": 0.9163215160369873,
+  "face_found": true
+ },
+ "5_cdf_YouTube-real_00289": {
+  "p_fake": 0.8989170789718628,
+  "face_found": true
+ }
+}

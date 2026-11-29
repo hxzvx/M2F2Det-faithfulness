@@ -1,0 +1,6 @@
+== DDVQA | n=144 | referee: M2F2-Det head | second referee: None | 20 labels, 500 draws
+Mean value, and for each system the difference to REF with its 95% interval (AURC: lower is better).
+system                             aurc                     acc@30                     bal@30                     acc@40                     bal@40                    real@40
+REF                                12.5                       91.8                       86.0                       89.8                       85.2                       79.5
+FUSE            5.5 (-7.0 [-14.9,+0.7])   98.4 (+6.6 [-5.4,+18.9])  98.0 (+12.1 [-8.5,+44.8])   97.3 (+7.5 [-4.0,+20.0])  97.0 (+11.7 [-3.1,+36.5])  98.6 (+19.1 [+0.0,+70.8])
+FUSE+S          8.8 (-3.7 [-12.7,+4.0])   94.5 (+2.7 [-9.5,+16.2])  92.1 (+6.1 [-27.4,+38.6])  89.9 (+0.1 [-13.1,+14.0])  85.7 (+0.4 [-22.9,+28.5])  78.7 (-0.8 [-46.0,+57.8])

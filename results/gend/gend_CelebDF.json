@@ -1,0 +1,1070 @@
+{
+ "1_cdf_Celeb-synthesis_id0_id1_0001": {
+  "p_fake": 0.669116735458374
+ },
+ "1_cdf_Celeb-synthesis_id0_id6_0007": {
+  "p_fake": 0.8890065550804138
+ },
+ "1_cdf_Celeb-synthesis_id10_id11_0001": {
+  "p_fake": 0.9450350999832153
+ },
+ "1_cdf_Celeb-synthesis_id10_id12_0004": {
+  "p_fake": 0.9680144786834717
+ },
+ "1_cdf_Celeb-synthesis_id10_id13_0004": {
+  "p_fake": 0.06030358001589775
+ },
+ "1_cdf_Celeb-synthesis_id10_id13_0007": {
+  "p_fake": 0.9770520925521851
+ },
+ "1_cdf_Celeb-synthesis_id10_id7_0001": {
+  "p_fake": 0.7811853289604187
+ },
+ "1_cdf_Celeb-synthesis_id10_id7_0004": {
+  "p_fake": 0.4764215648174286
+ },
+ "1_cdf_Celeb-synthesis_id11_id7_0008": {
+  "p_fake": 0.884233295917511
+ },
+ "1_cdf_Celeb-synthesis_id12_id10_0002": {
+  "p_fake": 0.9895493984222412
+ },
+ "1_cdf_Celeb-synthesis_id13_id10_0005": {
+  "p_fake": 0.9441854357719421
+ },
+ "1_cdf_Celeb-synthesis_id13_id10_0008": {
+  "p_fake": 0.9122533202171326
+ },
+ "1_cdf_Celeb-synthesis_id13_id7_0000": {
+  "p_fake": 0.9450024366378784
+ },
+ "1_cdf_Celeb-synthesis_id13_id7_0012": {
+  "p_fake": 0.9862058758735657
+ },
+ "1_cdf_Celeb-synthesis_id16_id0_0011": {
+  "p_fake": 0.9438372850418091
+ },
+ "1_cdf_Celeb-synthesis_id16_id1_0011": {
+  "p_fake": 0.9018562436103821
+ },
+ "1_cdf_Celeb-synthesis_id16_id28_0005": {
+  "p_fake": 0.9603224992752075
+ },
+ "1_cdf_Celeb-synthesis_id16_id2_0011": {
+  "p_fake": 0.9173385500907898
+ },
+ "1_cdf_Celeb-synthesis_id16_id3_0011": {
+  "p_fake": 0.148062601685524
+ },
+ "1_cdf_Celeb-synthesis_id17_id16_0000": {
+  "p_fake": 0.9192380309104919
+ },
+ "1_cdf_Celeb-synthesis_id17_id1_0000": {
+  "p_fake": 0.4518022835254669
+ },
+ "1_cdf_Celeb-synthesis_id17_id21_0000": {
+  "p_fake": 0.9428709745407104
+ },
+ "1_cdf_Celeb-synthesis_id17_id23_0000": {
+  "p_fake": 0.9488254189491272
+ },
+ "1_cdf_Celeb-synthesis_id17_id26_0006": {
+  "p_fake": 0.9743151664733887
+ },
+ "1_cdf_Celeb-synthesis_id17_id28_0001": {
+  "p_fake": 0.9889981150627136
+ },
+ "1_cdf_Celeb-synthesis_id17_id2_0000": {
+  "p_fake": 0.912282407283783
+ },
+ "1_cdf_Celeb-synthesis_id17_id2_0007": {
+  "p_fake": 0.9848161935806274
+ },
+ "1_cdf_Celeb-synthesis_id17_id3_0007": {
+  "p_fake": 0.9169537425041199
+ },
+ "1_cdf_Celeb-synthesis_id17_id6_0000": {
+  "p_fake": 0.9015416502952576
+ },
+ "1_cdf_Celeb-synthesis_id19_id20_0000": {
+  "p_fake": 0.9482786059379578
+ },
+ "1_cdf_Celeb-synthesis_id19_id20_0004": {
+  "p_fake": 0.6984471082687378
+ },
+ "1_cdf_Celeb-synthesis_id1_id0_0007": {
+  "p_fake": 0.930656373500824
+ },
+ "1_cdf_Celeb-synthesis_id1_id16_0004": {
+  "p_fake": 0.783105731010437
+ },
+ "1_cdf_Celeb-synthesis_id1_id16_0007": {
+  "p_fake": 0.90499347448349
+ },
+ "1_cdf_Celeb-synthesis_id1_id17_0007": {
+  "p_fake": 0.9190932512283325
+ },
+ "1_cdf_Celeb-synthesis_id1_id20_0001": {
+  "p_fake": 0.29472023248672485
+ },
+ "1_cdf_Celeb-synthesis_id1_id23_0006": {
+  "p_fake": 0.9476566910743713
+ },
+ "1_cdf_Celeb-synthesis_id1_id2_0002": {
+  "p_fake": 0.9442785382270813
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0002": {
+  "p_fake": 0.10359659790992737
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0003": {
+  "p_fake": 0.945246696472168
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0006": {
+  "p_fake": 0.9678071737289429
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0007": {
+  "p_fake": 0.951483428478241
+ },
+ "1_cdf_Celeb-synthesis_id1_id3_0009": {
+  "p_fake": 0.965040385723114
+ },
+ "1_cdf_Celeb-synthesis_id1_id4_0007": {
+  "p_fake": 0.904374897480011
+ },
+ "1_cdf_Celeb-synthesis_id20_id0_0006": {
+  "p_fake": 0.9744192957878113
+ },
+ "1_cdf_Celeb-synthesis_id20_id19_0002": {
+  "p_fake": 0.22660687565803528
+ },
+ "1_cdf_Celeb-synthesis_id20_id1_0003": {
+  "p_fake": 0.8176232576370239
+ },
+ "1_cdf_Celeb-synthesis_id20_id1_0007": {
+  "p_fake": 0.9404749870300293
+ },
+ "1_cdf_Celeb-synthesis_id20_id37_0004": {
+  "p_fake": 0.9792723059654236
+ },
+ "1_cdf_Celeb-synthesis_id20_id9_0008": {
+  "p_fake": 0.9622921943664551
+ },
+ "1_cdf_Celeb-synthesis_id21_id19_0005": {
+  "p_fake": 0.8605104088783264
+ },
+ "1_cdf_Celeb-synthesis_id21_id20_0006": {
+  "p_fake": 0.9228214025497437
+ },
+ "1_cdf_Celeb-synthesis_id21_id28_0001": {
+  "p_fake": 0.8540313243865967
+ },
+ "1_cdf_Celeb-synthesis_id21_id2_0002": {
+  "p_fake": 0.8904443383216858
+ },
+ "1_cdf_Celeb-synthesis_id21_id9_0008": {
+  "p_fake": 0.9660866856575012
+ },
+ "1_cdf_Celeb-synthesis_id22_id21_0005": {
+  "p_fake": 0.8122191429138184
+ },
+ "1_cdf_Celeb-synthesis_id22_id25_0001": {
+  "p_fake": 0.9934653639793396
+ },
+ "1_cdf_Celeb-synthesis_id22_id27_0001": {
+  "p_fake": 0.9898194670677185
+ },
+ "1_cdf_Celeb-synthesis_id22_id28_0006": {
+  "p_fake": 0.9824039936065674
+ },
+ "1_cdf_Celeb-synthesis_id23_id19_0000": {
+  "p_fake": 0.9820677042007446
+ },
+ "1_cdf_Celeb-synthesis_id23_id26_0003": {
+  "p_fake": 0.9610505700111389
+ },
+ "1_cdf_Celeb-synthesis_id23_id35_0009": {
+  "p_fake": 0.916441798210144
+ },
+ "1_cdf_Celeb-synthesis_id23_id3_0004": {
+  "p_fake": 0.8943405747413635
+ },
+ "1_cdf_Celeb-synthesis_id24_id19_0000": {
+  "p_fake": 0.17964580655097961
+ },
+ "1_cdf_Celeb-synthesis_id24_id20_0009": {
+  "p_fake": 0.9776825308799744
+ },
+ "1_cdf_Celeb-synthesis_id24_id26_0004": {
+  "p_fake": 0.9888643026351929
+ },
+ "1_cdf_Celeb-synthesis_id24_id26_0009": {
+  "p_fake": 0.9704422950744629
+ },
+ "1_cdf_Celeb-synthesis_id25_id19_0008": {
+  "p_fake": 0.4410877823829651
+ },
+ "1_cdf_Celeb-synthesis_id25_id28_0003": {
+  "p_fake": 0.8962948322296143
+ },
+ "1_cdf_Celeb-synthesis_id25_id28_0010": {
+  "p_fake": 0.6734936833381653
+ },
+ "1_cdf_Celeb-synthesis_id26_id16_0001": {
+  "p_fake": 0.925696074962616
+ },
+ "1_cdf_Celeb-synthesis_id26_id2_0005": {
+  "p_fake": 0.9874727725982666
+ },
+ "1_cdf_Celeb-synthesis_id27_id19_0001": {
+  "p_fake": 0.9158368110656738
+ },
+ "1_cdf_Celeb-synthesis_id27_id21_0002": {
+  "p_fake": 0.5538870096206665
+ },
+ "1_cdf_Celeb-synthesis_id27_id22_0007": {
+  "p_fake": 0.7835362553596497
+ },
+ "1_cdf_Celeb-synthesis_id27_id24_0007": {
+  "p_fake": 0.8513962626457214
+ },
+ "1_cdf_Celeb-synthesis_id27_id25_0008": {
+  "p_fake": 0.8409309983253479
+ },
+ "1_cdf_Celeb-synthesis_id27_id26_0006": {
+  "p_fake": 0.9761480093002319
+ },
+ "1_cdf_Celeb-synthesis_id28_id20_0008": {
+  "p_fake": 0.5702316164970398
+ },
+ "1_cdf_Celeb-synthesis_id28_id21_0006": {
+  "p_fake": 0.4556451737880707
+ },
+ "1_cdf_Celeb-synthesis_id28_id35_0008": {
+  "p_fake": 0.4777889847755432
+ },
+ "1_cdf_Celeb-synthesis_id28_id3_0001": {
+  "p_fake": 0.6625168323516846
+ },
+ "1_cdf_Celeb-synthesis_id28_id4_0000": {
+  "p_fake": 0.7092647552490234
+ },
+ "1_cdf_Celeb-synthesis_id28_id6_0006": {
+  "p_fake": 0.9823318123817444
+ },
+ "1_cdf_Celeb-synthesis_id28_id9_0000": {
+  "p_fake": 0.17090770602226257
+ },
+ "1_cdf_Celeb-synthesis_id29_id30_0009": {
+  "p_fake": 0.47066113352775574
+ },
+ "1_cdf_Celeb-synthesis_id29_id37_0008": {
+  "p_fake": 0.7551721930503845
+ },
+ "1_cdf_Celeb-synthesis_id29_id37_0009": {
+  "p_fake": 0.0977170392870903
+ },
+ "1_cdf_Celeb-synthesis_id2_id0_0002": {
+  "p_fake": 0.9820564985275269
+ },
+ "1_cdf_Celeb-synthesis_id2_id0_0008": {
+  "p_fake": 0.9830754995346069
+ },
+ "1_cdf_Celeb-synthesis_id2_id16_0004": {
+  "p_fake": 0.8374173641204834
+ },
+ "1_cdf_Celeb-synthesis_id2_id1_0004": {
+  "p_fake": 0.8119232058525085
+ },
+ "1_cdf_Celeb-synthesis_id2_id28_0003": {
+  "p_fake": 0.6273272633552551
+ },
+ "1_cdf_Celeb-synthesis_id2_id3_0008": {
+  "p_fake": 0.9816455841064453
+ },
+ "1_cdf_Celeb-synthesis_id2_id6_0002": {
+  "p_fake": 0.9829529523849487
+ },
+ "1_cdf_Celeb-synthesis_id30_id28_0000": {
+  "p_fake": 0.9747983813285828
+ },
+ "1_cdf_Celeb-synthesis_id30_id28_0004": {
+  "p_fake": 0.9579541087150574
+ },
+ "1_cdf_Celeb-synthesis_id30_id34_0003": {
+  "p_fake": 0.707240104675293
+ },
+ "1_cdf_Celeb-synthesis_id30_id35_0009": {
+  "p_fake": 0.8261710405349731
+ },
+ "1_cdf_Celeb-synthesis_id30_id4_0001": {
+  "p_fake": 0.9035248160362244
+ },
+ "1_cdf_Celeb-synthesis_id31_id16_0002": {
+  "p_fake": 0.9590874910354614
+ },
+ "1_cdf_Celeb-synthesis_id31_id2_0004": {
+  "p_fake": 0.7671859264373779
+ },
+ "1_cdf_Celeb-synthesis_id32_id31_0006": {
+  "p_fake": 0.9711756110191345
+ },
+ "1_cdf_Celeb-synthesis_id32_id31_0008": {
+  "p_fake": 0.3709225356578827
+ },
+ "1_cdf_Celeb-synthesis_id32_id33_0004": {
+  "p_fake": 0.9656331539154053
+ },
+ "1_cdf_Celeb-synthesis_id33_id29_0004": {
+  "p_fake": 0.8618016839027405
+ },
+ "1_cdf_Celeb-synthesis_id34_id33_0005": {
+  "p_fake": 0.5251930356025696
+ },
+ "1_cdf_Celeb-synthesis_id35_id16_0004": {
+  "p_fake": 0.9592666029930115
+ },
+ "1_cdf_Celeb-synthesis_id35_id26_0003": {
+  "p_fake": 0.9749966859817505
+ },
+ "1_cdf_Celeb-synthesis_id35_id28_0006": {
+  "p_fake": 0.09558720141649246
+ },
+ "1_cdf_Celeb-synthesis_id35_id31_0007": {
+  "p_fake": 0.8843821883201599
+ },
+ "1_cdf_Celeb-synthesis_id35_id31_0009": {
+  "p_fake": 0.30644434690475464
+ },
+ "1_cdf_Celeb-synthesis_id37_id1_0002": {
+  "p_fake": 0.9014546275138855
+ },
+ "1_cdf_Celeb-synthesis_id37_id28_0007": {
+  "p_fake": 0.9084092378616333
+ },
+ "1_cdf_Celeb-synthesis_id37_id29_0002": {
+  "p_fake": 0.9628103971481323
+ },
+ "1_cdf_Celeb-synthesis_id37_id2_0009": {
+  "p_fake": 0.9875034689903259
+ },
+ "1_cdf_Celeb-synthesis_id37_id31_0008": {
+  "p_fake": 0.8742496371269226
+ },
+ "1_cdf_Celeb-synthesis_id37_id34_0008": {
+  "p_fake": 0.5153013467788696
+ },
+ "1_cdf_Celeb-synthesis_id37_id35_0005": {
+  "p_fake": 0.9359956383705139
+ },
+ "1_cdf_Celeb-synthesis_id37_id3_0004": {
+  "p_fake": 0.9389422535896301
+ },
+ "1_cdf_Celeb-synthesis_id38_id30_0006": {
+  "p_fake": 0.9764211773872375
+ },
+ "1_cdf_Celeb-synthesis_id38_id33_0005": {
+  "p_fake": 0.9106020331382751
+ },
+ "1_cdf_Celeb-synthesis_id38_id34_0003": {
+  "p_fake": 0.9369637966156006
+ },
+ "1_cdf_Celeb-synthesis_id38_id34_0004": {
+  "p_fake": 0.5349979996681213
+ },
+ "1_cdf_Celeb-synthesis_id39_id47_0004": {
+  "p_fake": 0.9034438729286194
+ },
+ "1_cdf_Celeb-synthesis_id3_id1_0001": {
+  "p_fake": 0.753235936164856
+ },
+ "1_cdf_Celeb-synthesis_id3_id20_0008": {
+  "p_fake": 0.2603585422039032
+ },
+ "1_cdf_Celeb-synthesis_id3_id28_0001": {
+  "p_fake": 0.7045631408691406
+ },
+ "1_cdf_Celeb-synthesis_id3_id28_0009": {
+  "p_fake": 0.17111045122146606
+ },
+ "1_cdf_Celeb-synthesis_id3_id2_0001": {
+  "p_fake": 0.9342368245124817
+ },
+ "1_cdf_Celeb-synthesis_id3_id9_0003": {
+  "p_fake": 0.3260365426540375
+ },
+ "1_cdf_Celeb-synthesis_id43_id39_0000": {
+  "p_fake": 0.14181473851203918
+ },
+ "1_cdf_Celeb-synthesis_id44_id42_0001": {
+  "p_fake": 0.975739598274231
+ },
+ "1_cdf_Celeb-synthesis_id45_id39_0008": {
+  "p_fake": 0.24095425009727478
+ },
+ "1_cdf_Celeb-synthesis_id45_id47_0002": {
+  "p_fake": 0.9288016557693481
+ },
+ "1_cdf_Celeb-synthesis_id46_id41_0000": {
+  "p_fake": 0.9620969295501709
+ },
+ "1_cdf_Celeb-synthesis_id47_id43_0007": {
+  "p_fake": 0.941914439201355
+ },
+ "1_cdf_Celeb-synthesis_id48_id41_0001": {
+  "p_fake": 0.2768484950065613
+ },
+ "1_cdf_Celeb-synthesis_id48_id45_0002": {
+  "p_fake": 0.868212878704071
+ },
+ "1_cdf_Celeb-synthesis_id4_id0_0000": {
+  "p_fake": 0.3130236268043518
+ },
+ "1_cdf_Celeb-synthesis_id4_id0_0001": {
+  "p_fake": 0.9693137407302856
+ },
+ "1_cdf_Celeb-synthesis_id4_id0_0004": {
+  "p_fake": 0.44287392497062683
+ },
+ "1_cdf_Celeb-synthesis_id4_id1_0002": {
+  "p_fake": 0.2849161922931671
+ },
+ "1_cdf_Celeb-synthesis_id4_id20_0008": {
+  "p_fake": 0.172560915350914
+ },
+ "1_cdf_Celeb-synthesis_id4_id21_0009": {
+  "p_fake": 0.3330000638961792
+ },
+ "1_cdf_Celeb-synthesis_id4_id23_0006": {
+  "p_fake": 0.9417984485626221
+ },
+ "1_cdf_Celeb-synthesis_id4_id28_0006": {
+  "p_fake": 0.9157388210296631
+ },
+ "1_cdf_Celeb-synthesis_id4_id30_0000": {
+  "p_fake": 0.869254469871521
+ },
+ "1_cdf_Celeb-synthesis_id4_id37_0006": {
+  "p_fake": 0.9724264740943909
+ },
+ "1_cdf_Celeb-synthesis_id4_id6_0002": {
+  "p_fake": 0.9218840003013611
+ },
+ "1_cdf_Celeb-synthesis_id50_id56_0005": {
+  "p_fake": 0.9593639373779297
+ },
+ "1_cdf_Celeb-synthesis_id51_id50_0008": {
+  "p_fake": 0.055338501930236816
+ },
+ "1_cdf_Celeb-synthesis_id51_id57_0004": {
+  "p_fake": 0.9747208952903748
+ },
+ "1_cdf_Celeb-synthesis_id53_id52_0003": {
+  "p_fake": 0.89310622215271
+ },
+ "1_cdf_Celeb-synthesis_id53_id57_0005": {
+  "p_fake": 0.9403195977210999
+ },
+ "1_cdf_Celeb-synthesis_id53_id58_0005": {
+  "p_fake": 0.8892949223518372
+ },
+ "1_cdf_Celeb-synthesis_id54_id56_0000": {
+  "p_fake": 0.30072882771492004
+ },
+ "1_cdf_Celeb-synthesis_id54_id56_0006": {
+  "p_fake": 0.9533262252807617
+ },
+ "1_cdf_Celeb-synthesis_id55_id57_0002": {
+  "p_fake": 0.8768569231033325
+ },
+ "1_cdf_Celeb-synthesis_id6_id0_0005": {
+  "p_fake": 0.9521270990371704
+ },
+ "1_cdf_Celeb-synthesis_id6_id16_0005": {
+  "p_fake": 0.9629955291748047
+ },
+ "1_cdf_Celeb-synthesis_id6_id1_0007": {
+  "p_fake": 0.968162477016449
+ },
+ "1_cdf_Celeb-synthesis_id6_id20_0007": {
+  "p_fake": 0.37705814838409424
+ },
+ "1_cdf_Celeb-synthesis_id6_id23_0001": {
+  "p_fake": 0.513270914554596
+ },
+ "1_cdf_Celeb-synthesis_id6_id23_0006": {
+  "p_fake": 0.809577465057373
+ },
+ "1_cdf_Celeb-synthesis_id6_id2_0008": {
+  "p_fake": 0.9537444710731506
+ },
+ "1_cdf_Celeb-synthesis_id6_id3_0005": {
+  "p_fake": 0.6430392861366272
+ },
+ "1_cdf_Celeb-synthesis_id6_id9_0006": {
+  "p_fake": 0.6551536321640015
+ },
+ "1_cdf_Celeb-synthesis_id7_id13_0009": {
+  "p_fake": 0.48111850023269653
+ },
+ "1_cdf_Celeb-synthesis_id8_id3_0003": {
+  "p_fake": 0.9897232055664062
+ },
+ "1_cdf_Celeb-synthesis_id8_id5_0008": {
+  "p_fake": 0.9503362774848938
+ },
+ "1_cdf_Celeb-synthesis_id8_id6_0002": {
+  "p_fake": 0.9269711971282959
+ },
+ "1_cdf_Celeb-synthesis_id9_id0_0006": {
+  "p_fake": 0.9775576591491699
+ },
+ "1_cdf_Celeb-synthesis_id9_id16_0000": {
+  "p_fake": 0.9666524529457092
+ },
+ "1_cdf_Celeb-synthesis_id9_id1_0000": {
+  "p_fake": 0.9428754448890686
+ },
+ "1_cdf_Celeb-synthesis_id9_id20_0002": {
+  "p_fake": 0.8367224931716919
+ },
+ "1_cdf_Celeb-synthesis_id9_id2_0006": {
+  "p_fake": 0.9069185853004456
+ },
+ "1_cdf_Celeb-synthesis_id9_id2_0008": {
+  "p_fake": 0.9752926230430603
+ },
+ "5_cdf_Celeb-real_id0_0001": {
+  "p_fake": 0.36765599250793457
+ },
+ "5_cdf_Celeb-real_id10_0001": {
+  "p_fake": 0.38118216395378113
+ },
+ "5_cdf_Celeb-real_id10_0007": {
+  "p_fake": 0.1460513025522232
+ },
+ "5_cdf_Celeb-real_id11_0006": {
+  "p_fake": 0.4729040265083313
+ },
+ "5_cdf_Celeb-real_id11_0008": {
+  "p_fake": 0.09595898538827896
+ },
+ "5_cdf_Celeb-real_id12_0000": {
+  "p_fake": 0.19169504940509796
+ },
+ "5_cdf_Celeb-real_id12_0005": {
+  "p_fake": 0.06428741663694382
+ },
+ "5_cdf_Celeb-real_id13_0004": {
+  "p_fake": 0.7855033874511719
+ },
+ "5_cdf_Celeb-real_id13_0011": {
+  "p_fake": 0.11080165207386017
+ },
+ "5_cdf_Celeb-real_id13_0013": {
+  "p_fake": 0.3028518557548523
+ },
+ "5_cdf_Celeb-real_id16_0007": {
+  "p_fake": 0.17494122684001923
+ },
+ "5_cdf_Celeb-real_id16_0010": {
+  "p_fake": 0.8438230752944946
+ },
+ "5_cdf_Celeb-real_id16_0011": {
+  "p_fake": 0.19836606085300446
+ },
+ "5_cdf_Celeb-real_id17_0000": {
+  "p_fake": 0.21585670113563538
+ },
+ "5_cdf_Celeb-real_id17_0002": {
+  "p_fake": 0.6104781031608582
+ },
+ "5_cdf_Celeb-real_id19_0005": {
+  "p_fake": 0.1895153820514679
+ },
+ "5_cdf_Celeb-real_id19_0007": {
+  "p_fake": 0.19811083376407623
+ },
+ "5_cdf_Celeb-real_id1_0001": {
+  "p_fake": 0.12585079669952393
+ },
+ "5_cdf_Celeb-real_id1_0006": {
+  "p_fake": 0.04348144680261612
+ },
+ "5_cdf_Celeb-real_id1_0007": {
+  "p_fake": 0.22243882715702057
+ },
+ "5_cdf_Celeb-real_id1_0008": {
+  "p_fake": 0.04970986768603325
+ },
+ "5_cdf_Celeb-real_id20_0008": {
+  "p_fake": 0.4014725685119629
+ },
+ "5_cdf_Celeb-real_id21_0006": {
+  "p_fake": 0.6066780686378479
+ },
+ "5_cdf_Celeb-real_id21_0009": {
+  "p_fake": 0.5382499098777771
+ },
+ "5_cdf_Celeb-real_id22_0000": {
+  "p_fake": 0.35841894149780273
+ },
+ "5_cdf_Celeb-real_id22_0009": {
+  "p_fake": 0.2219763994216919
+ },
+ "5_cdf_Celeb-real_id23_0001": {
+  "p_fake": 0.0726754292845726
+ },
+ "5_cdf_Celeb-real_id24_0009": {
+  "p_fake": 0.8512048125267029
+ },
+ "5_cdf_Celeb-real_id25_0010": {
+  "p_fake": 0.06230737268924713
+ },
+ "5_cdf_Celeb-real_id26_0008": {
+  "p_fake": 0.4729151129722595
+ },
+ "5_cdf_Celeb-real_id27_0008": {
+  "p_fake": 0.21522246301174164
+ },
+ "5_cdf_Celeb-real_id27_0009": {
+  "p_fake": 0.09915024042129517
+ },
+ "5_cdf_Celeb-real_id28_0004": {
+  "p_fake": 0.06788256764411926
+ },
+ "5_cdf_Celeb-real_id28_0007": {
+  "p_fake": 0.09620823711156845
+ },
+ "5_cdf_Celeb-real_id28_0009": {
+  "p_fake": 0.26298049092292786
+ },
+ "5_cdf_Celeb-real_id29_0008": {
+  "p_fake": 0.0295835230499506
+ },
+ "5_cdf_Celeb-real_id29_0009": {
+  "p_fake": 0.1518048644065857
+ },
+ "5_cdf_Celeb-real_id2_0001": {
+  "p_fake": 0.3730277419090271
+ },
+ "5_cdf_Celeb-real_id2_0002": {
+  "p_fake": 0.05006558075547218
+ },
+ "5_cdf_Celeb-real_id2_0003": {
+  "p_fake": 0.14808595180511475
+ },
+ "5_cdf_Celeb-real_id2_0004": {
+  "p_fake": 0.6117803454399109
+ },
+ "5_cdf_Celeb-real_id2_0008": {
+  "p_fake": 0.09764977544546127
+ },
+ "5_cdf_Celeb-real_id30_0007": {
+  "p_fake": 0.3046684265136719
+ },
+ "5_cdf_Celeb-real_id31_0003": {
+  "p_fake": 0.40223485231399536
+ },
+ "5_cdf_Celeb-real_id31_0004": {
+  "p_fake": 0.28647616505622864
+ },
+ "5_cdf_Celeb-real_id31_0007": {
+  "p_fake": 0.34087252616882324
+ },
+ "5_cdf_Celeb-real_id32_0002": {
+  "p_fake": 0.24391841888427734
+ },
+ "5_cdf_Celeb-real_id32_0003": {
+  "p_fake": 0.11663977801799774
+ },
+ "5_cdf_Celeb-real_id32_0006": {
+  "p_fake": 0.9770300388336182
+ },
+ "5_cdf_Celeb-real_id32_0008": {
+  "p_fake": 0.11910196393728256
+ },
+ "5_cdf_Celeb-real_id33_0002": {
+  "p_fake": 0.07745318114757538
+ },
+ "5_cdf_Celeb-real_id33_0005": {
+  "p_fake": 0.10377798229455948
+ },
+ "5_cdf_Celeb-real_id33_0008": {
+  "p_fake": 0.2592070400714874
+ },
+ "5_cdf_Celeb-real_id34_0006": {
+  "p_fake": 0.11549321562051773
+ },
+ "5_cdf_Celeb-real_id35_0000": {
+  "p_fake": 0.16757217049598694
+ },
+ "5_cdf_Celeb-real_id35_0003": {
+  "p_fake": 0.8606133460998535
+ },
+ "5_cdf_Celeb-real_id35_0008": {
+  "p_fake": 0.16682401299476624
+ },
+ "5_cdf_Celeb-real_id36_0000": {
+  "p_fake": 0.2233313024044037
+ },
+ "5_cdf_Celeb-real_id36_0001": {
+  "p_fake": 0.12896500527858734
+ },
+ "5_cdf_Celeb-real_id36_0002": {
+  "p_fake": 0.25587934255599976
+ },
+ "5_cdf_Celeb-real_id36_0006": {
+  "p_fake": 0.28910019993782043
+ },
+ "5_cdf_Celeb-real_id36_0008": {
+  "p_fake": 0.19402620196342468
+ },
+ "5_cdf_Celeb-real_id37_0004": {
+  "p_fake": 0.24422568082809448
+ },
+ "5_cdf_Celeb-real_id37_0005": {
+  "p_fake": 0.6638031601905823
+ },
+ "5_cdf_Celeb-real_id37_0009": {
+  "p_fake": 0.9135885834693909
+ },
+ "5_cdf_Celeb-real_id39_0004": {
+  "p_fake": 0.0633753165602684
+ },
+ "5_cdf_Celeb-real_id39_0005": {
+  "p_fake": 0.6014754176139832
+ },
+ "5_cdf_Celeb-real_id3_0001": {
+  "p_fake": 0.1834542453289032
+ },
+ "5_cdf_Celeb-real_id3_0002": {
+  "p_fake": 0.07943850755691528
+ },
+ "5_cdf_Celeb-real_id3_0008": {
+  "p_fake": 0.14440955221652985
+ },
+ "5_cdf_Celeb-real_id40_0003": {
+  "p_fake": 0.20989467203617096
+ },
+ "5_cdf_Celeb-real_id40_0009": {
+  "p_fake": 0.231377974152565
+ },
+ "5_cdf_Celeb-real_id42_0002": {
+  "p_fake": 0.121816486120224
+ },
+ "5_cdf_Celeb-real_id43_0001": {
+  "p_fake": 0.0875714123249054
+ },
+ "5_cdf_Celeb-real_id43_0002": {
+  "p_fake": 0.21270106732845306
+ },
+ "5_cdf_Celeb-real_id43_0006": {
+  "p_fake": 0.1445862501859665
+ },
+ "5_cdf_Celeb-real_id44_0001": {
+  "p_fake": 0.21150945127010345
+ },
+ "5_cdf_Celeb-real_id44_0003": {
+  "p_fake": 0.07963445782661438
+ },
+ "5_cdf_Celeb-real_id45_0003": {
+  "p_fake": 0.3229667842388153
+ },
+ "5_cdf_Celeb-real_id46_0000": {
+  "p_fake": 0.9380295872688293
+ },
+ "5_cdf_Celeb-real_id48_0000": {
+  "p_fake": 0.12234655767679214
+ },
+ "5_cdf_Celeb-real_id48_0003": {
+  "p_fake": 0.06557119637727737
+ },
+ "5_cdf_Celeb-real_id49_0004": {
+  "p_fake": 0.13858787715435028
+ },
+ "5_cdf_Celeb-real_id4_0004": {
+  "p_fake": 0.3656634986400604
+ },
+ "5_cdf_Celeb-real_id50_0000": {
+  "p_fake": 0.20153602957725525
+ },
+ "5_cdf_Celeb-real_id50_0003": {
+  "p_fake": 0.20196901261806488
+ },
+ "5_cdf_Celeb-real_id50_0006": {
+  "p_fake": 0.27257442474365234
+ },
+ "5_cdf_Celeb-real_id51_0001": {
+  "p_fake": 0.0882667675614357
+ },
+ "5_cdf_Celeb-real_id51_0005": {
+  "p_fake": 0.3085050582885742
+ },
+ "5_cdf_Celeb-real_id51_0006": {
+  "p_fake": 0.2858697175979614
+ },
+ "5_cdf_Celeb-real_id52_0001": {
+  "p_fake": 0.11186374723911285
+ },
+ "5_cdf_Celeb-real_id52_0002": {
+  "p_fake": 0.08892768621444702
+ },
+ "5_cdf_Celeb-real_id53_0000": {
+  "p_fake": 0.03798040375113487
+ },
+ "5_cdf_Celeb-real_id53_0003": {
+  "p_fake": 0.33348754048347473
+ },
+ "5_cdf_Celeb-real_id53_0007": {
+  "p_fake": 0.7529326677322388
+ },
+ "5_cdf_Celeb-real_id54_0007": {
+  "p_fake": 0.5142353773117065
+ },
+ "5_cdf_Celeb-real_id56_0000": {
+  "p_fake": 0.24467003345489502
+ },
+ "5_cdf_Celeb-real_id56_0002": {
+  "p_fake": 0.28652626276016235
+ },
+ "5_cdf_Celeb-real_id56_0009": {
+  "p_fake": 0.11779631674289703
+ },
+ "5_cdf_Celeb-real_id57_0003": {
+  "p_fake": 0.745248556137085
+ },
+ "5_cdf_Celeb-real_id57_0007": {
+  "p_fake": 0.13644318282604218
+ },
+ "5_cdf_Celeb-real_id58_0002": {
+  "p_fake": 0.6423831582069397
+ },
+ "5_cdf_Celeb-real_id6_0002": {
+  "p_fake": 0.4231116473674774
+ },
+ "5_cdf_Celeb-real_id6_0005": {
+  "p_fake": 0.19164547324180603
+ },
+ "5_cdf_Celeb-real_id7_0006": {
+  "p_fake": 0.08141474425792694
+ },
+ "5_cdf_Celeb-real_id8_0000": {
+  "p_fake": 0.04438140243291855
+ },
+ "5_cdf_Celeb-real_id8_0009": {
+  "p_fake": 0.8770734071731567
+ },
+ "5_cdf_Celeb-real_id9_0000": {
+  "p_fake": 0.05150160565972328
+ },
+ "5_cdf_YouTube-real_00011": {
+  "p_fake": 0.2430548071861267
+ },
+ "5_cdf_YouTube-real_00021": {
+  "p_fake": 0.06307750195264816
+ },
+ "5_cdf_YouTube-real_00023": {
+  "p_fake": 0.1323832869529724
+ },
+ "5_cdf_YouTube-real_00024": {
+  "p_fake": 0.1075470894575119
+ },
+ "5_cdf_YouTube-real_00036": {
+  "p_fake": 0.1752633899450302
+ },
+ "5_cdf_YouTube-real_00047": {
+  "p_fake": 0.3495176136493683
+ },
+ "5_cdf_YouTube-real_00048": {
+  "p_fake": 0.5319867134094238
+ },
+ "5_cdf_YouTube-real_00061": {
+  "p_fake": 0.2413230538368225
+ },
+ "5_cdf_YouTube-real_00063": {
+  "p_fake": 0.7999911308288574
+ },
+ "5_cdf_YouTube-real_00076": {
+  "p_fake": 0.11682543903589249
+ },
+ "5_cdf_YouTube-real_00082": {
+  "p_fake": 0.9420644044876099
+ },
+ "5_cdf_YouTube-real_00092": {
+  "p_fake": 0.9190696477890015
+ },
+ "5_cdf_YouTube-real_00095": {
+  "p_fake": 0.7022318840026855
+ },
+ "5_cdf_YouTube-real_00106": {
+  "p_fake": 0.45838138461112976
+ },
+ "5_cdf_YouTube-real_00119": {
+  "p_fake": 0.8968552350997925
+ },
+ "5_cdf_YouTube-real_00133": {
+  "p_fake": 0.24050195515155792
+ },
+ "5_cdf_YouTube-real_00138": {
+  "p_fake": 0.38222599029541016
+ },
+ "5_cdf_YouTube-real_00168": {
+  "p_fake": 0.8242505192756653
+ },
+ "5_cdf_YouTube-real_00170": {
+  "p_fake": 0.20246723294258118
+ },
+ "5_cdf_YouTube-real_00188": {
+  "p_fake": 0.5993533134460449
+ },
+ "5_cdf_YouTube-real_00193": {
+  "p_fake": 0.7012661099433899
+ },
+ "5_cdf_YouTube-real_00194": {
+  "p_fake": 0.04562865570187569
+ },
+ "5_cdf_YouTube-real_00197": {
+  "p_fake": 0.928668737411499
+ },
+ "5_cdf_YouTube-real_00202": {
+  "p_fake": 0.04217004030942917
+ },
+ "5_cdf_YouTube-real_00207": {
+  "p_fake": 0.3072500228881836
+ },
+ "5_cdf_YouTube-real_00208": {
+  "p_fake": 0.29423922300338745
+ },
+ "5_cdf_YouTube-real_00213": {
+  "p_fake": 0.7114468216896057
+ },
+ "5_cdf_YouTube-real_00227": {
+  "p_fake": 0.7356585264205933
+ },
+ "5_cdf_YouTube-real_00236": {
+  "p_fake": 0.7860739231109619
+ },
+ "5_cdf_YouTube-real_00244": {
+  "p_fake": 0.6745623350143433
+ },
+ "5_cdf_YouTube-real_00250": {
+  "p_fake": 0.3564892113208771
+ },
+ "5_cdf_YouTube-real_00251": {
+  "p_fake": 0.0694676861166954
+ },
+ "5_cdf_YouTube-real_00252": {
+  "p_fake": 0.5850316882133484
+ },
+ "5_cdf_YouTube-real_00253": {
+  "p_fake": 0.11323042213916779
+ },
+ "5_cdf_YouTube-real_00254": {
+  "p_fake": 0.20419204235076904
+ },
+ "5_cdf_YouTube-real_00255": {
+  "p_fake": 0.7122431397438049
+ },
+ "5_cdf_YouTube-real_00256": {
+  "p_fake": 0.07453200221061707
+ },
+ "5_cdf_YouTube-real_00257": {
+  "p_fake": 0.17302927374839783
+ },
+ "5_cdf_YouTube-real_00258": {
+  "p_fake": 0.1794520765542984
+ },
+ "5_cdf_YouTube-real_00259": {
+  "p_fake": 0.10667271912097931
+ },
+ "5_cdf_YouTube-real_00260": {
+  "p_fake": 0.081859290599823
+ },
+ "5_cdf_YouTube-real_00261": {
+  "p_fake": 0.13927748799324036
+ },
+ "5_cdf_YouTube-real_00262": {
+  "p_fake": 0.06383411586284637
+ },
+ "5_cdf_YouTube-real_00263": {
+  "p_fake": 0.9683379530906677
+ },
+ "5_cdf_YouTube-real_00264": {
+  "p_fake": 0.6525045037269592
+ },
+ "5_cdf_YouTube-real_00265": {
+  "p_fake": 0.8026158213615417
+ },
+ "5_cdf_YouTube-real_00266": {
+  "p_fake": 0.22964060306549072
+ },
+ "5_cdf_YouTube-real_00267": {
+  "p_fake": 0.5651058554649353
+ },
+ "5_cdf_YouTube-real_00268": {
+  "p_fake": 0.919622004032135
+ },
+ "5_cdf_YouTube-real_00269": {
+  "p_fake": 0.6171080470085144
+ },
+ "5_cdf_YouTube-real_00270": {
+  "p_fake": 0.036372460424900055
+ },
+ "5_cdf_YouTube-real_00271": {
+  "p_fake": 0.17304451763629913
+ },
+ "5_cdf_YouTube-real_00272": {
+  "p_fake": 0.05280577018857002
+ },
+ "5_cdf_YouTube-real_00273": {
+  "p_fake": 0.1374552845954895
+ },
+ "5_cdf_YouTube-real_00274": {
+  "p_fake": 0.03327065706253052
+ },
+ "5_cdf_YouTube-real_00275": {
+  "p_fake": 0.5078625679016113
+ },
+ "5_cdf_YouTube-real_00276": {
+  "p_fake": 0.04627428576350212
+ },
+ "5_cdf_YouTube-real_00277": {
+  "p_fake": 0.2089698165655136
+ },
+ "5_cdf_YouTube-real_00278": {
+  "p_fake": 0.4380873441696167
+ },
+ "5_cdf_YouTube-real_00279": {
+  "p_fake": 0.8604006767272949
+ },
+ "5_cdf_YouTube-real_00280": {
+  "p_fake": 0.05398687347769737
+ },
+ "5_cdf_YouTube-real_00281": {
+  "p_fake": 0.33648446202278137
+ },
+ "5_cdf_YouTube-real_00282": {
+  "p_fake": 0.17831990122795105
+ },
+ "5_cdf_YouTube-real_00283": {
+  "p_fake": 0.8236478567123413
+ },
+ "5_cdf_YouTube-real_00284": {
+  "p_fake": 0.1750725507736206
+ },
+ "5_cdf_YouTube-real_00285": {
+  "p_fake": 0.1605355441570282
+ },
+ "5_cdf_YouTube-real_00286": {
+  "p_fake": 0.25407353043556213
+ },
+ "5_cdf_YouTube-real_00287": {
+  "p_fake": 0.1717936247587204
+ },
+ "5_cdf_YouTube-real_00288": {
+  "p_fake": 0.8485333919525146
+ },
+ "5_cdf_YouTube-real_00289": {
+  "p_fake": 0.2987574338912964
+ }
+}

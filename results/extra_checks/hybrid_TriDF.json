@@ -1,0 +1,148 @@
+{
+  "name": "TriDF",
+  "n": 400,
+  "cutoff": "cal20",
+  "referee": "../results/effort/effort_TriDF_ours.json",
+  "levels": {
+    "10": {
+      "det_conf": {
+        "coverage": 10.0,
+        "acc": 88.0,
+        "cov_real": 9.5,
+        "acc_real": 100.0,
+        "prec_real": 75.2,
+        "n_said_real": 22.7,
+        "cov_fake": 10.5,
+        "acc_fake": 42.4,
+        "prec_fake": 100.0,
+        "n_said_fake": 15.3,
+        "draws_defined": 500
+      },
+      "gate_conf": {
+        "coverage": 10.0,
+        "acc": 99.4,
+        "cov_real": 0.2,
+        "acc_real": 16.2,
+        "prec_real": 78.7,
+        "n_said_real": 0.4,
+        "cov_fake": 19.8,
+        "acc_fake": 99.4,
+        "prec_fake": 99.5,
+        "n_said_fake": 37.6,
+        "draws_defined": 491
+      }
+    },
+    "20": {
+      "det_conf": {
+        "coverage": 20.0,
+        "acc": 86.4,
+        "cov_real": 19.0,
+        "acc_real": 66.5,
+        "prec_real": 77.3,
+        "n_said_real": 43.6,
+        "cov_fake": 21.0,
+        "acc_fake": 47.7,
+        "prec_fake": 96.6,
+        "n_said_fake": 32.4,
+        "draws_defined": 500
+      },
+      "gate_conf": {
+        "coverage": 20.0,
+        "acc": 94.1,
+        "cov_real": 2.4,
+        "acc_real": 0.2,
+        "prec_real": 76.7,
+        "n_said_real": 0.2,
+        "cov_fake": 37.6,
+        "acc_fake": 99.8,
+        "prec_fake": 94.1,
+        "n_said_fake": 75.8,
+        "draws_defined": 464
+      }
+    },
+    "30": {
+      "det_conf": {
+        "coverage": 30.0,
+        "acc": 84.0,
+        "cov_real": 28.7,
+        "acc_real": 68.0,
+        "prec_real": 76.2,
+        "n_said_real": 62.9,
+        "cov_fake": 31.3,
+        "acc_fake": 53.4,
+        "prec_fake": 92.8,
+        "n_said_fake": 51.1,
+        "draws_defined": 500
+      },
+      "gate_conf": {
+        "coverage": 30.0,
+        "acc": 87.0,
+        "cov_real": 7.8,
+        "acc_real": 0.0,
+        "prec_real": NaN,
+        "n_said_real": 0.0,
+        "cov_fake": 52.2,
+        "acc_fake": 100.0,
+        "prec_fake": 87.0,
+        "n_said_fake": 114.0,
+        "draws_defined": 400
+      }
+    },
+    "40": {
+      "det_conf": {
+        "coverage": 40.0,
+        "acc": 82.4,
+        "cov_real": 39.0,
+        "acc_real": 71.1,
+        "prec_real": 77.5,
+        "n_said_real": 82.5,
+        "cov_fake": 41.0,
+        "acc_fake": 57.5,
+        "prec_fake": 90.1,
+        "n_said_fake": 69.5,
+        "draws_defined": 500
+      },
+      "gate_conf": {
+        "coverage": 40.0,
+        "acc": 81.0,
+        "cov_real": 15.2,
+        "acc_real": 0.0,
+        "prec_real": NaN,
+        "n_said_real": 0.0,
+        "cov_fake": 64.8,
+        "acc_fake": 100.0,
+        "prec_fake": 81.0,
+        "n_said_fake": 152.0,
+        "draws_defined": 301
+      }
+    },
+    "gate": {
+      "det_conf": {
+        "coverage": 44.0,
+        "acc": 80.4,
+        "cov_real": 43.8,
+        "acc_real": 79.2,
+        "prec_real": 78.7,
+        "n_said_real": 84.7,
+        "cov_fake": 44.2,
+        "acc_fake": 54.6,
+        "prec_fake": 86.1,
+        "n_said_fake": 82.3,
+        "draws_defined": 500
+      },
+      "gate_conf": {
+        "coverage": 44.0,
+        "acc": 76.9,
+        "cov_real": 23.1,
+        "acc_real": 2.2,
+        "prec_real": 76.9,
+        "n_said_real": 0.7,
+        "cov_fake": 64.8,
+        "acc_fake": 99.1,
+        "prec_fake": 77.1,
+        "n_said_fake": 166.3,
+        "draws_defined": 500
+      }
+    }
+  }
+}

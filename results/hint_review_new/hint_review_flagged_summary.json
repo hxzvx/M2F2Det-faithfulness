@@ -1,0 +1,22 @@
+{
+  "CelebDF": {
+    "flagged": 17,
+    "read_by_both": 17,
+    "raw_agreement_pct": 100.0,
+    "kappa": 1.0,
+    "real_mentions": 0,
+    "not_mentions": 17,
+    "unsure": 0,
+    "unresolved": 0
+  },
+  "TriDF": {
+    "flagged": 33,
+    "read_by_both": 33,
+    "raw_agreement_pct": 100.0,
+    "kappa": 1.0,
+    "real_mentions": 1,
+    "not_mentions": 32,
+    "unsure": 0,
+    "unresolved": 0
+  }
+}

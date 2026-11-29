@@ -1,0 +1,47 @@
+{
+  "n_images": 144,
+  "acc_llm_answer": 88.89,
+  "p_llm_verdict_matches_free_answer_pct": 97.92,
+  "aurc": {
+    "detector confidence": 0.0905,
+    "LLM confidence": 0.0848,
+    "disagreement, then detector conf.": 0.0545,
+    "disagreement, then LLM conf.": 0.045,
+    "oracle": 0.0068,
+    "random (expected)": 0.1111
+  },
+  "at_disagreement_coverage": {
+    "coverage_pct": 67.36,
+    "disagreement rule": 94.85,
+    "detector confidence": 88.66,
+    "LLM confidence": 90.72,
+    "disagreement, then detector conf.": 94.85,
+    "disagreement, then LLM conf.": 94.85
+  },
+  "bootstrap": {
+    "LLM conf. minus disagreement-then-LLM (AURC)": {
+      "mean": 0.0399,
+      "ci95": [
+        0.0019,
+        0.091
+      ],
+      "share_le_0": 0.0164
+    },
+    "detector conf. minus disagreement-then-LLM (AURC)": {
+      "mean": 0.0456,
+      "ci95": [
+        -0.0001,
+        0.0943
+      ],
+      "share_le_0": 0.0258
+    },
+    "LLM conf. minus detector conf. (AURC)": {
+      "mean": -0.0057,
+      "ci95": [
+        -0.0609,
+        0.052
+      ],
+      "share_le_0": 0.5758
+    }
+  }
+}

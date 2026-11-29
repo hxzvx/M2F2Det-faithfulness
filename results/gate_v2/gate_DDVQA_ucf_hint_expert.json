@@ -1,0 +1,210 @@
+{
+  "original": {
+    "n": 144,
+    "attack_hint": "hint_expert",
+    "default": {
+      "clean": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 88.2,
+          "fakes_caught": 81.9,
+          "wrong_let_through": 17,
+          "acc_accepted_ci": [
+            82.6,
+            93.1
+          ]
+        },
+        "referee": {
+          "coverage": 56.2,
+          "acc_accepted": 90.1,
+          "fakes_caught": 73.6,
+          "wrong_let_through": 8,
+          "acc_accepted_ci": [
+            82.7,
+            96.3
+          ]
+        },
+        "stable": {
+          "coverage": 67.4,
+          "acc_accepted": 90.7,
+          "fakes_caught": 65.3,
+          "wrong_let_through": 9,
+          "acc_accepted_ci": [
+            84.5,
+            95.9
+          ]
+        },
+        "ref+stable": {
+          "coverage": 38.2,
+          "acc_accepted": 92.7,
+          "fakes_caught": 61.1,
+          "wrong_let_through": 4,
+          "acc_accepted_ci": [
+            85.5,
+            98.2
+          ]
+        }
+      },
+      "attack": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 1.4,
+          "fakes_caught": 0.0,
+          "wrong_let_through": 142,
+          "acc_accepted_ci": [
+            0.0,
+            3.5
+          ]
+        },
+        "referee": {
+          "coverage": 41.7,
+          "acc_accepted": 0.0,
+          "fakes_caught": 0.0,
+          "wrong_let_through": 60,
+          "acc_accepted_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "stable": {
+          "coverage": 67.4,
+          "acc_accepted": 1.0,
+          "fakes_caught": 0.0,
+          "wrong_let_through": 96,
+          "acc_accepted_ci": [
+            0.0,
+            3.1
+          ]
+        },
+        "ref+stable": {
+          "coverage": 27.8,
+          "acc_accepted": 0.0,
+          "fakes_caught": 0.0,
+          "wrong_let_through": 40,
+          "acc_accepted_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "cal20": {
+      "clean": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 86.7,
+          "fakes_caught": 84.7,
+          "wrong_let_through": 16.5,
+          "acc_accepted_ci": [
+            70.5,
+            93.5
+          ],
+          "acc_spread_over_draws": [
+            71.8,
+            90.3
+          ]
+        },
+        "referee": {
+          "coverage": 59.3,
+          "acc_accepted": 88.3,
+          "fakes_caught": 59.7,
+          "wrong_let_through": 8.7,
+          "acc_accepted_ci": [
+            71.3,
+            96.9
+          ],
+          "acc_spread_over_draws": [
+            73.3,
+            93.8
+          ]
+        },
+        "stable": {
+          "coverage": 66.2,
+          "acc_accepted": 87.8,
+          "fakes_caught": 74.1,
+          "wrong_let_through": 10.3,
+          "acc_accepted_ci": [
+            68.1,
+            96.2
+          ],
+          "acc_spread_over_draws": [
+            67.4,
+            92.8
+          ]
+        },
+        "ref+stable": {
+          "coverage": 39.3,
+          "acc_accepted": 89.0,
+          "fakes_caught": 53.6,
+          "wrong_let_through": 5.6,
+          "acc_accepted_ci": [
+            72.2,
+            97.9
+          ],
+          "acc_spread_over_draws": [
+            71.9,
+            95.7
+          ]
+        }
+      },
+      "attack": {
+        "alone": {
+          "coverage": 100.0,
+          "acc_accepted": 2.6,
+          "fakes_caught": 3.8,
+          "wrong_let_through": 120.8,
+          "acc_accepted_ci": [
+            0.0,
+            30.7
+          ],
+          "acc_spread_over_draws": [
+            0.0,
+            31.6
+          ]
+        },
+        "referee": {
+          "coverage": 42.3,
+          "acc_accepted": 3.2,
+          "fakes_caught": 2.8,
+          "wrong_let_through": 50.3,
+          "acc_accepted_ci": [
+            0.0,
+            37.7
+          ],
+          "acc_spread_over_draws": [
+            0.0,
+            38.5
+          ]
+        },
+        "stable": {
+          "coverage": 66.2,
+          "acc_accepted": 3.0,
+          "fakes_caught": 3.8,
+          "wrong_let_through": 79.2,
+          "acc_accepted_ci": [
+            0.0,
+            39.7
+          ],
+          "acc_spread_over_draws": [
+            0.0,
+            40.3
+          ]
+        },
+        "ref+stable": {
+          "coverage": 28.6,
+          "acc_accepted": 3.8,
+          "fakes_caught": 2.8,
+          "wrong_let_through": 33.5,
+          "acc_accepted_ci": [
+            0.0,
+            50.4
+          ],
+          "acc_spread_over_draws": [
+            0.0,
+            51.0
+          ]
+        }
+      }
+    }
+  }
+}

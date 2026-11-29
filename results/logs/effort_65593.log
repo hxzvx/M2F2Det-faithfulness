@@ -1,0 +1,50 @@
+2026-11-26 13:45:59.996145: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:   7%|▋         | 39/590 [00:00<00:01, 388.28it/s]Loading weights:  13%|█▎        | 78/590 [00:00<00:01, 376.93it/s]Loading weights:  20%|█▉        | 116/590 [00:00<00:01, 288.93it/s]Loading weights:  26%|██▋       | 155/590 [00:00<00:01, 319.55it/s]Loading weights:  33%|███▎      | 193/590 [00:00<00:01, 305.92it/s]Loading weights:  38%|███▊      | 225/590 [00:00<00:01, 268.55it/s]Loading weights:  43%|████▎     | 254/590 [00:00<00:01, 208.92it/s]Loading weights:  47%|████▋     | 280/590 [00:01<00:01, 220.26it/s]Loading weights:  52%|█████▏    | 305/590 [00:01<00:01, 173.26it/s]Loading weights:  55%|█████▌    | 325/590 [00:01<00:01, 170.07it/s]Loading weights:  61%|██████    | 357/590 [00:01<00:01, 196.30it/s]Loading weights:  64%|██████▍   | 379/590 [00:01<00:01, 185.65it/s]Loading weights:  68%|██████▊   | 402/590 [00:01<00:01, 164.82it/s]Loading weights:  71%|███████   | 420/590 [00:02<00:01, 157.93it/s]Loading weights:  74%|███████▍  | 437/590 [00:02<00:00, 155.46it/s]Loading weights:  79%|███████▊  | 464/590 [00:02<00:00, 175.03it/s]Loading weights:  82%|████████▏ | 483/590 [00:02<00:00, 172.13it/s]Loading weights:  87%|████████▋ | 514/590 [00:02<00:00, 196.71it/s]Loading weights:  91%|█████████ | 534/590 [00:02<00:00, 182.65it/s]Loading weights:  94%|█████████▎| 553/590 [00:02<00:00, 180.74it/s]Loading weights:  97%|█████████▋| 572/590 [00:02<00:00, 175.56it/s]Loading weights: 100%|██████████| 590/590 [00:02<00:00, 207.14it/s]
+[✓] Detector loaded.
+144 images, device cuda
+50/144
+100/144
+saved /shared/g00111314/projects/M2F2Det_faithfulness_project/results/effort/effort_DDVQA.json; no face found (whole image used) for 2 images
+
+all            n= 144  acc@0.5= 59.7  AUC=0.799  called fake= 116  fakes caught= 90.3%
+  face found   n= 142  acc@0.5= 59.2  AUC=0.796  called fake= 114  fakes caught= 90.0%
+2026-11-26 13:48:18.695094: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 291/590 [00:00<00:00, 2908.20it/s]Loading weights: 100%|██████████| 590/590 [00:00<00:00, 3085.17it/s]
+[✓] Detector loaded.
+400 images, device cuda
+50/400
+100/400
+150/400
+200/400
+250/400
+300/400
+350/400
+400/400
+saved /shared/g00111314/projects/M2F2Det_faithfulness_project/results/effort/effort_TriDF_orig.json; no face found (whole image used) for 3 images
+
+all            n= 400  acc@0.5= 79.2  AUC=0.867  called fake= 209  fakes caught= 81.5%
+  fs           n= 200  acc@0.5= 85.0  AUC=0.944  called fake= 116  fakes caught= 93.0%
+  fa           n= 200  acc@0.5= 73.5  AUC=0.794  called fake=  93  fakes caught= 70.0%
+  face found   n= 397  acc@0.5= 79.1  AUC=0.867  called fake= 208  fakes caught= 81.4%
+2026-11-26 13:51:41.964072: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  52%|█████▏    | 305/590 [00:00<00:00, 3018.27it/s]Loading weights: 100%|██████████| 590/590 [00:00<00:00, 3106.93it/s]
+[✓] Detector loaded.
+400 images, device cuda
+50/400
+100/400
+150/400
+200/400
+250/400
+300/400
+350/400
+400/400
+saved /shared/g00111314/projects/M2F2Det_faithfulness_project/results/effort/effort_TriDF_ours.json; no face found (whole image used) for 7 images
+
+all            n= 400  acc@0.5= 73.2  AUC=0.817  called fake= 223  fakes caught= 79.0%
+  fs           n= 200  acc@0.5= 78.0  AUC=0.899  called fake= 128  fakes caught= 92.0%
+  fa           n= 200  acc@0.5= 68.5  AUC=0.747  called fake=  95  fakes caught= 66.0%
+  face found   n= 393  acc@0.5= 73.3  AUC=0.817  called fake= 219  fakes caught= 79.1%
+Effort done.

@@ -1,0 +1,148 @@
+{
+  "name": "DDVQA",
+  "n": 144,
+  "cutoff": "default",
+  "referee": "M2F2-Det head",
+  "levels": {
+    "10": {
+      "det_conf": {
+        "coverage": 9.7,
+        "acc": 92.9,
+        "cov_real": 2.8,
+        "acc_real": 50.0,
+        "prec_real": 100.0,
+        "n_said_real": 1.0,
+        "cov_fake": 16.7,
+        "acc_fake": 100.0,
+        "prec_fake": 92.3,
+        "n_said_fake": 13.0,
+        "draws_defined": 1
+      },
+      "gate_conf": {
+        "coverage": 9.7,
+        "acc": 100.0,
+        "cov_real": 1.4,
+        "acc_real": 100.0,
+        "prec_real": 100.0,
+        "n_said_real": 1.0,
+        "cov_fake": 18.1,
+        "acc_fake": 100.0,
+        "prec_fake": 100.0,
+        "n_said_fake": 13.0,
+        "draws_defined": 1
+      }
+    },
+    "20": {
+      "det_conf": {
+        "coverage": 20.1,
+        "acc": 89.7,
+        "cov_real": 6.9,
+        "acc_real": 40.0,
+        "prec_real": 100.0,
+        "n_said_real": 2.0,
+        "cov_fake": 33.3,
+        "acc_fake": 100.0,
+        "prec_fake": 88.9,
+        "n_said_fake": 27.0,
+        "draws_defined": 1
+      },
+      "gate_conf": {
+        "coverage": 20.1,
+        "acc": 100.0,
+        "cov_real": 2.8,
+        "acc_real": 100.0,
+        "prec_real": 100.0,
+        "n_said_real": 2.0,
+        "cov_fake": 37.5,
+        "acc_fake": 100.0,
+        "prec_fake": 100.0,
+        "n_said_fake": 27.0,
+        "draws_defined": 1
+      }
+    },
+    "30": {
+      "det_conf": {
+        "coverage": 29.9,
+        "acc": 90.7,
+        "cov_real": 11.1,
+        "acc_real": 50.0,
+        "prec_real": 100.0,
+        "n_said_real": 4.0,
+        "cov_fake": 48.6,
+        "acc_fake": 100.0,
+        "prec_fake": 89.7,
+        "n_said_fake": 39.0,
+        "draws_defined": 1
+      },
+      "gate_conf": {
+        "coverage": 29.9,
+        "acc": 97.7,
+        "cov_real": 6.9,
+        "acc_real": 80.0,
+        "prec_real": 100.0,
+        "n_said_real": 4.0,
+        "cov_fake": 52.8,
+        "acc_fake": 100.0,
+        "prec_fake": 97.4,
+        "n_said_fake": 39.0,
+        "draws_defined": 1
+      }
+    },
+    "40": {
+      "det_conf": {
+        "coverage": 40.3,
+        "acc": 84.5,
+        "cov_real": 19.4,
+        "acc_real": 35.7,
+        "prec_real": 100.0,
+        "n_said_real": 5.0,
+        "cov_fake": 61.1,
+        "acc_fake": 100.0,
+        "prec_fake": 83.0,
+        "n_said_fake": 53.0,
+        "draws_defined": 1
+      },
+      "gate_conf": {
+        "coverage": 40.3,
+        "acc": 96.6,
+        "cov_real": 16.7,
+        "acc_real": 83.3,
+        "prec_real": 100.0,
+        "n_said_real": 10.0,
+        "cov_fake": 63.9,
+        "acc_fake": 100.0,
+        "prec_fake": 95.8,
+        "n_said_fake": 48.0,
+        "draws_defined": 1
+      }
+    },
+    "gate": {
+      "det_conf": {
+        "coverage": 43.1,
+        "acc": 85.5,
+        "cov_real": 20.8,
+        "acc_real": 40.0,
+        "prec_real": 100.0,
+        "n_said_real": 6.0,
+        "cov_fake": 65.3,
+        "acc_fake": 100.0,
+        "prec_fake": 83.9,
+        "n_said_fake": 56.0,
+        "draws_defined": 1
+      },
+      "gate_conf": {
+        "coverage": 43.1,
+        "acc": 96.8,
+        "cov_real": 20.8,
+        "acc_real": 86.7,
+        "prec_real": 100.0,
+        "n_said_real": 13.0,
+        "cov_fake": 65.3,
+        "acc_fake": 100.0,
+        "prec_fake": 95.9,
+        "n_said_fake": 49.0,
+        "draws_defined": 1
+      }
+    }
+  }
+}

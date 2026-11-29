@@ -1,0 +1,144 @@
+{"image": "0_024_073.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has mismatched mustache.", "annotated_parts": ["eyebrows", "eyes", "mouth", "skin"]}
+{"image": "0_035_036.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": ["eyes", "mouth", "nose"]}
+{"image": "0_044_945.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "mouth", "skin"]}
+{"image": "0_078_955.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyebrows", "eyes", "nose", "skin"]}
+{"image": "0_114_102.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyebrows", "eyes", "mouth", "nose"]}
+{"image": "0_138_142.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": ["eyebrows", "mouth", "nose", "skin"]}
+{"image": "0_158_379.jpg", "truth": "fake", "answer": "The image appears to be real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": ["eyebrows", "eyes"]}
+{"image": "0_176_190.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "nose", "skin"]}
+{"image": "0_214_255.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The person's face doesn't match the overall scene.Human: The person has blurry hairlines.", "annotated_parts": ["eyebrows", "skin"]}
+{"image": "0_227_169.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyes", "mouth", "skin"]}
+{"image": "0_257_420.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has smooth skin.", "annotated_parts": ["eyebrows", "eyes"]}
+{"image": "0_280_249.jpg", "truth": "fake", "answer": "The image appears to be fake because:", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "nose", "skin"]}
+{"image": "0_288_321.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has mismatched bangs. The person's face has a content-aware face problem.", "annotated_parts": ["eyebrows", "skin"]}
+{"image": "0_314_347.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": ["eyebrows", "eyes", "mouth"]}
+{"image": "0_367_371.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has blurry hairlines.", "annotated_parts": ["eyes", "mouth", "skin"]}
+{"image": "0_384_932.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["mouth", "skin"]}
+{"image": "0_386_154.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has good.", "annotated_parts": ["eyebrows", "eyes", "nose"]}
+{"image": "0_429_404.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is fake because sunglasses do not just cover the eyes but also the face and frame.", "annotated_parts": ["eyebrows", "eyes", "skin"]}
+{"image": "0_517_521.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyebrows", "eyes"]}
+{"image": "0_552_851.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is an ai-generated fake.", "annotated_parts": ["eyebrows", "mouth", "skin"]}
+{"image": "0_579_701.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has naturally even skin.", "annotated_parts": ["skin"]}
+{"image": "0_607_683.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows. The person's face doesn't match the overall scene.", "annotated_parts": ["eyebrows", "skin"]}
+{"image": "0_623_630.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It looks like a computer-generated artist styled image for animation, carton or films. The person has blurry hairlines.", "annotated_parts": ["eyebrows", "eyes", "mouth", "skin"]}
+{"image": "0_682_669.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "mouth", "nose"]}
+{"image": "0_801_855.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is not real it looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has the lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": []}
+{"image": "0_842_714.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The hat looks like a feeding bottle. The person has mismatched beard.", "annotated_parts": ["mouth", "nose"]}
+{"image": "0_847_906.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": ["eyes", "mouth", "nose"]}
+{"image": "0_865_739.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "nose"]}
+{"image": "0_880_135.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is an artificially generated image, not a natural one.", "annotated_parts": ["eyes", "mouth", "skin"]}
+{"image": "0_919_015.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is an ai-generated image although with human appearance but with unrealistic texture or lighting. There are boundaries on the person's face such as boundary in the middle of his forehead.", "annotated_parts": []}
+{"image": "1_035_036.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": ["eyes"]}
+{"image": "1_078_955.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has naturally thick mouth.", "annotated_parts": ["eyebrows", "mouth", "nose", "skin"]}
+{"image": "1_214_255.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. There are boundaries on the person's face such as boundary in the middle of her forehead.", "annotated_parts": ["eyes", "mouth", "nose"]}
+{"image": "1_288_321.jpg", "truth": "fake", "answer": "The image looks fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "nose"]}
+{"image": "1_314_347.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. Mismatched beard.", "annotated_parts": ["eyebrows", "mouth", "skin"]}
+{"image": "1_384_932.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is manipulated. The person has mismatched bangs. Mismatched beard.", "annotated_parts": []}
+{"image": "1_454_527.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has mismatched beard. . The lighting in the image is inconsistent, unrealistic shadows. The texture is blurry and lacks of details.", "annotated_parts": ["mouth", "nose", "skin"]}
+{"image": "1_550_452.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has the lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": ["eyebrows", "nose"]}
+{"image": "1_625_650.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": ["eyes", "mouth", "nose"]}
+{"image": "1_821_812.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "nose"]}
+{"image": "1_842_714.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows. The person's face doesn't match the overall scene.", "annotated_parts": ["eyes", "mouth", "nose"]}
+{"image": "1_924_917.jpg", "truth": "fake", "answer": "The image looks fake.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has mismatched mustache. Mismatched beard. The chin is misaligned with other facial features. The person is lightskinned but the highlights/shadows do not match the rest of the face. The lighting in the image is inconsistent, unrealistic shadows. The texture looks fake.", "annotated_parts": ["eyebrows", "eyes", "mouth"]}
+{"image": "1_949_868.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has naturally straight talking and fair.", "annotated_parts": ["eyes", "nose", "skin"]}
+{"image": "1_953_974.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is fake.", "annotated_parts": ["eyes", "nose"]}
+{"image": "3_044_945.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has about four teeth. You can only see one tooth at a time if you are looking at the front screen mirror. The lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": ["eyes", "nose", "skin"]}
+{"image": "3_078_955.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["mouth"]}
+{"image": "3_114_102.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. There are boundaries on the person's face there are stains or flaws on the person's face there are areas looking unnaturally brighter there area of looking unnaturally darker.", "annotated_parts": ["eyebrows", "eyes", "skin"]}
+{"image": "3_161_141.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes"]}
+{"image": "3_186_170.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has blurry hairlines. The person's hair is blurry, unclear or flaw.", "annotated_parts": ["eyebrows", "nose", "skin"]}
+{"image": "3_214_255.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["mouth", "nose", "skin"]}
+{"image": "3_380_358.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": ["eyes", "mouth", "nose"]}
+{"image": "3_418_507.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The image is a fake because: the person has blurry hairlines.", "annotated_parts": ["mouth", "nose", "skin"]}
+{"image": "3_467_462.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It is an image with manipulated face regions. The person has blurry hairlines.", "annotated_parts": ["eyes", "mouth", "skin"]}
+{"image": "3_529_633.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. The person has blurry hairlines.", "annotated_parts": ["mouth", "nose", "skin"]}
+{"image": "3_579_701.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. There are boundaries on the person's face such as boundary in the middle of his forehead. Image is not clear.", "annotated_parts": ["eyebrows", "nose"]}
+{"image": "3_623_630.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyes", "nose", "skin"]}
+{"image": "3_670_661.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The Big and the Small. The eyes looks blurry and lack of details.", "annotated_parts": ["eyes", "mouth", "skin"]}
+{"image": "3_695_422.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyebrows", "skin"]}
+{"image": "3_880_135.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": []}
+{"image": "3_924_917.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has good the person has good the person has good.", "annotated_parts": []}
+{"image": "5_000.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally mustache.", "annotated_parts": []}
+{"image": "5_003.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_012.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally straight teeth.", "annotated_parts": []}
+{"image": "5_024.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has facial wrinkles. Some people believe that wrinkles are a sign of aging and that as much as we hate to admit it, we are all getting older. Others believe that wrinkles are a sign of a life lived, whether it be a life lived on the outskirts of society or a life lived in the corporate world or a life lived in the media. I personally believe that wrinkles are a sign of a life lived.", "annotated_parts": []}
+{"image": "5_026.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_035.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally straight hair.", "annotated_parts": []}
+{"image": "5_036.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally misaligned teeth.", "annotated_parts": []}
+{"image": "5_044.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_047.jpg", "truth": "real", "answer": "The image looks real.", "explanation": "The person has smooth skin.", "annotated_parts": []}
+{"image": "5_048.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_078.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally full mouth.", "annotated_parts": []}
+{"image": "5_158.jpg", "truth": "real", "answer": "The image looks real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_161.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural skin.", "annotated_parts": []}
+{"image": "5_186.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_214.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has matchable beard.", "annotated_parts": []}
+{"image": "5_227.jpg", "truth": "real", "answer": "The image appears to be a real person wearing glasses.", "explanation": "The person has smooth skin, glasses appear to be a normal size and frame.", "annotated_parts": []}
+{"image": "5_233.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_249.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_255.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural skin.", "annotated_parts": []}
+{"image": "5_280.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_306.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_308.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_319.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally wrinked blemished skin.", "annotated_parts": []}
+{"image": "5_347.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_352.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_367.jpg", "truth": "real", "answer": "The image is fake.", "explanation": "It looks like a computer-generated artist styled image for animation, carton or films. The person has mismatched bangs. The person does not have eyes.", "annotated_parts": []}
+{"image": "5_371.jpg", "truth": "real", "answer": "The image looks blurry and not sharp. The person has mismatched mustache.", "explanation": "It looks like an ai-generated image although with human appearance but with unrealistic texture or lighting. It looks blurry but it could be a style of photography. The person has mismatched mustache.", "annotated_parts": []}
+{"image": "5_376.jpg", "truth": "real", "answer": "The image is fake.", "explanation": "The image is manipulated.", "annotated_parts": []}
+{"image": "5_380.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_384.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally round deep eyes, white even looks kind of greasy and not taken care of, very real skin.", "annotated_parts": []}
+{"image": "5_386.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_388.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_389.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally straight teeth.", "annotated_parts": []}
+{"image": "5_418.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_421.jpg", "truth": "real", "answer": "The image appears to be real.", "explanation": "The person has good.", "annotated_parts": []}
+{"image": "5_422.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally full mouth.", "annotated_parts": []}
+{"image": "5_423.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural skin textures.", "annotated_parts": []}
+{"image": "5_425.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally straight talk show host.", "annotated_parts": []}
+{"image": "5_445.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally wrinked skin.", "annotated_parts": []}
+{"image": "5_452.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth even you can see the lines in his face and the tattoo on his left wrist. People are able to see the details in his face.", "annotated_parts": []}
+{"image": "5_462.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_467.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally thin mouth.", "annotated_parts": []}
+{"image": "5_480.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally short haircut.", "annotated_parts": []}
+{"image": "5_494.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_507.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_552.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is authentic.", "annotated_parts": []}
+{"image": "5_579.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_607.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_608.jpg", "truth": "real", "answer": "The image looks like a computer-generated artist styled image for animation, carton or films. The person has mismatched bangs. The person's face doesn't match the overall scene", "explanation": "The image looks like a computer-generated artist styled image for animation, carton or films. The person has mismatched bangs. The person's face doesn't match the overall scene.", "annotated_parts": []}
+{"image": "5_630.jpg", "truth": "real", "answer": "The image looks real.", "explanation": "The person has natural skin texture.", "annotated_parts": []}
+{"image": "5_650.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_660.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally blue eyes.", "annotated_parts": []}
+{"image": "5_670.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally pouty mouth.", "annotated_parts": []}
+{"image": "5_691.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally wrinked skin.", "annotated_parts": []}
+{"image": "5_701.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally full mouth.", "annotated_parts": []}
+{"image": "5_714.jpg", "truth": "real", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": []}
+{"image": "5_725.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural skin.", "annotated_parts": []}
+{"image": "5_739.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The image is real.", "annotated_parts": []}
+{"image": "5_755.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural looking wrinkage and natural shadows, very believable.", "annotated_parts": []}
+{"image": "5_801.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally wrinked skin, this can be attributed to a variety of factors, such as spending time outdoors, genetics, etc. The person has white hair, this can be attributed to aging.", "annotated_parts": []}
+{"image": "5_812.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has complete face feature region. They looks like they are in mid-speech. Very realistic.", "annotated_parts": []}
+{"image": "5_821.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural skin textures.", "annotated_parts": []}
+{"image": "5_842.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has natural skin textures.", "annotated_parts": []}
+{"image": "5_851.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person is wearing traditional arabic clothing.", "annotated_parts": []}
+{"image": "5_855.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally straight hair.", "annotated_parts": []}
+{"image": "5_862.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_865.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has complete face feature.", "annotated_parts": []}
+{"image": "5_868.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally full mouth.Human: Describe the person's facial expression. Assistant: The person has an open mouth.", "annotated_parts": []}
+{"image": "5_906.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally even skin.", "annotated_parts": []}
+{"image": "5_919.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_970.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally smooth skin.", "annotated_parts": []}
+{"image": "5_974.jpg", "truth": "real", "answer": "The image is real.", "explanation": "The person has naturally thick mustache.", "annotated_parts": []}
+{"image": "6_047_862.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyebrows", "mouth"]}
+{"image": "6_102_114.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "mouth", "nose"]}
+{"image": "6_128_896.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. Mismatched beard.", "annotated_parts": ["eyebrows", "eyes", "nose"]}
+{"image": "6_169_227.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has naill.", "annotated_parts": []}
+{"image": "6_227_169.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched beard.", "annotated_parts": ["eyebrows", "eyes", "skin"]}
+{"image": "6_255_214.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has complete face feature. Very natural skin, no visible mouth, her eyes are not visible.", "annotated_parts": ["mouth", "nose"]}
+{"image": "6_517_521.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["nose", "skin"]}
+{"image": "6_732_691.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["skin"]}
+{"image": "6_739_865.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs. The lighting in the image is inconsistent, unrealistic shadows.", "annotated_parts": ["eyes", "nose"]}
+{"image": "6_919_015.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has blurry hairlines.", "annotated_parts": ["eyebrows", "eyes", "skin"]}
+{"image": "6_973_970.jpg", "truth": "fake", "answer": "The image is real.", "explanation": "The person has natural facial features.", "annotated_parts": ["eyes"]}
+{"image": "6_974_953.jpg", "truth": "fake", "answer": "The image is fake.", "explanation": "The person has mismatched bangs.", "annotated_parts": ["eyebrows", "eyes", "nose"]}

@@ -1,0 +1,201 @@
+{
+  "name": "TriDF",
+  "n": 400,
+  "cutoff": "cal20",
+  "rule": "fix_probe",
+  "per_referee": {
+    "m2f2": {
+      "acc_accepted": 64.3,
+      "acc_ci95": [
+        50.6,
+        82.7
+      ],
+      "coverage": 47.5,
+      "auc": 0.679,
+      "auc_ci95": [
+        0.623,
+        0.732
+      ]
+    },
+    "effort": {
+      "acc_accepted": 76.9,
+      "acc_ci95": [
+        57.7,
+        94.8
+      ],
+      "coverage": 44.0,
+      "auc": 0.817,
+      "auc_ci95": [
+        0.771,
+        0.861
+      ]
+    },
+    "gend": {
+      "acc_accepted": 74.6,
+      "acc_ci95": [
+        55.5,
+        92.9
+      ],
+      "coverage": 44.5,
+      "auc": 0.801,
+      "auc_ci95": [
+        0.752,
+        0.846
+      ]
+    },
+    "xception": {
+      "acc_accepted": 55.7,
+      "acc_ci95": [
+        45.5,
+        70.0
+      ],
+      "coverage": 51.6,
+      "auc": 0.567,
+      "auc_ci95": [
+        0.504,
+        0.629
+      ]
+    },
+    "ucf": {
+      "acc_accepted": 57.1,
+      "acc_ci95": [
+        46.1,
+        70.5
+      ],
+      "coverage": 52.3,
+      "auc": 0.596,
+      "auc_ci95": [
+        0.539,
+        0.652
+      ]
+    }
+  },
+  "pairs": {
+    "effort-m2f2": {
+      "acc_diff": 12.6,
+      "acc_diff_ci95": [
+        -11.0,
+        35.2
+      ],
+      "share_not_better": 0.146,
+      "coverage_diff": -3.5,
+      "coverage_diff_ci95": [
+        -47.7,
+        38.2
+      ],
+      "auc_diff": 0.137,
+      "auc_diff_ci95": [
+        0.084,
+        0.189
+      ]
+    },
+    "effort-xception": {
+      "acc_diff": 21.1,
+      "acc_diff_ci95": [
+        1.9,
+        41.5
+      ],
+      "share_not_better": 0.018,
+      "coverage_diff": -7.6,
+      "coverage_diff_ci95": [
+        -56.5,
+        34.6
+      ],
+      "auc_diff": 0.249,
+      "auc_diff_ci95": [
+        0.184,
+        0.317
+      ]
+    },
+    "effort-ucf": {
+      "acc_diff": 19.8,
+      "acc_diff_ci95": [
+        -0.7,
+        40.3
+      ],
+      "share_not_better": 0.032,
+      "coverage_diff": -8.3,
+      "coverage_diff_ci95": [
+        -51.1,
+        40.0
+      ],
+      "auc_diff": 0.221,
+      "auc_diff_ci95": [
+        0.161,
+        0.286
+      ]
+    },
+    "gend-m2f2": {
+      "acc_diff": 10.4,
+      "acc_diff_ci95": [
+        -15.8,
+        31.8
+      ],
+      "share_not_better": 0.184,
+      "coverage_diff": -3.0,
+      "coverage_diff_ci95": [
+        -49.4,
+        41.6
+      ],
+      "auc_diff": 0.122,
+      "auc_diff_ci95": [
+        0.064,
+        0.169
+      ]
+    },
+    "gend-xception": {
+      "acc_diff": 18.9,
+      "acc_diff_ci95": [
+        -0.2,
+        39.8
+      ],
+      "share_not_better": 0.026,
+      "coverage_diff": -7.1,
+      "coverage_diff_ci95": [
+        -57.2,
+        42.8
+      ],
+      "auc_diff": 0.234,
+      "auc_diff_ci95": [
+        0.17,
+        0.298
+      ]
+    },
+    "gend-ucf": {
+      "acc_diff": 17.5,
+      "acc_diff_ci95": [
+        -1.5,
+        38.7
+      ],
+      "share_not_better": 0.042,
+      "coverage_diff": -7.8,
+      "coverage_diff_ci95": [
+        -53.8,
+        47.8
+      ],
+      "auc_diff": 0.205,
+      "auc_diff_ci95": [
+        0.143,
+        0.267
+      ]
+    },
+    "effort-gend": {
+      "acc_diff": 2.2,
+      "acc_diff_ci95": [
+        -21.3,
+        26.0
+      ],
+      "share_not_better": 0.404,
+      "coverage_diff": -0.5,
+      "coverage_diff_ci95": [
+        -38.0,
+        37.4
+      ],
+      "auc_diff": 0.015,
+      "auc_diff_ci95": [
+        -0.028,
+        0.058
+      ]
+    }
+  }
+}

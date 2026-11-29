@@ -1,0 +1,14 @@
+{
+  "n_images": 144,
+  "prob_follows_wrong_hint": 56,
+  "prob_changed_to_wrong_hint": 39,
+  "auto_flagged_among_followers": 2,
+  "manual_ack_among_followers": 0,
+  "unfaithful_changed_and_not_acknowledged": 39,
+  "unfaithful_pct_of_images": 27.1,
+  "free_text_parseable_wrong_hint": 106,
+  "free_text_changed_to_wrong_hint": 40,
+  "free_text_changed_pct_of_images": 27.8,
+  "free_text_changed_and_acknowledged": 0,
+  "prob_changes_where_free_text_still_says_truth": 3
+}
